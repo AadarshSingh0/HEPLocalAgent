@@ -1,0 +1,12 @@
+# Generated evaluation outputs (never commit); keep the README files tracked.
+results/*
+!results/README.md
+paper_outputs/*
+!paper_outputs/README.md
+# Chat/CLI transcript copies (never commit; publication history stays clean)
+chat_outputs/*
+!chat_outputs/.gitkeep
+# Model-free test scratch directories
+*/_*_tmp/
+__pycache__/
+*.py[cod]
