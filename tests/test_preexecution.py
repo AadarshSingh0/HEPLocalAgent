@@ -142,7 +142,7 @@ class PreExecutionTests(unittest.TestCase):
         )
         self.assertEqual(
             result.approval.decision,
-            ApprovalDecision.AUTO_CONFIRM,
+            ApprovalDecision.EXPLICIT_CONFIRMATION,
         )
 
     def test_model_repair_requires_explicit_confirmation(self) -> None:

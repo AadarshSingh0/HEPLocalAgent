@@ -44,6 +44,7 @@ from hep_agent.orchestration.approval import (
     ApprovalContext,
     ApprovalResult,
     decide_approval,
+    request_asks_for_executable_code,
 )
 from hep_agent.orchestration.grounding_repair import (
     GroundingCorrection,
@@ -567,7 +568,12 @@ def _run_semantic_preexecution(
         workflow,
         artifact_report,
         context=ApprovalContext(
-            repair_changed_physics=False
+            repair_changed_physics=False,
+            executable_code_requested=(
+                request_asks_for_executable_code(
+                    user_request
+                )
+            ),
         ),
     )
 
@@ -1307,6 +1313,11 @@ def run_preexecution_loop(
                 or any(
                     correction.requires_confirmation
                     for correction in corrections
+                )
+            ),
+            executable_code_requested=(
+                request_asks_for_executable_code(
+                    user_request
                 )
             ),
         ),

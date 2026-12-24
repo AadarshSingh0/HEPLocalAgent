@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-24T13:16:14.702025+00:00`
-- Git branch: `release-1.0.2`
-- Base/source commit at generation time: `a2d604aee3222f3d5b86bb0eb51e80e7decc83cd`
-- Documented files: `398`
+- Generated: `2026-12-24T13:16:33.913208+00:00`
+- Git branch: `unavailable`
+- Base/source commit at generation time: `64c2505084a8c0289c914bb36fc8d6ceea3a40d1`
+- Documented files: `401`
 
 ## Runtime architecture
 
@@ -40,8 +40,9 @@ workflow construction, validation, execution, and provenance.
 | `.` | 11 | Repository root containing project metadata, documentation, configuration, source code, tests, and evaluation utilities. |
 | `.streamlit` | 1 | Repository directory containing the files listed below. |
 | `configs` | 2 | Runtime configuration, including agent profiles and local HEP-tool paths. |
-| `docs` | 3 | Human-readable and machine-readable repository documentation. |
+| `docs` | 4 | Human-readable and machine-readable repository documentation. |
 | `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
+| `evaluation/approval_policy_replay` | 2 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end` | 19 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/fixtures` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/attempts` | 1 | Repository directory containing the files listed below. |
@@ -128,6 +129,7 @@ Human-readable and machine-readable repository documentation.
 | File | Category | Purpose |
 |---|---|---|
 | `docs/CHANGES_v0.1.0.md` | documentation | Markdown documentation: HEPLocalAgent v0.1.0 — Architecture and Change Record. |
+| `docs/CHANGES_v1.1.0.md` | documentation | Markdown documentation: Changes in v1.1.0. |
 | `docs/INSTALL_FOR_EVERYONE.md` | documentation | Markdown documentation: Independent HEPLocalAgent installation. |
 | `docs/MACOS_VALIDATION_HANDOFF.md` | documentation | Markdown documentation: Apple Silicon fresh-stack validation handoff. |
 
@@ -145,6 +147,15 @@ Offline evaluation scenarios and runners. These files measure agent behavior but
 | `evaluation/run_process_generalization_v1.py` | evaluation | Run the frozen process-generalization suite without HEP execution. |
 | `evaluation/run_process_semantic_comparison.py` | evaluation | Test pure natural-language-to-MadGraph process interpretation. |
 | `evaluation/run_semantic_agent_eval.py` | evaluation | Evaluate the thin semantic planner plus deterministic compiler. |
+
+### `evaluation/approval_policy_replay`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/approval_policy_replay/replay_v1_1_0.py` | evaluation | Replay the v1.1.0 approval policy on the recorded challenge-set rows. |
+| `evaluation/approval_policy_replay/replayed_rows_v1_1_0.csv` | evaluation | model,request_id,request_class,recorded_decision,v1_1_0_decision |
 
 ### `evaluation/paper_b_end_to_end`
 
@@ -724,7 +735,7 @@ Unit and regression tests for production behavior.
 | `tests/test_agentic_repair_loop.py` | test | Tests for bounded repair retries and larger-model escalation. |
 | `tests/test_analysis_request_grounding.py` | test | Tests for deterministic analysis-request grounding. |
 | `tests/test_analysis_stage.py` | test | Tests for separate MadAnalysis post-processing orchestration. |
-| `tests/test_approval.py` | test | Tests for the approval and five-second auto-confirm policy. |
+| `tests/test_approval.py` | test | Tests for the explicit-by-default approval policy. |
 | `tests/test_bootstrap_scripts.py` | test | Static tests for beginner installation shell scripts. |
 | `tests/test_cli.py` | test | Tests for the local HEP-agent command parser. |
 | `tests/test_configure_madanalysis_runtime.py` | test | Tests for persistent MadAnalysis runtime configuration. |
