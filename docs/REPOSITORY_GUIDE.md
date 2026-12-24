@@ -7,9 +7,9 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-24T13:16:33.913208+00:00`
-- Git branch: `unavailable`
-- Base/source commit at generation time: `64c2505084a8c0289c914bb36fc8d6ceea3a40d1`
+- Generated: `2026-12-24T13:16:34.425976+00:00`
+- Git branch: `approval-explicit-default`
+- Base/source commit at generation time: `321a256524ac8cd67bffafc54605a6c7113536b2`
 - Documented files: `401`
 
 ## Runtime architecture
