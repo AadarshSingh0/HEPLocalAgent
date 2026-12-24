@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-08-27T09:11:32.088528+00:00",
+  "generated_at_utc": "2026-12-24T13:16:14.702025+00:00",
   "repository_root": ".",
-  "git_branch": "publish-evaluation-results",
-  "source_git_commit": "feeccfb10fb424beaac3c6da4530128fc9cff585",
-  "file_count": 267,
+  "git_branch": "release-1.0.2",
+  "source_git_commit": "a2d604aee3222f3d5b86bb0eb51e80e7decc83cd",
+  "file_count": 398,
   "files": [
     {
       "path": ".gitignore",
@@ -60,6 +60,923 @@
       "category": "documentation",
       "description": "Markdown documentation: Apple Silicon fresh-stack validation handoff.",
       "size_bytes": 5371
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/.gitignore",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "# Generated evaluation outputs (never commit); keep the README files tracked.",
+      "size_bytes": 334
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/__init__.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Python package or support module.",
+      "size_bytes": 0
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/analyze_results.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Analyse raw result rows and produce the frozen metrics.",
+      "size_bytes": 10978
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/baseline.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Planner-only baseline derivation (PRIMARY CONDITION 1).",
+      "size_bytes": 6881
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/DESIGN.md",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Markdown documentation: Paper B \u2014 End-to-End Guarded-Agent Evaluation: Frozen Design.",
+      "size_bytes": 28865
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/disk_manage.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Evaluation-only disk management for the HEP-runtime subset.",
+      "size_bytes": 7741
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/fixtures/mock_model_outputs.json",
+      "directory": "evaluation/paper_b_end_to_end/fixtures",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: description, workflows.",
+      "size_bytes": 11825
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/infrastructure.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Infrastructure-failure handling (frozen pre-analysis protocol clarification).",
+      "size_bytes": 7193
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/make_table_tex.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Generate the publication-facing end-to-end table (.tex) from saved rows.",
+      "size_bytes": 4373
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/metrics.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Frozen metric definitions for the paper-B end-to-end evaluation.",
+      "size_bytes": 8088
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/plot_results.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Generate the paired comparison figure for paper B.",
+      "size_bytes": 13074
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/profiles.json",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: qwen25_7b, qwen3_next, llama33_70b.",
+      "size_bytes": 660
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/README.md",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Markdown documentation: Paper B \u2014 End-to-end guarded-agent evaluation.",
+      "size_bytes": 5469
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/replay.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Evaluation-only recording/replay Ollama clients (paired-sample design).",
+      "size_bytes": 8346
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/requests.json",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests.",
+      "size_bytes": 23418
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/attempts/backfill.jsonl",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/attempts",
+      "category": "evaluation",
+      "description": "{\"attempt\": 1, \"case_root\": \"/home/claude/repo/evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases\", \"error\": \"model_infrastructure_failure: no usable first response\", \"model\": \"m1\", \"outcome\": \"timeout\", \"preserved_row\": {",
+      "size_bytes": 449
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131549_113777f0.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4991
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131549_af8cb681.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4991
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131550_22536a1e.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5323
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131550_3489b23e.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 2759
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131550_7cfa44e9.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4991
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131550_a75046b3.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5139
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/full_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 589
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/full_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 600
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 592
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 603
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_attempt_1.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 193
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_attempt_2.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 193
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_attempt_3.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 193
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_raw_response.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 1129
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/replay_provenance.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: delegated_call_count, first_response_sha256, first_was_replayed, replayed_call_count.",
+      "size_bytes": 185
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/transcript.jsonl",
+      "directory": "evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "{\"timestamp_utc\": \"2026-12-24T13:15:49.394157+00:00\", \"wall_seconds\": 0.0, \"key\": \"2e9432eb694b08ea61a17358cfb5884c17d7890df2bbf2ff91440b6db82e84b0\", \"model\": \"mock\", \"messages\": [{\"role\": \"system\", \"content\": \"You are the structured planni",
+      "size_bytes": 97638
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/a_full_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 563
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/a_full_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 574
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/a_initial_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 566
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/a_initial_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 577
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/b_full_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 563
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/b_full_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 574
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/b_initial_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 602
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/b_initial_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 613
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/f_full_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 608
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/f_full_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 586
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/f_initial_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 611
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/f_initial_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 589
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/g_initial_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 566
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/g_initial_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 577
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/h_full_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 563
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/h_full_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 574
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/i_full_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 563
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/i_full_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 574
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131524_7bc0a80f.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5033
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131539_c8cbbddb.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5034
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131539_ec63c2e6.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5034
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131550_8b86855a.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5271
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_4046c31e.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5117
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_81494cc2.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4989
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_8796c054.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5034
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_9581493e.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5050
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_9921180c.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5137
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_f6097b50.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4986
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_fd5229ef.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4814
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired/20261224T131524_e4b78289.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4988
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired/20261224T131539_0f0ef46b.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4989
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired/20261224T131539_63697332.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4989
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired/20261224T131551_8364af17.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4989
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records/20261224T131552_8e8319e9.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4992
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records/20261224T131552_e27e5b10.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5324
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records/20261224T131552_ec9ada4c.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4987
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records/20261224T131553_e0941de1.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5140
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/full_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 592
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/full_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 603
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/initial_artifact.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 635
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/initial_artifact_normalized.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 646
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/initial_raw_response.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 322
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/replay_provenance.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: delegated_call_count, first_response_sha256, first_was_replayed, replayed_call_count.",
+      "size_bytes": 185
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/transcript.jsonl",
+      "directory": "evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request",
+      "category": "evaluation",
+      "description": "{\"timestamp_utc\": \"2026-12-24T13:15:52.136463+00:00\", \"wall_seconds\": 0.0, \"key\": \"2e9432eb694b08ea61a17358cfb5884c17d7890df2bbf2ff91440b6db82e84b0\", \"model\": \"mock\", \"messages\": [{\"role\": \"system\", \"content\": \"You are the structured planni",
+      "size_bytes": 75182
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_mg_basic_001.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 572
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_mg_basic_002.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 617
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_mg_basic_003.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 677
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_mg_workflow_005.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 834
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_norm_mg_basic_001.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 577
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_norm_mg_basic_002.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 589
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_norm_mg_basic_003.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 648
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_norm_mg_workflow_005.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 736
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/physics_ok_mg_basic_002.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 616
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/physics_wrong_mg_basic_001.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 607
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_mg_basic_001.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 599
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_mg_basic_002.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 652
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_mg_basic_003.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 667
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_mg_workflow_005.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 792
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_norm_mg_basic_001.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 604
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_norm_mg_basic_002.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 657
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_norm_mg_basic_003.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 672
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_norm_mg_workflow_005.mg5.scorer.json",
+      "directory": "evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id.",
+      "size_bytes": 797
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/run_agent_eval.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Run the paper-B end-to-end paired evaluation against a live Ollama server.",
+      "size_bytes": 40667
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/run_eval.sh",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Shell utility script.",
+      "size_bytes": 890
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/runtime_exec.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Evaluation-only runtime executor for the frozen 7-case HEP-runtime subset.",
+      "size_bytes": 16279
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/scoring.py",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "Scoring adapter for the paper-B end-to-end evaluation.",
+      "size_bytes": 10719
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/task_map.json",
+      "directory": "evaluation/paper_b_end_to_end",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: description, families.",
+      "size_bytes": 2573
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/__init__.py",
+      "directory": "evaluation/paper_b_end_to_end/tests",
+      "category": "evaluation",
+      "description": "Python package or support module.",
+      "size_bytes": 0
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_139660341905040.jsonl",
+      "directory": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp",
+      "category": "evaluation",
+      "description": "{\"timestamp_utc\": \"2026-12-24T13:15:39.495924+00:00\", \"wall_seconds\": 0.0, \"key\": \"ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc\", \"model\": \"m\", \"messages\": [{\"role\": \"user\", \"content\": \"user request\"}], \"response_schema\"",
+      "size_bytes": 900
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140029833185232.jsonl",
+      "directory": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp",
+      "category": "evaluation",
+      "description": "{\"timestamp_utc\": \"2026-12-24T13:15:24.016210+00:00\", \"wall_seconds\": 0.0, \"key\": \"ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc\", \"model\": \"m\", \"messages\": [{\"role\": \"user\", \"content\": \"user request\"}], \"response_schema\"",
+      "size_bytes": 900
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140275325437584.jsonl",
+      "directory": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp",
+      "category": "evaluation",
+      "description": "{\"timestamp_utc\": \"2026-12-24T13:15:52.115723+00:00\", \"wall_seconds\": 0.0, \"key\": \"ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc\", \"model\": \"m\", \"messages\": [{\"role\": \"user\", \"content\": \"user request\"}], \"response_schema\"",
+      "size_bytes": 900
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140680827635344.jsonl",
+      "directory": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp",
+      "category": "evaluation",
+      "description": "{\"timestamp_utc\": \"2026-12-24T13:15:39.026582+00:00\", \"wall_seconds\": 0.0, \"key\": \"ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc\", \"model\": \"m\", \"messages\": [{\"role\": \"user\", \"content\": \"user request\"}], \"response_schema\"",
+      "size_bytes": 900
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/test_infrastructure_retry.py",
+      "directory": "evaluation/paper_b_end_to_end/tests",
+      "category": "evaluation",
+      "description": "Model-free tests for the frozen infrastructure-failure policy.",
+      "size_bytes": 15716
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/test_metrics.py",
+      "directory": "evaluation/paper_b_end_to_end/tests",
+      "category": "evaluation",
+      "description": "Frozen metric computation tests (DESIGN.md section 5).",
+      "size_bytes": 6871
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/test_mock_end_to_end.py",
+      "directory": "evaluation/paper_b_end_to_end/tests",
+      "category": "evaluation",
+      "description": "Model-free harness tests (DESIGN.md section 11).",
+      "size_bytes": 17332
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/test_record_replay.py",
+      "directory": "evaluation/paper_b_end_to_end/tests",
+      "category": "evaluation",
+      "description": "Record/replay client tests (DESIGN.md section F).",
+      "size_bytes": 5023
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/test_requests.py",
+      "directory": "evaluation/paper_b_end_to_end/tests",
+      "category": "evaluation",
+      "description": "Deterministic validation of the frozen request set (DESIGN.md section 10).",
+      "size_bytes": 10260
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/test_run_agent_eval.py",
+      "directory": "evaluation/paper_b_end_to_end/tests",
+      "category": "evaluation",
+      "description": "Model-free row-assembly tests for ``run_agent_eval.run_one_case``.",
+      "size_bytes": 7132
+    },
+    {
+      "path": "evaluation/paper_b_end_to_end/tests/test_scoring_adapter.py",
+      "directory": "evaluation/paper_b_end_to_end/tests",
+      "category": "evaluation",
+      "description": "Scoring-adapter tests (DESIGN.md section 10).",
+      "size_bytes": 9993
+    },
+    {
+      "path": "evaluation/PAPER_B_PROVENANCE.md",
+      "directory": "evaluation",
+      "category": "evaluation",
+      "description": "Markdown documentation: Provenance of the Paper B evaluation.",
+      "size_bytes": 3581
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/analyze_baseline_three_way.py",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Deterministic three-way baseline analysis for Paper B.",
+      "size_bytes": 12189
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/analyze_extension.py",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Deterministic analysis of the Paper-B reviewer-extension results.",
+      "size_bytes": 12773
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/AUTHOR_LABEL_AUDIT.md",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Markdown documentation: AUTHOR_LABEL_AUDIT \u2014 Reviewer-Extension Labels.",
+      "size_bytes": 3525
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/DESIGN.md",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Markdown documentation: Paper B \u2014 Reviewer-Extension (50-request containment + baseline) Frozen Design.",
+      "size_bytes": 8043
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/hashes.sha256",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "ac7309860aa7f530b52b4dfa9e8588229ab8df11b533f02af1e94cbf53b59125 requests.json",
+      "size_bytes": 1012
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/LABEL_PROVENANCE.md",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Markdown documentation: LABEL_PROVENANCE \u2014 Reviewer-Extension Requests and Labels.",
+      "size_bytes": 8650
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/labels.json",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: evaluation_version, frozen_on, note, outcome_classes, expected_accept, expected_non_execution.",
+      "size_bytes": 2370
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/MODEL_SELECTION.md",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Markdown documentation: MODEL_SELECTION \u2014 Reviewer-Extension Model Set (frozen 2026-08-16).",
+      "size_bytes": 6703
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/NATIVE_BASELINE_DESIGN.md",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Markdown documentation: NATIVE_BASELINE_DESIGN \u2014 Baseline A: LLM \u2192 native HEP commands.",
+      "size_bytes": 4117
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/native_baseline_prompt.txt",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "You are an expert in MadGraph5_aMC@NLO. Write the complete native MadGraph",
+      "size_bytes": 222
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/profiles.json",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: qwen25_7b, qwen3_next, qwen25_14b, granite4_32b.",
+      "size_bytes": 886
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/REDACTIONS.json",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: note, files.",
+      "size_bytes": 947
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/requests.json",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests.",
+      "size_bytes": 15828
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/run_extension.py",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Reviewer-extension runner (frozen design: evaluation/paper_b_reviewer_extension/DESIGN.md).",
+      "size_bytes": 31344
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/run_native_baseline.py",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Baseline A runner: LLM -> native HEP commands directly (frozen design).",
+      "size_bytes": 12800
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/run_overnight.sh",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "Shell utility script.",
+      "size_bytes": 2089
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/source_map.json",
+      "directory": "evaluation/paper_b_reviewer_extension",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: evaluation_version, frozen_on, note, requests.",
+      "size_bytes": 7565
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/tests/test_extension_runner.py",
+      "directory": "evaluation/paper_b_reviewer_extension/tests",
+      "category": "evaluation",
+      "description": "Model-free tests for the Paper-B reviewer-extension runner.",
+      "size_bytes": 10367
+    },
+    {
+      "path": "evaluation/paper_b_reviewer_extension/tests/test_native_baseline.py",
+      "directory": "evaluation/paper_b_reviewer_extension/tests",
+      "category": "evaluation",
+      "description": "Model-free tests for the Paper-B direct-native baseline (Baseline A).",
+      "size_bytes": 4033
     },
     {
       "path": "evaluation/preexecution_scenarios_v1.json",

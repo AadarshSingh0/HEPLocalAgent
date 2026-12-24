@@ -1,0 +1,15 @@
+{
+  "note": "Publication copies with a private Ollama host or a local path replaced. Only these lines changed. The original hash is the one recorded before the run in LABEL_PROVENANCE.md, hashes.sha256 or the run manifest.",
+  "files": {
+    "MODEL_SELECTION.md": {
+      "original_sha256": "518867b4c8804f1fe178717a2477ff49008e07010323cd252181cf51c2b4a9f2",
+      "published_sha256": "cbaa17c48e8fb093f1b69dc6a14b24435953e26ca8e3665e9cb763f94e49113f",
+      "changes": "Private Ollama host URL replaced by http://PRIVATE_OLLAMA_HOST:11434 on lines 62 and 94."
+    },
+    "run_overnight.sh": {
+      "original_sha256": "9708afa3fb2246c95b6ef6c72e04028a7729a35a942c55c9e4379261daca3e26",
+      "published_sha256": "64b308dfa6dc33b80346ab08ae0e5dc703c355d7e0f88b44b5c007c0461428f3",
+      "changes": "Local checkout path replaced by $HEPLOCALAGENT_ROOT and private Ollama host by $OLLAMA_HOST (both now required environment variables)."
+    }
+  }
+}

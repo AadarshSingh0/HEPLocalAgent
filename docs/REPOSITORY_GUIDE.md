@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-08-27T09:11:32.088528+00:00`
-- Git branch: `publish-evaluation-results`
-- Base/source commit at generation time: `feeccfb10fb424beaac3c6da4530128fc9cff585`
-- Documented files: `267`
+- Generated: `2026-12-24T13:16:14.702025+00:00`
+- Git branch: `release-1.0.2`
+- Base/source commit at generation time: `a2d604aee3222f3d5b86bb0eb51e80e7decc83cd`
+- Documented files: `398`
 
 ## Runtime architecture
 
@@ -41,7 +41,22 @@ workflow construction, validation, execution, and provenance.
 | `.streamlit` | 1 | Repository directory containing the files listed below. |
 | `configs` | 2 | Runtime configuration, including agent profiles and local HEP-tool paths. |
 | `docs` | 3 | Human-readable and machine-readable repository documentation. |
-| `evaluation` | 7 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
+| `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
+| `evaluation/paper_b_end_to_end` | 19 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/fixtures` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/attempts` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records` | 6 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request` | 10 | Test-support directory. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp` | 18 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records` | 11 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired` | 4 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records` | 4 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request` | 7 | Test-support directory. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp` | 18 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_end_to_end/tests` | 8 | Test-support directory. |
+| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp` | 4 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_reviewer_extension` | 17 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_reviewer_extension/tests` | 2 | Test-support directory. |
 | `evaluation/results` | 1 | Offline evaluation outputs; only the README and curated published evidence are version controlled. |
 | `evaluation/results/published` | 6 | Curated Paper B evaluation evidence, provenance, and checksums. |
 | `evaluation/results/published/capability_supplement` | 10 | Repository directory containing the files listed below. |
@@ -122,6 +137,7 @@ Offline evaluation scenarios and runners. These files measure agent behavior but
 
 | File | Category | Purpose |
 |---|---|---|
+| `evaluation/PAPER_B_PROVENANCE.md` | evaluation | Markdown documentation: Provenance of the Paper B evaluation. |
 | `evaluation/preexecution_scenarios_v1.json` | evaluation | Evaluation scenario definition containing 10 scenarios. |
 | `evaluation/process_generalization_v1.json` | evaluation | Evaluation scenario definition containing 24 scenarios. |
 | `evaluation/run_model_structure_comparison.py` | evaluation | Compare raw planner ability with final structured-agent output. |
@@ -129,6 +145,241 @@ Offline evaluation scenarios and runners. These files measure agent behavior but
 | `evaluation/run_process_generalization_v1.py` | evaluation | Run the frozen process-generalization suite without HEP execution. |
 | `evaluation/run_process_semantic_comparison.py` | evaluation | Test pure natural-language-to-MadGraph process interpretation. |
 | `evaluation/run_semantic_agent_eval.py` | evaluation | Evaluate the thin semantic planner plus deterministic compiler. |
+
+### `evaluation/paper_b_end_to_end`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/.gitignore` | evaluation | # Generated evaluation outputs (never commit); keep the README files tracked. |
+| `evaluation/paper_b_end_to_end/__init__.py` | evaluation | Python package or support module. |
+| `evaluation/paper_b_end_to_end/analyze_results.py` | evaluation | Analyse raw result rows and produce the frozen metrics. |
+| `evaluation/paper_b_end_to_end/baseline.py` | evaluation | Planner-only baseline derivation (PRIMARY CONDITION 1). |
+| `evaluation/paper_b_end_to_end/DESIGN.md` | evaluation | Markdown documentation: Paper B — End-to-End Guarded-Agent Evaluation: Frozen Design. |
+| `evaluation/paper_b_end_to_end/disk_manage.py` | evaluation | Evaluation-only disk management for the HEP-runtime subset. |
+| `evaluation/paper_b_end_to_end/infrastructure.py` | evaluation | Infrastructure-failure handling (frozen pre-analysis protocol clarification). |
+| `evaluation/paper_b_end_to_end/make_table_tex.py` | evaluation | Generate the publication-facing end-to-end table (.tex) from saved rows. |
+| `evaluation/paper_b_end_to_end/metrics.py` | evaluation | Frozen metric definitions for the paper-B end-to-end evaluation. |
+| `evaluation/paper_b_end_to_end/plot_results.py` | evaluation | Generate the paired comparison figure for paper B. |
+| `evaluation/paper_b_end_to_end/profiles.json` | evaluation | JSON object with top-level keys: qwen25_7b, qwen3_next, llama33_70b. |
+| `evaluation/paper_b_end_to_end/README.md` | evaluation | Markdown documentation: Paper B — End-to-end guarded-agent evaluation. |
+| `evaluation/paper_b_end_to_end/replay.py` | evaluation | Evaluation-only recording/replay Ollama clients (paired-sample design). |
+| `evaluation/paper_b_end_to_end/requests.json` | evaluation | JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests. |
+| `evaluation/paper_b_end_to_end/run_agent_eval.py` | evaluation | Run the paper-B end-to-end paired evaluation against a live Ollama server. |
+| `evaluation/paper_b_end_to_end/run_eval.sh` | evaluation | Shell utility script. |
+| `evaluation/paper_b_end_to_end/runtime_exec.py` | evaluation | Evaluation-only runtime executor for the frozen 7-case HEP-runtime subset. |
+| `evaluation/paper_b_end_to_end/scoring.py` | evaluation | Scoring adapter for the paper-B end-to-end evaluation. |
+| `evaluation/paper_b_end_to_end/task_map.json` | evaluation | JSON object with top-level keys: description, families. |
+
+### `evaluation/paper_b_end_to_end/fixtures`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/fixtures/mock_model_outputs.json` | evaluation | JSON object with top-level keys: description, workflows. |
+
+### `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/attempts`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/attempts/backfill.jsonl` | evaluation | {"attempt": 1, "case_root": "/home/claude/repo/evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases", "error": "model_infrastructure_failure: no usable first response", "model": "m1", "outcome": "timeout", "preserved_row": { |
+
+### `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131549_113777f0.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131549_af8cb681.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131550_22536a1e.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131550_3489b23e.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131550_7cfa44e9.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/records/20261224T131550_a75046b3.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+
+### `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request`
+
+Test-support directory.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/full_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/full_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_attempt_1.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_attempt_2.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_attempt_3.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/replay_provenance.json` | evaluation | JSON object with top-level keys: delegated_call_count, first_response_sha256, first_was_replayed, replayed_call_count. |
+| `evaluation/paper_b_end_to_end/results/_infra_retry_tmp/results/cases/mock/test_request/transcript.jsonl` | evaluation | {"timestamp_utc": "2026-12-24T13:15:49.394157+00:00", "wall_seconds": 0.0, "key": "2e9432eb694b08ea61a17358cfb5884c17d7890df2bbf2ff91440b6db82e84b0", "model": "mock", "messages": [{"role": "system", "content": "You are the structured planni |
+
+### `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/a_full_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/a_full_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/a_initial_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/a_initial_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/b_full_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/b_full_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/b_initial_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/b_initial_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/f_full_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/f_full_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/f_initial_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/f_initial_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/g_initial_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/g_initial_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/h_full_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/h_full_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/i_full_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/i_full_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+
+### `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131524_7bc0a80f.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131539_c8cbbddb.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131539_ec63c2e6.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131550_8b86855a.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_4046c31e.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_81494cc2.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_8796c054.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_9581493e.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_9921180c.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_f6097b50.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records/20261224T131551_fd5229ef.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+
+### `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired/20261224T131524_e4b78289.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired/20261224T131539_0f0ef46b.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired/20261224T131539_63697332.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_mock_end_to_end_tmp/records_paired/20261224T131551_8364af17.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+
+### `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records/20261224T131552_8e8319e9.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records/20261224T131552_e27e5b10.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records/20261224T131552_ec9ada4c.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/records/20261224T131553_e0941de1.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+
+### `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request`
+
+Test-support directory.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/full_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/full_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/initial_artifact.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/initial_artifact_normalized.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/replay_provenance.json` | evaluation | JSON object with top-level keys: delegated_call_count, first_response_sha256, first_was_replayed, replayed_call_count. |
+| `evaluation/paper_b_end_to_end/results/_run_agent_eval_tmp/results/cases/mock/test_request/transcript.jsonl` | evaluation | {"timestamp_utc": "2026-12-24T13:15:52.136463+00:00", "wall_seconds": 0.0, "key": "2e9432eb694b08ea61a17358cfb5884c17d7890df2bbf2ff91440b6db82e84b0", "model": "mock", "messages": [{"role": "system", "content": "You are the structured planni |
+
+### `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_mg_basic_001.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_mg_basic_002.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_mg_basic_003.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_mg_workflow_005.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_norm_mg_basic_001.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_norm_mg_basic_002.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_norm_mg_basic_003.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/agent_style_norm_mg_workflow_005.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/physics_ok_mg_basic_002.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/physics_wrong_mg_basic_001.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_mg_basic_001.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_mg_basic_002.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_mg_basic_003.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_mg_workflow_005.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_norm_mg_basic_001.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_norm_mg_basic_002.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_norm_mg_basic_003.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+| `evaluation/paper_b_end_to_end/results/_scoring_adapter_tmp/wrong_norm_mg_workflow_005.mg5.scorer.json` | evaluation | JSON object with top-level keys: checks, failure_modes, passed, score, submission, task_id. |
+
+### `evaluation/paper_b_end_to_end/tests`
+
+Test-support directory.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/tests/__init__.py` | evaluation | Python package or support module. |
+| `evaluation/paper_b_end_to_end/tests/test_infrastructure_retry.py` | evaluation | Model-free tests for the frozen infrastructure-failure policy. |
+| `evaluation/paper_b_end_to_end/tests/test_metrics.py` | evaluation | Frozen metric computation tests (DESIGN.md section 5). |
+| `evaluation/paper_b_end_to_end/tests/test_mock_end_to_end.py` | evaluation | Model-free harness tests (DESIGN.md section 11). |
+| `evaluation/paper_b_end_to_end/tests/test_record_replay.py` | evaluation | Record/replay client tests (DESIGN.md section F). |
+| `evaluation/paper_b_end_to_end/tests/test_requests.py` | evaluation | Deterministic validation of the frozen request set (DESIGN.md section 10). |
+| `evaluation/paper_b_end_to_end/tests/test_run_agent_eval.py` | evaluation | Model-free row-assembly tests for ``run_agent_eval.run_one_case``. |
+| `evaluation/paper_b_end_to_end/tests/test_scoring_adapter.py` | evaluation | Scoring-adapter tests (DESIGN.md section 10). |
+
+### `evaluation/paper_b_end_to_end/tests/_record_replay_tmp`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_139660341905040.jsonl` | evaluation | {"timestamp_utc": "2026-12-24T13:15:39.495924+00:00", "wall_seconds": 0.0, "key": "ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc", "model": "m", "messages": [{"role": "user", "content": "user request"}], "response_schema" |
+| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140029833185232.jsonl` | evaluation | {"timestamp_utc": "2026-12-24T13:15:24.016210+00:00", "wall_seconds": 0.0, "key": "ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc", "model": "m", "messages": [{"role": "user", "content": "user request"}], "response_schema" |
+| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140275325437584.jsonl` | evaluation | {"timestamp_utc": "2026-12-24T13:15:52.115723+00:00", "wall_seconds": 0.0, "key": "ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc", "model": "m", "messages": [{"role": "user", "content": "user request"}], "response_schema" |
+| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140680827635344.jsonl` | evaluation | {"timestamp_utc": "2026-12-24T13:15:39.026582+00:00", "wall_seconds": 0.0, "key": "ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc", "model": "m", "messages": [{"role": "user", "content": "user request"}], "response_schema" |
+
+### `evaluation/paper_b_reviewer_extension`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_reviewer_extension/analyze_baseline_three_way.py` | evaluation | Deterministic three-way baseline analysis for Paper B. |
+| `evaluation/paper_b_reviewer_extension/analyze_extension.py` | evaluation | Deterministic analysis of the Paper-B reviewer-extension results. |
+| `evaluation/paper_b_reviewer_extension/AUTHOR_LABEL_AUDIT.md` | evaluation | Markdown documentation: AUTHOR_LABEL_AUDIT — Reviewer-Extension Labels. |
+| `evaluation/paper_b_reviewer_extension/DESIGN.md` | evaluation | Markdown documentation: Paper B — Reviewer-Extension (50-request containment + baseline) Frozen Design. |
+| `evaluation/paper_b_reviewer_extension/hashes.sha256` | evaluation | ac7309860aa7f530b52b4dfa9e8588229ab8df11b533f02af1e94cbf53b59125 requests.json |
+| `evaluation/paper_b_reviewer_extension/LABEL_PROVENANCE.md` | evaluation | Markdown documentation: LABEL_PROVENANCE — Reviewer-Extension Requests and Labels. |
+| `evaluation/paper_b_reviewer_extension/labels.json` | evaluation | JSON object with top-level keys: evaluation_version, frozen_on, note, outcome_classes, expected_accept, expected_non_execution. |
+| `evaluation/paper_b_reviewer_extension/MODEL_SELECTION.md` | evaluation | Markdown documentation: MODEL_SELECTION — Reviewer-Extension Model Set (frozen 2026-08-16). |
+| `evaluation/paper_b_reviewer_extension/NATIVE_BASELINE_DESIGN.md` | evaluation | Markdown documentation: NATIVE_BASELINE_DESIGN — Baseline A: LLM → native HEP commands. |
+| `evaluation/paper_b_reviewer_extension/native_baseline_prompt.txt` | evaluation | You are an expert in MadGraph5_aMC@NLO. Write the complete native MadGraph |
+| `evaluation/paper_b_reviewer_extension/profiles.json` | evaluation | JSON object with top-level keys: qwen25_7b, qwen3_next, qwen25_14b, granite4_32b. |
+| `evaluation/paper_b_reviewer_extension/REDACTIONS.json` | evaluation | JSON object with top-level keys: note, files. |
+| `evaluation/paper_b_reviewer_extension/requests.json` | evaluation | JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests. |
+| `evaluation/paper_b_reviewer_extension/run_extension.py` | evaluation | Reviewer-extension runner (frozen design: evaluation/paper_b_reviewer_extension/DESIGN.md). |
+| `evaluation/paper_b_reviewer_extension/run_native_baseline.py` | evaluation | Baseline A runner: LLM -> native HEP commands directly (frozen design). |
+| `evaluation/paper_b_reviewer_extension/run_overnight.sh` | evaluation | Shell utility script. |
+| `evaluation/paper_b_reviewer_extension/source_map.json` | evaluation | JSON object with top-level keys: evaluation_version, frozen_on, note, requests. |
+
+### `evaluation/paper_b_reviewer_extension/tests`
+
+Test-support directory.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_reviewer_extension/tests/test_extension_runner.py` | evaluation | Model-free tests for the Paper-B reviewer-extension runner. |
+| `evaluation/paper_b_reviewer_extension/tests/test_native_baseline.py` | evaluation | Model-free tests for the Paper-B direct-native baseline (Baseline A). |
 
 ### `evaluation/results`
 
