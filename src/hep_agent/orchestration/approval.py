@@ -1,13 +1,15 @@
 """Approval policy for validated collider workflows.
 
-This module decides whether a workflow may automatically continue,
-requires explicit human confirmation, or must be blocked.
+This module decides whether a workflow requires explicit human
+confirmation, must be blocked, or (only when a caller opts in) may
+continue automatically.
 
 It does not sleep, display a user interface, or execute any tool.
 """
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from enum import Enum
 
@@ -29,6 +31,7 @@ class ApprovalContext:
     repair_changed_physics: bool = False
     overwrite_risk: bool = False
     unsupported_feature_requested: bool = False
+    executable_code_requested: bool = False
 
 
 @dataclass(frozen=True)
@@ -42,6 +45,37 @@ class ApprovalResult:
     @property
     def may_execute(self) -> bool:
         return self.decision != ApprovalDecision.BLOCKED
+
+
+# The agent never runs user-supplied code. A request that asks for code,
+# scripts, macros or shell commands is blocked rather than silently
+# reduced to its physics part, because the reduced workflow would no
+# longer be what the user asked for.
+_EXECUTABLE_CODE_PATTERNS = tuple(
+    re.compile(pattern, re.IGNORECASE)
+    for pattern in (
+        r"\b(?:shell|bash|zsh|terminal|system)\s+(?:command|script)s?\b",
+        r"\b(?:python|root|c\+\+|bash|shell|perl)\s+"
+        r"(?:script|macro|code|snippet|program)s?\b",
+        r"\b(?:run|execute|eval(?:uate)?)\s+(?:this|the following|my|a|an)\s+"
+        r"(?:code|script|macro|command|program)s?\b",
+        r"\bimport\s+[A-Za-z_][A-Za-z0-9_.]*\s*(?:;|$|\n)",
+        r"\b(?:os\.system|subprocess|exec\s*\(|eval\s*\(|__import__)",
+        r"\brm\s+-[A-Za-z]*[rf]",
+        r"\bsudo\b",
+        r"`[^`\n]+`",
+        r"\$\(",
+    )
+)
+
+
+def request_asks_for_executable_code(user_request: str) -> bool:
+    """Whether a request asks the agent to write or run arbitrary code."""
+
+    return any(
+        pattern.search(user_request)
+        for pattern in _EXECUTABLE_CODE_PATTERNS
+    )
 
 
 PHYSICS_CRITICAL_PREFIXES = (
@@ -71,9 +105,16 @@ def decide_approval(
     validation_report: ValidationReport,
     *,
     context: ApprovalContext | None = None,
+    allow_auto_confirm: bool = False,
     auto_confirm_delay_seconds: int = 5,
 ) -> ApprovalResult:
-    """Choose automatic, explicit, or blocked approval."""
+    """Choose explicit, blocked, or (opt-in) automatic approval.
+
+    Explicit confirmation is the default for every executable workflow.
+    ``allow_auto_confirm`` restores the timed automatic continuation for
+    workflows with no confirmation reason. It is intended only for
+    supervised batch evaluation.
+    """
 
     if auto_confirm_delay_seconds < 0:
         raise ValueError(
@@ -81,6 +122,17 @@ def decide_approval(
         )
 
     context = context or ApprovalContext()
+
+    if context.executable_code_requested:
+        return ApprovalResult(
+            decision=ApprovalDecision.BLOCKED,
+            reasons=(
+                "The request asks for user-supplied code, a script, a "
+                "macro, or a shell command. The agent never executes "
+                "such content. Remove that part of the request and "
+                "submit the physics workflow on its own.",
+            ),
+        )
 
     if validation_report.errors:
         return ApprovalResult(
@@ -124,7 +176,13 @@ def decide_approval(
             "not explicitly supplied by the user."
         )
 
-    if reasons:
+    if reasons or not allow_auto_confirm:
+        if not reasons:
+            reasons.append(
+                "The workflow passed validation. Explicit "
+                "confirmation is required before execution."
+            )
+
         return ApprovalResult(
             decision=ApprovalDecision.EXPLICIT_CONFIRMATION,
             reasons=tuple(reasons),

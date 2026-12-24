@@ -23,5 +23,5 @@ Warnings do not automatically make a workflow invalid.
 
 Errors block execution.
 
-The later approval controller will use warnings to decide whether the
-five-second automatic confirmation is allowed.
+The approval controller lists warnings as reasons for explicit
+confirmation.

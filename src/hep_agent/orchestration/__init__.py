@@ -12,6 +12,7 @@ from .approval import (
     ApprovalDecision,
     ApprovalResult,
     decide_approval,
+    request_asks_for_executable_code,
 )
 from .end_to_end import (
     prepare_end_to_end,
@@ -76,6 +77,7 @@ __all__ = [
     "apply_safe_grounding_corrections",
     "build_preexecution_run_record",
     "decide_approval",
+    "request_asks_for_executable_code",
     "mark_record_cancelled",
     "run_end_to_end",
     "run_madanalysis_stage",

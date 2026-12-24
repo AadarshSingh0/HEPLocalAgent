@@ -10,14 +10,19 @@ It returns one of three decisions:
 - explicit_confirmation_required
 - blocked
 
-A safe and fully validated workflow may automatically continue after a
-five-second cancellation window.
+Every executable workflow requires explicit confirmation by default.
+A caller may pass `allow_auto_confirm=True` to restore a five-second
+cancellation window for workflows with no confirmation reason. This
+option exists only for supervised batch evaluation. The terminal and web
+interfaces never set it.
 
-The approval controller itself does not wait for five seconds. The web
-interface will later display the countdown and allow the user to cancel
-or edit the plan.
+A request that asks the agent to write or run code, a script, a macro or
+a shell command is blocked. The agent never executes such content, and a
+workflow built from the remaining physics part would not be what the
+user asked for.
 
-Explicit confirmation is required when:
+Explicit confirmation is required in every case, and the controller
+records a specific reason when:
 
 - a validator produces a warning;
 - the request remains ambiguous;

@@ -140,8 +140,11 @@ class RunRecordTests(unittest.TestCase):
                 2.0,
             )
             self.assertEqual(
-                saved["approval"]["auto_confirm_delay_seconds"],
-                5,
+                saved["approval"]["decision"],
+                "explicit_confirmation_required",
+            )
+            self.assertIsNone(
+                saved["approval"]["auto_confirm_delay_seconds"]
             )
 
     def test_record_contains_reproducibility_hashes(self) -> None:

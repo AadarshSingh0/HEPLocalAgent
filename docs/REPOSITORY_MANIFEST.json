@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-24T13:16:14.702025+00:00",
+  "generated_at_utc": "2026-12-24T13:16:34.425976+00:00",
   "repository_root": ".",
-  "git_branch": "release-1.0.2",
-  "source_git_commit": "a2d604aee3222f3d5b86bb0eb51e80e7decc83cd",
-  "file_count": 398,
+  "git_branch": "approval-explicit-default",
+  "source_git_commit": "321a256524ac8cd67bffafc54605a6c7113536b2",
+  "file_count": 401,
   "files": [
     {
       "path": ".gitignore",
@@ -48,6 +48,13 @@
       "size_bytes": 14717
     },
     {
+      "path": "docs/CHANGES_v1.1.0.md",
+      "directory": "docs",
+      "category": "documentation",
+      "description": "Markdown documentation: Changes in v1.1.0.",
+      "size_bytes": 715
+    },
+    {
       "path": "docs/INSTALL_FOR_EVERYONE.md",
       "directory": "docs",
       "category": "documentation",
@@ -60,6 +67,20 @@
       "category": "documentation",
       "description": "Markdown documentation: Apple Silicon fresh-stack validation handoff.",
       "size_bytes": 5371
+    },
+    {
+      "path": "evaluation/approval_policy_replay/replay_v1_1_0.py",
+      "directory": "evaluation/approval_policy_replay",
+      "category": "evaluation",
+      "description": "Replay the v1.1.0 approval policy on the recorded challenge-set rows.",
+      "size_bytes": 3548
+    },
+    {
+      "path": "evaluation/approval_policy_replay/replayed_rows_v1_1_0.csv",
+      "directory": "evaluation/approval_policy_replay",
+      "category": "evaluation",
+      "description": "model,request_id,request_class,recorded_decision,v1_1_0_decision",
+      "size_bytes": 16839
     },
     {
       "path": "evaluation/paper_b_end_to_end/.gitignore",
@@ -1935,7 +1956,7 @@
       "directory": "src/hep_agent/orchestration",
       "category": "production",
       "description": "Public imports for agent orchestration.",
-      "size_bytes": 2364
+      "size_bytes": 2442
     },
     {
       "path": "src/hep_agent/orchestration/analysis_stage.py",
@@ -1949,7 +1970,7 @@
       "directory": "src/hep_agent/orchestration",
       "category": "production",
       "description": "Approval policy for validated collider workflows.",
-      "size_bytes": 3770
+      "size_bytes": 5947
     },
     {
       "path": "src/hep_agent/orchestration/end_to_end.py",
@@ -1963,7 +1984,7 @@
       "directory": "src/hep_agent/orchestration",
       "category": "production",
       "description": "Markdown documentation: Orchestration \u2014 Practical Guide.",
-      "size_bytes": 2771
+      "size_bytes": 3101
     },
     {
       "path": "src/hep_agent/orchestration/grounding_repair.py",
@@ -1977,7 +1998,7 @@
       "directory": "src/hep_agent/orchestration",
       "category": "production",
       "description": "Central pre-execution loop for the local collider agent.",
-      "size_bytes": 36479
+      "size_bytes": 36830
     },
     {
       "path": "src/hep_agent/orchestration/process_reconciliation.py",
@@ -2194,7 +2215,7 @@
       "directory": "src/hep_agent/validation",
       "category": "production",
       "description": "Markdown documentation: Validation \u2014 Practical Guide.",
-      "size_bytes": 758
+      "size_bytes": 718
     },
     {
       "path": "src/hep_agent/validation/grounding.py",
@@ -2284,8 +2305,8 @@
       "path": "tests/test_approval.py",
       "directory": "tests",
       "category": "test",
-      "description": "Tests for the approval and five-second auto-confirm policy.",
-      "size_bytes": 3540
+      "description": "Tests for the explicit-by-default approval policy.",
+      "size_bytes": 6727
     },
     {
       "path": "tests/test_bootstrap_scripts.py",
@@ -2586,7 +2607,7 @@
       "directory": "tests",
       "category": "test",
       "description": "Tests for the complete pre-execution agent loop.",
-      "size_bytes": 6445
+      "size_bytes": 6454
     },
     {
       "path": "tests/test_preexecution_evaluation.py",
@@ -2656,7 +2677,7 @@
       "directory": "tests",
       "category": "test",
       "description": "Tests for reproducible pre-execution run records.",
-      "size_bytes": 6425
+      "size_bytes": 6547
     },
     {
       "path": "tests/test_selftest.py",
