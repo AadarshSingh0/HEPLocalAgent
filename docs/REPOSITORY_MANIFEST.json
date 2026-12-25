@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-25T05:57:33.315526+00:00",
+  "generated_at_utc": "2026-12-25T06:00:20.559991+00:00",
   "repository_root": ".",
-  "git_branch": "paper-b-revision-analyses",
-  "source_git_commit": "752f592a6ce2641c2d9f25131b30641e2d0f3845",
-  "file_count": 401,
+  "git_branch": "energy-conflict-fix",
+  "source_git_commit": "479db6f487d98adc917b8dfccd53a002bd361f0c",
+  "file_count": 406,
   "files": [
     {
       "path": ".gitignore",
@@ -62,6 +62,13 @@
       "size_bytes": 715
     },
     {
+      "path": "docs/CHANGES_v1.1.1.md",
+      "directory": "docs",
+      "category": "documentation",
+      "description": "Markdown documentation: Changes in v1.1.1.",
+      "size_bytes": 919
+    },
+    {
       "path": "docs/INSTALL_FOR_EVERYONE.md",
       "directory": "docs",
       "category": "documentation",
@@ -76,6 +83,13 @@
       "size_bytes": 5371
     },
     {
+      "path": "evaluation/approval_policy_replay/__init__.py",
+      "directory": "evaluation/approval_policy_replay",
+      "category": "evaluation",
+      "description": "Python package or support module.",
+      "size_bytes": 0
+    },
+    {
       "path": "evaluation/approval_policy_replay/replay_v1_1_0.py",
       "directory": "evaluation/approval_policy_replay",
       "category": "evaluation",
@@ -83,11 +97,25 @@
       "size_bytes": 3548
     },
     {
+      "path": "evaluation/approval_policy_replay/replay_v1_1_1.py",
+      "directory": "evaluation/approval_policy_replay",
+      "category": "evaluation",
+      "description": "Replay the v1.1.1 policy on the recorded challenge-set rows.",
+      "size_bytes": 2192
+    },
+    {
       "path": "evaluation/approval_policy_replay/replayed_rows_v1_1_0.csv",
       "directory": "evaluation/approval_policy_replay",
       "category": "evaluation",
       "description": "model,request_id,request_class,recorded_decision,v1_1_0_decision",
       "size_bytes": 16839
+    },
+    {
+      "path": "evaluation/approval_policy_replay/replayed_rows_v1_1_1.csv",
+      "directory": "evaluation/approval_policy_replay",
+      "category": "evaluation",
+      "description": "model,request_id,request_class,recorded,v1_1_1",
+      "size_bytes": 16660
     },
     {
       "path": "evaluation/paper_b_end_to_end/.gitignore",
@@ -2222,7 +2250,7 @@
       "directory": "src/hep_agent/validation",
       "category": "production",
       "description": "Ground structured workflows in explicit facts from the user request.",
-      "size_bytes": 16608
+      "size_bytes": 19740
     },
     {
       "path": "src/hep_agent/validation/madgraph_workflow.py",
@@ -2370,6 +2398,13 @@
       "category": "test",
       "description": "End-to-end tests including separate MA5 post-processing.",
       "size_bytes": 8382
+    },
+    {
+      "path": "tests/test_energy_conflicts.py",
+      "directory": "tests",
+      "category": "test",
+      "description": "Tests for collider-energy extraction and conflicting energy statements.",
+      "size_bytes": 2438
     },
     {
       "path": "tests/test_energy_scan.py",

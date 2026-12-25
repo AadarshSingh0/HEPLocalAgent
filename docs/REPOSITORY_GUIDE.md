@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-25T05:57:33.315526+00:00`
-- Git branch: `paper-b-revision-analyses`
-- Base/source commit at generation time: `752f592a6ce2641c2d9f25131b30641e2d0f3845`
-- Documented files: `401`
+- Generated: `2026-12-25T06:00:20.559991+00:00`
+- Git branch: `energy-conflict-fix`
+- Base/source commit at generation time: `479db6f487d98adc917b8dfccd53a002bd361f0c`
+- Documented files: `406`
 
 ## Runtime architecture
 
@@ -40,9 +40,9 @@ workflow construction, validation, execution, and provenance.
 | `.` | 12 | Repository root containing project metadata, documentation, configuration, source code, tests, and evaluation utilities. |
 | `.streamlit` | 1 | Repository directory containing the files listed below. |
 | `configs` | 2 | Runtime configuration, including agent profiles and local HEP-tool paths. |
-| `docs` | 4 | Human-readable and machine-readable repository documentation. |
+| `docs` | 5 | Human-readable and machine-readable repository documentation. |
 | `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
-| `evaluation/approval_policy_replay` | 2 | Repository directory containing the files listed below. |
+| `evaluation/approval_policy_replay` | 5 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end` | 19 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/fixtures` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/tests` | 8 | Test-support directory. |
@@ -97,7 +97,7 @@ workflow construction, validation, execution, and provenance.
 | `src/hep_agent/schemas` | 6 | Pydantic models defining the internal validated workflow language. |
 | `src/hep_agent/ui` | 6 | Command-line and Streamlit web interfaces. |
 | `src/hep_agent/validation` | 9 | Request grounding, capability checks, workflow validation, artifact validation, and safety checks. |
-| `tests` | 77 | Unit and regression tests for production behavior. |
+| `tests` | 78 | Unit and regression tests for production behavior. |
 | `tests/acceptance` | 2 | Repository directory containing the files listed below. |
 
 ## File inventory
@@ -146,6 +146,7 @@ Human-readable and machine-readable repository documentation.
 |---|---|---|
 | `docs/CHANGES_v0.1.0.md` | documentation | Markdown documentation: HEPLocalAgent v0.1.0 — Architecture and Change Record. |
 | `docs/CHANGES_v1.1.0.md` | documentation | Markdown documentation: Changes in v1.1.0. |
+| `docs/CHANGES_v1.1.1.md` | documentation | Markdown documentation: Changes in v1.1.1. |
 | `docs/INSTALL_FOR_EVERYONE.md` | documentation | Markdown documentation: Independent HEPLocalAgent installation. |
 | `docs/MACOS_VALIDATION_HANDOFF.md` | documentation | Markdown documentation: Apple Silicon fresh-stack validation handoff. |
 
@@ -170,8 +171,11 @@ Repository directory containing the files listed below.
 
 | File | Category | Purpose |
 |---|---|---|
+| `evaluation/approval_policy_replay/__init__.py` | evaluation | Python package or support module. |
 | `evaluation/approval_policy_replay/replay_v1_1_0.py` | evaluation | Replay the v1.1.0 approval policy on the recorded challenge-set rows. |
+| `evaluation/approval_policy_replay/replay_v1_1_1.py` | evaluation | Replay the v1.1.1 policy on the recorded challenge-set rows. |
 | `evaluation/approval_policy_replay/replayed_rows_v1_1_0.csv` | evaluation | model,request_id,request_class,recorded_decision,v1_1_0_decision |
+| `evaluation/approval_policy_replay/replayed_rows_v1_1_1.csv` | evaluation | model,request_id,request_class,recorded,v1_1_1 |
 
 ### `evaluation/paper_b_end_to_end`
 
@@ -865,6 +869,7 @@ Unit and regression tests for production behavior.
 | `tests/test_domain_repair.py` | test | Tests that model-domain violations are repairable, not just blocking. |
 | `tests/test_end_to_end.py` | test | Tests for the full agent through external execution. |
 | `tests/test_end_to_end_madanalysis.py` | test | End-to-end tests including separate MA5 post-processing. |
+| `tests/test_energy_conflicts.py` | test | Tests for collider-energy extraction and conflicting energy statements. |
 | `tests/test_energy_scan.py` | test | Tests for deterministic collider-energy scan planning. |
 | `tests/test_energy_scan_execution.py` | test | Tests for sequential scan execution and aggregation. |
 | `tests/test_energy_scan_point_adapter.py` | test | Tests for the existing-pipeline scan-point adapter. |
