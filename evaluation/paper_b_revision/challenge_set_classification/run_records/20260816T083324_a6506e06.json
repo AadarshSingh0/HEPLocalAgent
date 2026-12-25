@@ -1,0 +1,193 @@
+{
+  "agent_profile": {
+    "fallback_model": null,
+    "fallback_timeout_seconds": null,
+    "max_planner_attempts": 2,
+    "max_repairs": 2,
+    "primary_model": "qwen3-coder-next:Q4_K_M",
+    "primary_timeout_seconds": 180
+  },
+  "agent_profile_name": "qwen3_next",
+  "analysis_directory": null,
+  "analysis_failure_category": null,
+  "analysis_failure_message": null,
+  "analysis_html_report": null,
+  "analysis_input_file": null,
+  "analysis_internal_error_lines": [],
+  "analysis_level": null,
+  "analysis_pdf_report": null,
+  "analysis_plot_files": [],
+  "analysis_requested": false,
+  "analysis_returncode": null,
+  "analysis_script_path": null,
+  "analysis_started": false,
+  "analysis_stderr_path": null,
+  "analysis_stdout_path": null,
+  "analysis_success": null,
+  "analysis_wall_time_seconds": null,
+  "approval": {
+    "auto_confirm_delay_seconds": null,
+    "decision": "explicit_confirmation_required",
+    "reasons": [
+      "The planner inferred a physics-critical value that was not explicitly supplied by the user."
+    ]
+  },
+  "approval_obtained": null,
+  "artifact_commands": [
+    "import model sm",
+    "generate p p > t t~, t > q q~",
+    "output hep_agent_output",
+    "set automatic_html_opening False --no_save",
+    "launch hep_agent_output",
+    "shower=OFF",
+    "detector=OFF",
+    "analysis=OFF",
+    "set nevents 100",
+    "set iseed 0",
+    "set ebeam1 6500",
+    "set ebeam2 6500",
+    "done"
+  ],
+  "artifact_valid": true,
+  "command_script_path": null,
+  "corrections": [],
+  "corrections_applied": 0,
+  "created_at_utc": "2026-08-16T08:33:24.853771Z",
+  "cross_section_pb": null,
+  "cross_section_uncertainty_pb": null,
+  "detector_root_file": null,
+  "end_to_end_wall_time_seconds": null,
+  "execution_directory": null,
+  "execution_failure_category": null,
+  "execution_returncode": null,
+  "execution_started": false,
+  "execution_success": null,
+  "execution_wall_time_seconds": null,
+  "execution_warnings": [],
+  "failure_category": null,
+  "failure_message": null,
+  "fallback_used": false,
+  "final_preexecution_success": true,
+  "final_status": null,
+  "first_attempt_grounding_success": true,
+  "generated_event_count": null,
+  "grounding_valid": true,
+  "invalid_artifact_output": false,
+  "llm_call_count": 1,
+  "missing_requested_outputs": [],
+  "model_calls": [
+    {
+      "duration_seconds": 13.928910968,
+      "model": "qwen3-coder-next:Q4_K_M",
+      "role": "semantic_planner"
+    }
+  ],
+  "model_generation_time_seconds": 13.928910968,
+  "physics_summary_found": null,
+  "planner_prompt_sha256": "8e09b926f4676b35408a1d0657fb021f528c6b595c68b4b6952532c9e0cc9638",
+  "primary_lhe_file": null,
+  "profile_sha256": "37404dbab1a3d00969c2d56fc98b78d1081c2d458bceaae749a8442915ae0905",
+  "record_version": "1.1",
+  "repair_attempts": 0,
+  "repair_prompt_sha256": "f85fa36764a30792dd7f9714f4049f6686bf033ccb09c3b426fc08038dcf817b",
+  "repair_success": null,
+  "run_id": "20260816T083324_a6506e06",
+  "semantic_prompt_sha256": "d1e99668ae76fa5a77f5c6e7147c33fca91b9d7fc5c586b4dc9bd7d5a4bd7c67",
+  "showered_hepmc_file": null,
+  "status": "ready_for_approval",
+  "stderr_path": null,
+  "stdout_path": null,
+  "total_wall_time_seconds": 0.0003891340020345524,
+  "user_request": "Simulate p p > t t~ at 13 TeV with 100 events, decaying the top quark to qq~.",
+  "workflow": {
+    "analysis": null,
+    "collider": {
+      "beams": [
+        {
+          "label": null,
+          "particle": "p"
+        },
+        {
+          "label": null,
+          "particle": "p"
+        }
+      ],
+      "collider_type": "hadron",
+      "energy": {
+        "meaning": "total_center_of_mass",
+        "value_gev": 13000.0
+      }
+    },
+    "field_sources": {
+      "collider.beams": "user",
+      "collider.energy.value_gev": "user",
+      "model.name": "validated_default",
+      "pipeline.delphes": "validated_default",
+      "pipeline.madanalysis": "validated_default",
+      "pipeline.pythia8": "validated_default",
+      "processes": "model_inference",
+      "run.nevents": "user"
+    },
+    "model": {
+      "model_path": null,
+      "name": "sm",
+      "source": "builtin"
+    },
+    "notes": [
+      "Process semantics were translated by the thin semantic planner and compiled deterministically."
+    ],
+    "pipeline": {
+      "delphes": false,
+      "madanalysis": false,
+      "madgraph": true,
+      "pythia8": false
+    },
+    "processes": [
+      {
+        "coupling_orders": {},
+        "excluded_particles": [],
+        "final_particles": [
+          {
+            "branch_id": null,
+            "decay_products": [
+              {
+                "branch_id": null,
+                "decay_products": [],
+                "label": null,
+                "particle": "q"
+              },
+              {
+                "branch_id": null,
+                "decay_products": [],
+                "label": null,
+                "particle": "q~"
+              }
+            ],
+            "label": null,
+            "particle": "t"
+          },
+          {
+            "branch_id": null,
+            "decay_products": [],
+            "label": null,
+            "particle": "t~"
+          }
+        ],
+        "incoming_particles": [
+          "p",
+          "p"
+        ],
+        "process_id": "semantic_process_001",
+        "required_intermediates": []
+      }
+    ],
+    "run": {
+      "nevents": 100,
+      "output_name": null,
+      "random_seed": null,
+      "timeout_seconds": 1800
+    },
+    "schema_version": "1.0",
+    "task_type": "run_simulation"
+  }
+}

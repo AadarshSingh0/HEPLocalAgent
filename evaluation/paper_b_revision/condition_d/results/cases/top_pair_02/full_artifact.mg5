@@ -1,0 +1,13 @@
+import model sm
+generate p p > t t~
+output hep_agent_output
+set automatic_html_opening False --no_save
+launch hep_agent_output
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 10000
+set iseed 0
+set ebeam1 6500
+set ebeam2 6500
+done

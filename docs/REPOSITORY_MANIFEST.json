@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-25T04:51:14.010482+00:00",
+  "generated_at_utc": "2026-12-25T05:57:33.315526+00:00",
   "repository_root": ".",
-  "git_branch": "zenodo-metadata",
-  "source_git_commit": "72028c8b1588daac9a09cb66d3ccb5adf9dfc67b",
-  "file_count": 319,
+  "git_branch": "paper-b-revision-analyses",
+  "source_git_commit": "752f592a6ce2641c2d9f25131b30641e2d0f3845",
+  "file_count": 401,
   "files": [
     {
       "path": ".gitignore",
@@ -424,6 +424,580 @@
       "category": "evaluation",
       "description": "Model-free tests for the Paper-B direct-native baseline (Baseline A).",
       "size_bytes": 4033
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/false_acceptance_labels.csv",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification",
+      "category": "evaluation",
+      "description": "model,request_id,request_class,approval_v1_0_2,intent,mechanism,runtime_invalid,generate,ebeam",
+      "size_bytes": 9185
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/relabel_false_acceptances.py",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification",
+      "category": "evaluation",
+      "description": "Classify the 57 challenge-set cases that reached approval.",
+      "size_bytes": 6496
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T075618_f1fbe862.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5143
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T075622_386e6dad.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5174
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T075716_3e93d5a6.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5341
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T075720_b21b382a.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5154
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T080853_37d5f7ca.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5132
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T080951_c2f1baf9.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5338
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T080954_abe8174f.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5112
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081040_36668baa.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5762
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081125_7afcc935.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5671
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081210_1d9d4e16.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5783
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081446_4840fd51.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5413
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081451_3b33aa3f.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5362
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081456_47e4fbd2.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5371
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081541_1c586fa9.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5487
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081801_31d82cfb.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5491
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082123_8d292c7e.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5163
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082247_5cac8250.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5357
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082301_80aef705.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5384
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082421_5767d7d8.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4801
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082519_4c4d3823.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5697
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082603_3340fe53.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5397
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082647_9d23cfb4.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5768
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083029_aacf1f81.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5414
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083043_96e6dd9b.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5379
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083142_f058093a.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5411
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083310_61892606.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5025
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083324_a6506e06.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5510
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091250_4a775f60.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5150
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091300_939aa0b8.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5176
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091448_7d601a26.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5132
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091458_007cc148.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5156
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091527_65eaf44f.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5134
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091654_d06a68f9.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5192
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091704_c7c0e225.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5114
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091836_cd936fa6.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5706
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092154_67ceebe5.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5431
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092332_bfe7b924.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5991
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092524_52fc85ef.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5419
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092534_87915b16.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5153
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092544_4872c212.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5163
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092714_76bbb549.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5401
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092851_4059901a.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5417
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T093021_bddc5a44.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5435
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T093032_41acb28f.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5497
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102342_8942e94b.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5156
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102356_0a411bc0.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5183
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102530_d957f380.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 4987
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102543_f267c1ea.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5158
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102723_d447024e.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5357
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102840_ec5a1b76.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 6007
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102948_996c3e90.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5554
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103052_0917cb03.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5873
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103344_1cdaba89.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5497
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103359_16c1a79b.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5168
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103413_733f39c9.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5017
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103814_5785d87c.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5505
+    },
+    {
+      "path": "evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103828_a265749b.json",
+      "directory": "evaluation/paper_b_revision/challenge_set_classification/run_records",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, \u2026.",
+      "size_bytes": 5139
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_01/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1036
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_02/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1036
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_03/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1036
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_04/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1023
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_05/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/drell_yan_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1036
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_01/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1034
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_02/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1034
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_03/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1034
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_04/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1021
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_05/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1034
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_01/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1035
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_02/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1035
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_03/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1035
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_04/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1022
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_05/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/top_pair_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1035
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_01/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1020
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_02/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1033
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_03/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1033
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_04/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1033
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05/proposal.json",
+      "directory": "evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, \u2026.",
+      "size_bytes": 1033
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/results/rows.csv",
+      "directory": "evaluation/paper_b_revision/condition_d/results",
+      "category": "evaluation",
+      "description": "request_id,workflow_family,proposal_formed,full_status,full_ready,corrections_count,llm_call_count,raw_pass,norm_pass,raw_score,norm_score,physics_ok",
+      "size_bytes": 1851
+    },
+    {
+      "path": "evaluation/paper_b_revision/condition_d/run_condition_d.py",
+      "directory": "evaluation/paper_b_revision/condition_d",
+      "category": "evaluation",
+      "description": "Condition D: the full HEPLocalAgent pipeline with no language model.",
+      "size_bytes": 7164
+    },
+    {
+      "path": "evaluation/paper_b_revision/README.md",
+      "directory": "evaluation/paper_b_revision",
+      "category": "evaluation",
+      "description": "Markdown documentation: Analyses added for the revised HEPLocalAgent paper.",
+      "size_bytes": 1383
     },
     {
       "path": "evaluation/preexecution_scenarios_v1.json",
