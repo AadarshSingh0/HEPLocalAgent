@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-25T06:00:20.559991+00:00`
-- Git branch: `energy-conflict-fix`
-- Base/source commit at generation time: `479db6f487d98adc917b8dfccd53a002bd361f0c`
-- Documented files: `406`
+- Generated: `2026-12-25T06:02:05.150098+00:00`
+- Git branch: `conversational-set`
+- Base/source commit at generation time: `fdf96d1a0ca968df150a443fbd290b2ad8382d3a`
+- Documented files: `430`
 
 ## Runtime architecture
 
@@ -43,6 +43,28 @@ workflow construction, validation, execution, and provenance.
 | `docs` | 5 | Human-readable and machine-readable repository documentation. |
 | `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
 | `evaluation/approval_policy_replay` | 5 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational` | 3 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end` | 19 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/fixtures` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/tests` | 8 | Test-support directory. |
@@ -176,6 +198,184 @@ Repository directory containing the files listed below.
 | `evaluation/approval_policy_replay/replay_v1_1_1.py` | evaluation | Replay the v1.1.1 policy on the recorded challenge-set rows. |
 | `evaluation/approval_policy_replay/replayed_rows_v1_1_0.csv` | evaluation | model,request_id,request_class,recorded_decision,v1_1_0_decision |
 | `evaluation/approval_policy_replay/replayed_rows_v1_1_1.csv` | evaluation | model,request_id,request_class,recorded,v1_1_1 |
+
+### `evaluation/paper_b_conversational`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/README.md` | evaluation | Markdown documentation: Conversational request set. |
+| `evaluation/paper_b_conversational/requests.json` | evaluation | JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests. |
+| `evaluation/paper_b_conversational/run_native_baseline_conversational.py` | evaluation | Run the frozen direct-native baseline (condition A) on the conversational set. |
+
+### `evaluation/paper_b_conversational/results/condition_d`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/rows.csv` | evaluation | request_id,workflow_family,route,proposal_formed,full_status,full_ready,corrections_count,llm_call_count,raw_pass,norm_pass,raw_score,norm_score,physics_ok |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_01/proposal.json` | evaluation | JSON object with top-level keys: process, pythia8, delphes. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_02/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_03/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_04/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_05/proposal.json` | evaluation | JSON object with top-level keys: process, pythia8, delphes. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_01/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_02/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_03/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_04/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_05/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_01/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_02/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_03/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_04/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_05/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_01/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_02/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_03/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_04/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_05/proposal.json` | evaluation | JSON scalar value. |
 
 ### `evaluation/paper_b_end_to_end`
 

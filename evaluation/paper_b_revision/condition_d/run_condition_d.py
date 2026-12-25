@@ -15,6 +15,9 @@ request text alone:
   and Delphes off.
 * If the parser recovers no final state, no proposal can be formed and
   the case is recorded as a failure.
+* Requests that the agent sends to its thin semantic route receive the
+  same facts in that route's format: a ``generate`` line built from the
+  recovered particles, with the recovered Pythia8 and Delphes choices.
 * Any further planner call (repair) returns the same proposal, so no
   model content enters the pipeline at any point.
 
@@ -26,7 +29,7 @@ the same normalization as conditions B and C.
 Usage (repository root, release 1.0.2 checked out):
 
     HEPTOOLBENCH_ROOT=/path/to/HEPToolBench@509205c PYTHONPATH=src:. \
-        python run_condition_d.py OUTPUT_DIR
+        python run_condition_d.py OUTPUT_DIR [REQUESTS_JSON]
 """
 
 from __future__ import annotations
@@ -120,11 +123,27 @@ def proposal_from_request(text: str) -> dict | None:
     }
 
 
-def main(out_dir: str) -> None:
+def semantic_proposal(text: str) -> dict | None:
+    facts = extract_explicit_request_facts(text)
+
+    if not facts.final_particles:
+        return None
+
+    incoming = " ".join(facts.process_incoming or facts.collider_beams or ("p", "p"))
+    return {
+        "process": f"generate {incoming} > {' '.join(facts.final_particles)}",
+        "pythia8": facts.pythia8,
+        "delphes": facts.delphes,
+    }
+
+
+def main(out_dir: str, requests_path: str | None = None) -> None:
     out = Path(out_dir).resolve()
     out.mkdir(parents=True, exist_ok=True)
     heptb = resolve_heptoolbench_root(None)
-    requests = json.loads(REQUESTS.read_text())["requests"]
+    requests = json.loads(
+        Path(requests_path or REQUESTS).read_text()
+    )["requests"]
     rows = []
 
     for req in requests:
@@ -132,8 +151,12 @@ def main(out_dir: str) -> None:
         case_dir = out / "cases" / rid
         case_dir.mkdir(parents=True, exist_ok=True)
         text = req["request_text"]
-        assert determine_route(text) == "full_structured", rid
-        proposal = proposal_from_request(text)
+        route = determine_route(text)
+        proposal = (
+            proposal_from_request(text)
+            if route == "full_structured"
+            else semantic_proposal(text)
+        )
         (case_dir / "proposal.json").write_text(
             json.dumps(proposal, indent=2) + "\n"
         )
@@ -141,6 +164,7 @@ def main(out_dir: str) -> None:
         row = {
             "request_id": rid,
             "workflow_family": req["workflow_family"],
+            "route": route,
             "proposal_formed": proposal is not None,
             "full_status": "",
             "full_ready": False,
@@ -205,4 +229,4 @@ def main(out_dir: str) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(*sys.argv[1:3])
