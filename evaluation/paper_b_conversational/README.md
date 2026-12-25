@@ -41,3 +41,16 @@ server and HEPToolBench checked out at `509205c`:
         evaluation/paper_b_conversational/requests.json
 
 Both live runners support `--dry-run`, `--smoke` and `--resume`.
+
+## Release 1.1.2 and the replay
+
+Under v1.1.1 the semantic route blocked any request without an event
+count and dropped stated seeds, so B and C could not pass even with a
+correct model answer. Release 1.1.2 closes both gaps. Because the
+semantic route makes no further model call, B and C under v1.1.2 follow
+from the recorded first responses of the v1.1.1 run:
+
+    git checkout v1.1.2
+    HEPTOOLBENCH_ROOT=/path/to/HEPToolBench@509205c PYTHONPATH=src:. \
+        python evaluation/paper_b_conversational/replay_first_responses.py \
+        evaluation/paper_b_conversational/results/agent/<run> OUT

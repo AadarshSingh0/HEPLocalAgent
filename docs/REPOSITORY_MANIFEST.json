@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-25T06:02:05.150098+00:00",
+  "generated_at_utc": "2026-12-25T06:17:12.888306+00:00",
   "repository_root": ".",
-  "git_branch": "conversational-set",
-  "source_git_commit": "fdf96d1a0ca968df150a443fbd290b2ad8382d3a",
-  "file_count": 430,
+  "git_branch": "semantic-route-defaults",
+  "source_git_commit": "146be5eaa927128f9ce89c43a940a08795db3e4e",
+  "file_count": 433,
   "files": [
     {
       "path": ".gitignore",
@@ -69,6 +69,13 @@
       "size_bytes": 919
     },
     {
+      "path": "docs/CHANGES_v1.1.2.md",
+      "directory": "docs",
+      "category": "documentation",
+      "description": "Markdown documentation: Changes in v1.1.2.",
+      "size_bytes": 960
+    },
+    {
       "path": "docs/INSTALL_FOR_EVERYONE.md",
       "directory": "docs",
       "category": "documentation",
@@ -122,7 +129,14 @@
       "directory": "evaluation/paper_b_conversational",
       "category": "evaluation",
       "description": "Markdown documentation: Conversational request set.",
-      "size_bytes": 2028
+      "size_bytes": 2631
+    },
+    {
+      "path": "evaluation/paper_b_conversational/replay_first_responses.py",
+      "directory": "evaluation/paper_b_conversational",
+      "category": "evaluation",
+      "description": "Re-derive conditions B and C from recorded first responses.",
+      "size_bytes": 4474
     },
     {
       "path": "evaluation/paper_b_conversational/requests.json",
@@ -2138,7 +2152,7 @@
       "directory": "src/hep_agent/models",
       "category": "production",
       "description": "Thin semantic planning for collider-process requests.",
-      "size_bytes": 21091
+      "size_bytes": 22788
     },
     {
       "path": "src/hep_agent/models/workflow_payload.py",
@@ -2909,6 +2923,13 @@
       "category": "test",
       "description": "Tests for explicit-versus-semantic production routing.",
       "size_bytes": 2707
+    },
+    {
+      "path": "tests/test_semantic_route_defaults.py",
+      "directory": "tests",
+      "category": "test",
+      "description": "Tests for semantic-route defaults, seeds and output names.",
+      "size_bytes": 2287
     },
     {
       "path": "tests/test_stack_runtime.py",
