@@ -22,6 +22,9 @@ D 36 (19 and 12 unmodified). On the 61-unit panel, A, B, C and D pass
 2, 8, 52 and 45. Every unit that C passes and D fails is a
 top-pair-workflow case.
 
+On the conversational set in `evaluation/paper_b_conversational/`, which
+states every process in words, D passes 0 of 20.
+
 ## challenge_set_classification/
 
 Classification of the 57 challenge-set cases that reached approval in

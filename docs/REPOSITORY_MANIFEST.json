@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-25T06:00:20.559991+00:00",
+  "generated_at_utc": "2026-12-25T06:02:05.150098+00:00",
   "repository_root": ".",
-  "git_branch": "energy-conflict-fix",
-  "source_git_commit": "479db6f487d98adc917b8dfccd53a002bd361f0c",
-  "file_count": 406,
+  "git_branch": "conversational-set",
+  "source_git_commit": "fdf96d1a0ca968df150a443fbd290b2ad8382d3a",
+  "file_count": 430,
   "files": [
     {
       "path": ".gitignore",
@@ -116,6 +116,174 @@
       "category": "evaluation",
       "description": "model,request_id,request_class,recorded,v1_1_1",
       "size_bytes": 16660
+    },
+    {
+      "path": "evaluation/paper_b_conversational/README.md",
+      "directory": "evaluation/paper_b_conversational",
+      "category": "evaluation",
+      "description": "Markdown documentation: Conversational request set.",
+      "size_bytes": 2028
+    },
+    {
+      "path": "evaluation/paper_b_conversational/requests.json",
+      "directory": "evaluation/paper_b_conversational",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests.",
+      "size_bytes": 24249
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_01/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: process, pythia8, delphes.",
+      "size_bytes": 78
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_02/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_02",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_03/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_03",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_04/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_04",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_05/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: process, pythia8, delphes.",
+      "size_bytes": 78
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_01/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_01",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_02/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_02",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_03/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_03",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_04/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_04",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_05/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_higgs_jet_05",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_01/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_01",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_02/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_02",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_03/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_03",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_04/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_04",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_05/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_top_pair_05",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_01/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_01",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_02/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_02",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_03/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_03",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_04/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_04",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_05/proposal.json",
+      "directory": "evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_05",
+      "category": "evaluation",
+      "description": "JSON scalar value.",
+      "size_bytes": 5
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/condition_d/rows.csv",
+      "directory": "evaluation/paper_b_conversational/results/condition_d",
+      "category": "evaluation",
+      "description": "request_id,workflow_family,route,proposal_formed,full_status,full_ready,corrections_count,llm_call_count,raw_pass,norm_pass,raw_score,norm_score,physics_ok",
+      "size_bytes": 1673
+    },
+    {
+      "path": "evaluation/paper_b_conversational/run_native_baseline_conversational.py",
+      "directory": "evaluation/paper_b_conversational",
+      "category": "evaluation",
+      "description": "Run the frozen direct-native baseline (condition A) on the conversational set.",
+      "size_bytes": 613
     },
     {
       "path": "evaluation/paper_b_end_to_end/.gitignore",
@@ -1018,14 +1186,14 @@
       "directory": "evaluation/paper_b_revision/condition_d",
       "category": "evaluation",
       "description": "Condition D: the full HEPLocalAgent pipeline with no language model.",
-      "size_bytes": 7164
+      "size_bytes": 7986
     },
     {
       "path": "evaluation/paper_b_revision/README.md",
       "directory": "evaluation/paper_b_revision",
       "category": "evaluation",
       "description": "Markdown documentation: Analyses added for the revised HEPLocalAgent paper.",
-      "size_bytes": 1383
+      "size_bytes": 1506
     },
     {
       "path": "evaluation/preexecution_scenarios_v1.json",
