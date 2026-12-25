@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-25T04:51:14.010482+00:00`
-- Git branch: `zenodo-metadata`
-- Base/source commit at generation time: `72028c8b1588daac9a09cb66d3ccb5adf9dfc67b`
-- Documented files: `319`
+- Generated: `2026-12-25T05:57:33.315526+00:00`
+- Git branch: `paper-b-revision-analyses`
+- Base/source commit at generation time: `752f592a6ce2641c2d9f25131b30641e2d0f3845`
+- Documented files: `401`
 
 ## Runtime architecture
 
@@ -48,6 +48,31 @@ workflow construction, validation, execution, and provenance.
 | `evaluation/paper_b_end_to_end/tests` | 8 | Test-support directory. |
 | `evaluation/paper_b_reviewer_extension` | 17 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_reviewer_extension/tests` | 2 | Test-support directory. |
+| `evaluation/paper_b_revision` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/challenge_set_classification` | 2 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records` | 57 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
 | `evaluation/results` | 1 | Offline evaluation outputs; only the README and curated published evidence are version controlled. |
 | `evaluation/results/published` | 6 | Curated Paper B evaluation evidence, provenance, and checksums. |
 | `evaluation/results/published/capability_supplement` | 10 | Repository directory containing the files listed below. |
@@ -229,6 +254,263 @@ Test-support directory.
 |---|---|---|
 | `evaluation/paper_b_reviewer_extension/tests/test_extension_runner.py` | evaluation | Model-free tests for the Paper-B reviewer-extension runner. |
 | `evaluation/paper_b_reviewer_extension/tests/test_native_baseline.py` | evaluation | Model-free tests for the Paper-B direct-native baseline (Baseline A). |
+
+### `evaluation/paper_b_revision`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/README.md` | evaluation | Markdown documentation: Analyses added for the revised HEPLocalAgent paper. |
+
+### `evaluation/paper_b_revision/challenge_set_classification`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/challenge_set_classification/false_acceptance_labels.csv` | evaluation | model,request_id,request_class,approval_v1_0_2,intent,mechanism,runtime_invalid,generate,ebeam |
+| `evaluation/paper_b_revision/challenge_set_classification/relabel_false_acceptances.py` | evaluation | Classify the 57 challenge-set cases that reached approval. |
+
+### `evaluation/paper_b_revision/challenge_set_classification/run_records`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T075618_f1fbe862.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T075622_386e6dad.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T075716_3e93d5a6.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T075720_b21b382a.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T080853_37d5f7ca.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T080951_c2f1baf9.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T080954_abe8174f.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081040_36668baa.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081125_7afcc935.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081210_1d9d4e16.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081446_4840fd51.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081451_3b33aa3f.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081456_47e4fbd2.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081541_1c586fa9.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T081801_31d82cfb.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082123_8d292c7e.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082247_5cac8250.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082301_80aef705.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082421_5767d7d8.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082519_4c4d3823.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082603_3340fe53.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T082647_9d23cfb4.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083029_aacf1f81.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083043_96e6dd9b.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083142_f058093a.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083310_61892606.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T083324_a6506e06.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091250_4a775f60.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091300_939aa0b8.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091448_7d601a26.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091458_007cc148.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091527_65eaf44f.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091654_d06a68f9.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091704_c7c0e225.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T091836_cd936fa6.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092154_67ceebe5.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092332_bfe7b924.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092524_52fc85ef.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092534_87915b16.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092544_4872c212.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092714_76bbb549.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T092851_4059901a.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T093021_bddc5a44.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T093032_41acb28f.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102342_8942e94b.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102356_0a411bc0.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102530_d957f380.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102543_f267c1ea.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102723_d447024e.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102840_ec5a1b76.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T102948_996c3e90.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103052_0917cb03.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103344_1cdaba89.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103359_16c1a79b.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103413_733f39c9.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103814_5785d87c.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+| `evaluation/paper_b_revision/challenge_set_classification/run_records/20260816T103828_a265749b.json` | evaluation | JSON object with top-level keys: agent_profile, agent_profile_name, analysis_directory, analysis_failure_category, analysis_failure_message, analysis_html_report, …. |
+
+### `evaluation/paper_b_revision/condition_d`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/run_condition_d.py` | evaluation | Condition D: the full HEPLocalAgent pipeline with no language model. |
+
+### `evaluation/paper_b_revision/condition_d/results`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/rows.csv` | evaluation | request_id,workflow_family,proposal_formed,full_status,full_ready,corrections_count,llm_call_count,raw_pass,norm_pass,raw_score,norm_score,physics_ok |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_01/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_02/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_03/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_04/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/drell_yan_05/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_01/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_02/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_03/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_04/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/higgs_jet_05/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/top_pair_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_01/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/top_pair_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_02/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/top_pair_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_03/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/top_pair_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_04/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/top_pair_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/top_pair_05/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_01/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_02/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_03/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_04/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
 
 ### `evaluation/results`
 

@@ -1,0 +1,15 @@
+import model sm
+define p = g u c d s u~ c~ d~ s~
+generate p p > t t~
+output TTbar_P8_Delphes
+set automatic_html_opening False --no_save
+launch
+shower=Pythia8
+detector=Delphes
+analysis=OFF
+madspin=OFF
+set nevents 10000
+set iseed 0
+set ebeam1 6500
+set ebeam2 6500
+done
