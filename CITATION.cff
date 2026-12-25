@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use HEPLocalAgent, please cite it as below."
+title: HEPLocalAgent
+type: software
+authors:
+  - family-names: Singh
+    given-names: Aadarsh
+    affiliation: "Centre for High Energy Physics, Indian Institute of Science, Bengaluru"
+    orcid: "https://orcid.org/0009-0002-9261-8563"
+  - family-names: Vempati
+    given-names: Sudhir K.
+    affiliation: "Centre for High Energy Physics, Indian Institute of Science, Bengaluru"
+version: 1.1.0
+doi: 10.5281/zenodo.25620026
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/AadarshSingh0/HEPLocalAgent"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21904178
+    description: All versions (concept DOI)
+  - type: doi
+    value: 10.5281/zenodo.25620026
+    description: Release v1.1.0
+  - type: doi
+    value: 10.5281/zenodo.25620020
+    description: Release v1.0.2, the version evaluated in the paper, with evaluation harnesses
