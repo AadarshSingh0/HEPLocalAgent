@@ -267,26 +267,111 @@ def _extract_final_particles(
     )
 
 
+_ENERGY_PATTERN = re.compile(r"(\d+(?:\.\d+)?)\s*(tev|gev)\b")
+_PER_BEAM_PATTERN = re.compile(
+    r"\bper[- ]beam\b|\beach beam\b|\bbeam energ(?:y|ies)\b"
+)
+_ENERGY_CONTEXT_PATTERN = re.compile(
+    r"\benerg|\bbeam|\bcent(?:re|er)[- ]of[- ]mass|\bcollid|\bcollision"
+    r"|\bsqrt|√s|\bat\s+(?:a\s+)?$"
+)
+_SCAN_PATTERN = re.compile(r"\bscan\b|\bsteps? of\b|\bfrom\s+\d")
+_LOCAL_WINDOW = 30
+
+
+@dataclass(frozen=True)
+class _EnergyMention:
+    value_gev: float
+    per_beam: bool
+    start: int
+
+
+def _energy_mentions(lower: str) -> list[_EnergyMention]:
+    """Energy values that appear in a collider-energy context."""
+
+    mentions: list[_EnergyMention] = []
+
+    for match in _ENERGY_PATTERN.finditer(lower):
+        value = float(match.group(1))
+        if match.group(2) == "tev":
+            value *= 1000.0
+
+        before = lower[max(0, match.start() - _LOCAL_WINDOW):match.start()]
+        after = lower[match.end():match.end() + _LOCAL_WINDOW]
+
+        if not (
+            _ENERGY_CONTEXT_PATTERN.search(before)
+            or _ENERGY_CONTEXT_PATTERN.search(after)
+        ):
+            continue
+
+        # The meaning is read from the words next to this value, not from
+        # anywhere in the request, so "13 TeV ... 6500 GeV per beam" keeps
+        # 13 TeV as a total energy.
+        per_beam = bool(
+            _PER_BEAM_PATTERN.match(after.strip())
+            or _PER_BEAM_PATTERN.search(before[-20:])
+        )
+        mentions.append(
+            _EnergyMention(value, per_beam, match.start())
+        )
+
+    return mentions
+
+
+def explicit_energy_statements_conflict(text: str) -> bool:
+    """Whether a non-scan request states incompatible collider energies.
+
+    Two statements conflict when they imply different total energies, or
+    when two different per-beam energies are given (an asymmetric
+    collider, which the release does not support).
+    """
+
+    lower = text.lower()
+
+    if _SCAN_PATTERN.search(lower):
+        return False
+
+    mentions = _energy_mentions(lower)
+    per_beam = {m.value_gev for m in mentions if m.per_beam}
+    totals = {
+        m.value_gev if not m.per_beam else 2.0 * m.value_gev
+        for m in mentions
+    }
+
+    return len(per_beam) > 1 or len(totals) > 1
+
+
 def _extract_energy(
     text: str,
 ) -> tuple[float | None, EnergyMeaning | None]:
-    match = re.search(
-        r"(\d+(?:\.\d+)?)\s*(tev|gev)\b",
-        text.lower(),
-    )
+    lower = text.lower()
+
+    if explicit_energy_statements_conflict(text):
+        return None, None
+
+    if not _SCAN_PATTERN.search(lower):
+        mentions = _energy_mentions(lower)
+
+        if mentions:
+            first = mentions[0]
+            return first.value_gev, (
+                EnergyMeaning.PER_BEAM
+                if first.per_beam
+                else EnergyMeaning.TOTAL_CENTER_OF_MASS
+            )
+
+    match = _ENERGY_PATTERN.search(lower)
 
     if match is None:
         return None, None
 
     value = float(match.group(1))
-    unit = match.group(2)
 
-    if unit == "tev":
+    if match.group(2) == "tev":
         value *= 1000.0
 
-    lower = text.lower()
-
-    if re.search(r"\bper[- ]beam\b|\beach beam\b", lower):
+    if _PER_BEAM_PATTERN.search(lower):
         meaning = EnergyMeaning.PER_BEAM
     else:
         meaning = EnergyMeaning.TOTAL_CENTER_OF_MASS
@@ -553,6 +638,21 @@ def validate_request_grounding(
                     path="processes[0].final_particles",
                 )
             )
+
+    if explicit_energy_statements_conflict(user_request):
+        issues.append(
+            ValidationIssue(
+                code="conflicting_energy_statements",
+                message=(
+                    "The request states collider energies that cannot "
+                    "all hold, for example a total energy and a per-beam "
+                    "energy that disagree, or two different beam "
+                    "energies. State one collider energy."
+                ),
+                level=ValidationLevel.ERROR,
+                path="collider.energy",
+            )
+        )
 
     if facts.energy_gev is not None:
         actual_energy = grounded.collider.energy.value_gev
