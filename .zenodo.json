@@ -1,0 +1,32 @@
+{
+  "title": "HEPLocalAgent",
+  "upload_type": "software",
+  "description": "HEPLocalAgent is an open-source local interface that constructs a bounded class of collider-simulation workflows (MadGraph5_aMC@NLO, Pythia8, Delphes, MadAnalysis 5) from natural-language requests. A locally served language model proposes a typed workflow. Deterministic software grounds it against the request, validates it, builds the tool inputs, and runs the workflow only after explicit user approval.",
+  "creators": [
+    {
+      "name": "Singh, Aadarsh",
+      "affiliation": "Centre for High Energy Physics, Indian Institute of Science, Bengaluru",
+      "orcid": "0009-0002-9261-8563"
+    },
+    {
+      "name": "Vempati, Sudhir K.",
+      "affiliation": "Centre for High Energy Physics, Indian Institute of Science, Bengaluru"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "high-energy physics",
+    "collider simulation",
+    "MadGraph",
+    "large language models",
+    "local inference",
+    "scientific workflows"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2608.28244",
+      "relation": "isDescribedBy",
+      "scheme": "arxiv"
+    }
+  ]
+}
