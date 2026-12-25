@@ -590,6 +590,53 @@ def _resolve_stage(
     return False, "validated_default"
 
 
+DEFAULT_SEMANTIC_NEVENTS = 10_000
+
+_SEED_PATTERN = re.compile(
+    r"\b(?:random\s+|iseed\b\s*)?seed\s*(?:=|:|of|to|is)?\s*(\d{1,9})\b",
+    re.IGNORECASE,
+)
+_OUTPUT_NAME_PATTERNS = (
+    re.compile(
+        r"\buse\s+([A-Za-z0-9][A-Za-z0-9_\-]*)\s+as\s+the\s+output"
+        r"\s+(?:directory|folder)\b",
+        re.IGNORECASE,
+    ),
+    re.compile(
+        r"\boutput(?:\s+(?:directory|folder|dir))?\s*(?:named|called|is|:)?"
+        r"\s+([A-Za-z0-9][A-Za-z0-9_\-]*)(?=[\s;,.]|$)",
+        re.IGNORECASE,
+    ),
+)
+_OUTPUT_NAME_STOPWORDS = {
+    "directory", "folder", "dir", "name", "named", "called", "is",
+    "content", "file", "files",
+}
+
+
+def extract_explicit_random_seed(user_request: str) -> int | None:
+    """Return a random seed stated explicitly in the request."""
+
+    match = _SEED_PATTERN.search(user_request)
+    return int(match.group(1)) if match else None
+
+
+def extract_explicit_output_name(user_request: str) -> str | None:
+    """Return an explicitly requested output-directory name.
+
+    Only plain names made of letters, digits, underscores and hyphens are
+    accepted. Anything else, such as a path, is left to the validator and
+    the default name.
+    """
+
+    for pattern in _OUTPUT_NAME_PATTERNS:
+        for match in pattern.finditer(user_request):
+            name = match.group(1)
+            if name.lower() not in _OUTPUT_NAME_STOPWORDS:
+                return name
+    return None
+
+
 def compile_semantic_process_workflow(
     user_request: str,
     process_command: str,
@@ -632,14 +679,15 @@ def compile_semantic_process_workflow(
             ),
         )
 
-    if facts.nevents is None:
-        raise SemanticPlanningError(
-            "missing_event_count",
-            (
-                "An event count is required "
-                "before workflow construction."
-            ),
-        )
+    # An unstated event count takes the same validated default as the
+    # full structured route, so the two routes accept the same requests.
+    nevents = (
+        facts.nevents
+        if facts.nevents is not None
+        else DEFAULT_SEMANTIC_NEVENTS
+    )
+    random_seed = extract_explicit_random_seed(user_request)
+    output_name = extract_explicit_output_name(user_request)
 
     collider_beams = (
         facts.collider_beams
@@ -751,10 +799,10 @@ def compile_semantic_process_workflow(
             }
         ],
         "run": {
-            "nevents": facts.nevents,
-            "random_seed": None,
+            "nevents": nevents,
+            "random_seed": random_seed,
             "timeout_seconds": 1800,
-            "output_name": None,
+            "output_name": output_name,
         },
         "pipeline": {
             "madgraph": True,
@@ -779,7 +827,11 @@ def compile_semantic_process_workflow(
             "processes": (
                 "model_inference"
             ),
-            "run.nevents": "user",
+            "run.nevents": (
+                "user"
+                if facts.nevents is not None
+                else "validated_default"
+            ),
             "pipeline.pythia8": pythia8_source,
             "pipeline.delphes": delphes_source,
             "pipeline.madanalysis": (

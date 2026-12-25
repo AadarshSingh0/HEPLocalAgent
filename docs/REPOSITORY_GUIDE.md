@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-25T06:02:05.150098+00:00`
-- Git branch: `conversational-set`
-- Base/source commit at generation time: `fdf96d1a0ca968df150a443fbd290b2ad8382d3a`
-- Documented files: `430`
+- Generated: `2026-12-25T06:17:12.888306+00:00`
+- Git branch: `semantic-route-defaults`
+- Base/source commit at generation time: `146be5eaa927128f9ce89c43a940a08795db3e4e`
+- Documented files: `433`
 
 ## Runtime architecture
 
@@ -40,10 +40,10 @@ workflow construction, validation, execution, and provenance.
 | `.` | 12 | Repository root containing project metadata, documentation, configuration, source code, tests, and evaluation utilities. |
 | `.streamlit` | 1 | Repository directory containing the files listed below. |
 | `configs` | 2 | Runtime configuration, including agent profiles and local HEP-tool paths. |
-| `docs` | 5 | Human-readable and machine-readable repository documentation. |
+| `docs` | 6 | Human-readable and machine-readable repository documentation. |
 | `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
 | `evaluation/approval_policy_replay` | 5 | Repository directory containing the files listed below. |
-| `evaluation/paper_b_conversational` | 3 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational` | 4 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/condition_d` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_01` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_02` | 1 | Repository directory containing the files listed below. |
@@ -119,7 +119,7 @@ workflow construction, validation, execution, and provenance.
 | `src/hep_agent/schemas` | 6 | Pydantic models defining the internal validated workflow language. |
 | `src/hep_agent/ui` | 6 | Command-line and Streamlit web interfaces. |
 | `src/hep_agent/validation` | 9 | Request grounding, capability checks, workflow validation, artifact validation, and safety checks. |
-| `tests` | 78 | Unit and regression tests for production behavior. |
+| `tests` | 79 | Unit and regression tests for production behavior. |
 | `tests/acceptance` | 2 | Repository directory containing the files listed below. |
 
 ## File inventory
@@ -169,6 +169,7 @@ Human-readable and machine-readable repository documentation.
 | `docs/CHANGES_v0.1.0.md` | documentation | Markdown documentation: HEPLocalAgent v0.1.0 — Architecture and Change Record. |
 | `docs/CHANGES_v1.1.0.md` | documentation | Markdown documentation: Changes in v1.1.0. |
 | `docs/CHANGES_v1.1.1.md` | documentation | Markdown documentation: Changes in v1.1.1. |
+| `docs/CHANGES_v1.1.2.md` | documentation | Markdown documentation: Changes in v1.1.2. |
 | `docs/INSTALL_FOR_EVERYONE.md` | documentation | Markdown documentation: Independent HEPLocalAgent installation. |
 | `docs/MACOS_VALIDATION_HANDOFF.md` | documentation | Markdown documentation: Apple Silicon fresh-stack validation handoff. |
 
@@ -206,6 +207,7 @@ Repository directory containing the files listed below.
 | File | Category | Purpose |
 |---|---|---|
 | `evaluation/paper_b_conversational/README.md` | evaluation | Markdown documentation: Conversational request set. |
+| `evaluation/paper_b_conversational/replay_first_responses.py` | evaluation | Re-derive conditions B and C from recorded first responses. |
 | `evaluation/paper_b_conversational/requests.json` | evaluation | JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests. |
 | `evaluation/paper_b_conversational/run_native_baseline_conversational.py` | evaluation | Run the frozen direct-native baseline (condition A) on the conversational set. |
 
@@ -1118,6 +1120,7 @@ Unit and regression tests for production behavior.
 | `tests/test_semantic_pipeline_intent.py` | test | Tests for model-led pipeline-stage interpretation on the semantic route. |
 | `tests/test_semantic_process.py` | test | Tests for the thin semantic process compiler. |
 | `tests/test_semantic_process_routing.py` | test | Tests for explicit-versus-semantic production routing. |
+| `tests/test_semantic_route_defaults.py` | test | Tests for semantic-route defaults, seeds and output names. |
 | `tests/test_stack_runtime.py` | test | Hermetic tests for the authoritative clone-owned HEP stack contract. |
 | `tests/test_structured_madanalysis.py` | test | Tests for structured deterministic MA5 compilation. |
 | `tests/test_terminal_approval.py` | test | Tests for the terminal approval interface. |
