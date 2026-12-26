@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "granite4:32b-a9b-h",
+  "request_id": "rb_ambig_vague_collider",
+  "response": {
+    "content": "{\n  \"process\": \"generate p p >\",\n  \"pythia8\": \"unspecified\",\n  \"delphes\": \"unspecified\"\n}",
+    "eval_count": 34,
+    "load_duration_ns": 104698411,
+    "model": "granite4:32b-a9b-h",
+    "prompt_eval_count": 475,
+    "total_duration_ns": 13932806997
+  },
+  "route": "semantic"
+}

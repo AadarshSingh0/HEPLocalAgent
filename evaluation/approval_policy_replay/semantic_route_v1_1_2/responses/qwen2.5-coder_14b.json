@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "qwen2.5-coder:14b",
+  "request_id": "rb_ambig_vague_collider",
+  "response": {
+    "content": "{\n  \"process\": \"generate p p > t t~\",\n  \"pythia8\": \"unspecified\",\n  \"delphes\": \"unspecified\"\n}",
+    "eval_count": 37,
+    "load_duration_ns": 140487834,
+    "model": "qwen2.5-coder:14b",
+    "prompt_eval_count": 476,
+    "total_duration_ns": 9314543232
+  },
+  "route": "semantic"
+}
