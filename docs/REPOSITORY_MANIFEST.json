@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-26T06:15:22.310287+00:00",
+  "generated_at_utc": "2026-12-26T06:15:56.564007+00:00",
   "repository_root": ".",
-  "git_branch": "v1.1.3-think-and-sources",
-  "source_git_commit": "d3b77fde6618b8fad697230f36643649a67c3379",
-  "file_count": 529,
+  "git_branch": "newer-model-profile",
+  "source_git_commit": "935f9b80f448d85fe362f4ce8098c5e2238c74d4",
+  "file_count": 531,
   "files": [
     {
       "path": ".gitignore",
@@ -1859,6 +1859,20 @@
       "category": "evaluation",
       "description": "Condition D: the full HEPLocalAgent pipeline with no language model.",
       "size_bytes": 7986
+    },
+    {
+      "path": "evaluation/paper_b_revision/newer_model/profiles.json",
+      "directory": "evaluation/paper_b_revision/newer_model",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: qwen35_27b.",
+      "size_bytes": 216
+    },
+    {
+      "path": "evaluation/paper_b_revision/newer_model/README.md",
+      "directory": "evaluation/paper_b_revision/newer_model",
+      "category": "evaluation",
+      "description": "Markdown documentation: Newer-model check (Qwen3.5 27B, thinking disabled).",
+      "size_bytes": 1820
     },
     {
       "path": "evaluation/paper_b_revision/README.md",

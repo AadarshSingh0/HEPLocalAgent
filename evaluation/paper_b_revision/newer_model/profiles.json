@@ -1,0 +1,10 @@
+{
+  "qwen35_27b": {
+    "primary_model": "qwen3.5:27b",
+    "fallback_model": null,
+    "primary_timeout_seconds": 300,
+    "fallback_timeout_seconds": null,
+    "max_repairs": 2,
+    "max_planner_attempts": 2
+  }
+}
