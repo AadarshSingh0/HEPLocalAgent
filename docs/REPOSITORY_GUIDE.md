@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-26T06:15:22.310287+00:00`
-- Git branch: `v1.1.3-think-and-sources`
-- Base/source commit at generation time: `d3b77fde6618b8fad697230f36643649a67c3379`
-- Documented files: `529`
+- Generated: `2026-12-26T06:15:56.564007+00:00`
+- Git branch: `newer-model-profile`
+- Base/source commit at generation time: `935f9b80f448d85fe362f4ce8098c5e2238c74d4`
+- Documented files: `531`
 
 ## Runtime architecture
 
@@ -180,6 +180,7 @@ workflow construction, validation, execution, and provenance.
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/newer_model` | 2 | Repository directory containing the files listed below. |
 | `evaluation/results` | 1 | Offline evaluation outputs; only the README and curated published evidence are version controlled. |
 | `evaluation/results/published` | 6 | Curated Paper B evaluation evidence, provenance, and checksums. |
 | `evaluation/results/published/capability_supplement` | 10 | Repository directory containing the files listed below. |
@@ -1492,6 +1493,15 @@ Repository directory containing the files listed below.
 | File | Category | Purpose |
 |---|---|---|
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/newer_model`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/newer_model/profiles.json` | evaluation | JSON object with top-level keys: qwen35_27b. |
+| `evaluation/paper_b_revision/newer_model/README.md` | evaluation | Markdown documentation: Newer-model check (Qwen3.5 27B, thinking disabled). |
 
 ### `evaluation/results`
 
