@@ -67,6 +67,18 @@ class OllamaClient:
 
         self.host = resolved_host
 
+        # Thinking-mode models can spend their whole token budget on
+        # hidden reasoning and return empty content. Setting
+        # HEP_AGENT_OLLAMA_THINK=false asks Ollama to disable thinking.
+        think_setting = os.environ.get("HEP_AGENT_OLLAMA_THINK", "")
+        self.think: bool | None = (
+            False
+            if think_setting.strip().lower() in {"0", "false", "no", "off"}
+            else True
+            if think_setting.strip().lower() in {"1", "true", "yes", "on"}
+            else None
+        )
+
     @property
     def chat_url(self) -> str:
         return f"{self.host}/api/chat"
@@ -185,6 +197,9 @@ class OllamaClient:
 
         if response_schema is not None:
             payload["format"] = response_schema
+
+        if self.think is not None:
+            payload["think"] = self.think
 
         request = urllib.request.Request(
             self.chat_url,

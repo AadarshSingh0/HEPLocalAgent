@@ -35,6 +35,12 @@ class SemanticRouteDefaultsTests(unittest.TestCase):
         self.assertEqual(workflow.run.random_seed, 42)
         self.assertEqual(workflow.run.output_name, "TTbar_P8_Delphes")
         self.assertEqual(workflow.run.nevents, 10000)
+        self.assertEqual(
+            workflow.field_sources["run.random_seed"].value, "user"
+        )
+        self.assertEqual(
+            workflow.field_sources["run.output_name"].value, "user"
+        )
 
     def test_seed_phrasings(self) -> None:
         for text, seed in (
