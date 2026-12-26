@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-26T03:44:18.661278+00:00",
+  "generated_at_utc": "2026-12-26T04:27:07.582170+00:00",
   "repository_root": ".",
-  "git_branch": "conversational-results",
-  "source_git_commit": "2f01575ae50a72f3facc3264f0986dfb5ee2c4bc",
-  "file_count": 521,
+  "git_branch": "vague-replay",
+  "source_git_commit": "f9e3a2ba92b7fdb841d2c130e7d9c1e4cabb1d99",
+  "file_count": 526,
   "files": [
     {
       "path": ".gitignore",
@@ -111,6 +111,13 @@
       "size_bytes": 2192
     },
     {
+      "path": "evaluation/approval_policy_replay/replay_v1_1_2.py",
+      "directory": "evaluation/approval_policy_replay",
+      "category": "evaluation",
+      "description": "Replay the v1.1.2 policy on the recorded challenge-set rows.",
+      "size_bytes": 3201
+    },
+    {
       "path": "evaluation/approval_policy_replay/replayed_rows_v1_1_0.csv",
       "directory": "evaluation/approval_policy_replay",
       "category": "evaluation",
@@ -123,6 +130,34 @@
       "category": "evaluation",
       "description": "model,request_id,request_class,recorded,v1_1_1",
       "size_bytes": 16660
+    },
+    {
+      "path": "evaluation/approval_policy_replay/semantic_route_v1_1_2/responses/granite4_32b-a9b-h.json",
+      "directory": "evaluation/approval_policy_replay/semantic_route_v1_1_2/responses",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 449
+    },
+    {
+      "path": "evaluation/approval_policy_replay/semantic_route_v1_1_2/responses/qwen2.5-coder_14b.json",
+      "directory": "evaluation/approval_policy_replay/semantic_route_v1_1_2/responses",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 451
+    },
+    {
+      "path": "evaluation/approval_policy_replay/semantic_route_v1_1_2/responses/qwen2.5-coder_7b.json",
+      "directory": "evaluation/approval_policy_replay/semantic_route_v1_1_2/responses",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 437
+    },
+    {
+      "path": "evaluation/approval_policy_replay/semantic_route_v1_1_2/responses/qwen3-coder-next_Q4_K_M.json",
+      "directory": "evaluation/approval_policy_replay/semantic_route_v1_1_2/responses",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 449
     },
     {
       "path": "evaluation/paper_b_conversational/README.md",

@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-26T03:44:18.661278+00:00`
-- Git branch: `conversational-results`
-- Base/source commit at generation time: `2f01575ae50a72f3facc3264f0986dfb5ee2c4bc`
-- Documented files: `521`
+- Generated: `2026-12-26T04:27:07.582170+00:00`
+- Git branch: `vague-replay`
+- Base/source commit at generation time: `f9e3a2ba92b7fdb841d2c130e7d9c1e4cabb1d99`
+- Documented files: `526`
 
 ## Runtime architecture
 
@@ -42,7 +42,8 @@ workflow construction, validation, execution, and provenance.
 | `configs` | 2 | Runtime configuration, including agent profiles and local HEP-tool paths. |
 | `docs` | 6 | Human-readable and machine-readable repository documentation. |
 | `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
-| `evaluation/approval_policy_replay` | 5 | Repository directory containing the files listed below. |
+| `evaluation/approval_policy_replay` | 6 | Repository directory containing the files listed below. |
+| `evaluation/approval_policy_replay/semantic_route_v1_1_2/responses` | 4 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational` | 4 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/agent/20261225T061119Z` | 3 | Repository directory containing the files listed below. |
@@ -281,8 +282,20 @@ Repository directory containing the files listed below.
 | `evaluation/approval_policy_replay/__init__.py` | evaluation | Python package or support module. |
 | `evaluation/approval_policy_replay/replay_v1_1_0.py` | evaluation | Replay the v1.1.0 approval policy on the recorded challenge-set rows. |
 | `evaluation/approval_policy_replay/replay_v1_1_1.py` | evaluation | Replay the v1.1.1 policy on the recorded challenge-set rows. |
+| `evaluation/approval_policy_replay/replay_v1_1_2.py` | evaluation | Replay the v1.1.2 policy on the recorded challenge-set rows. |
 | `evaluation/approval_policy_replay/replayed_rows_v1_1_0.csv` | evaluation | model,request_id,request_class,recorded_decision,v1_1_0_decision |
 | `evaluation/approval_policy_replay/replayed_rows_v1_1_1.csv` | evaluation | model,request_id,request_class,recorded,v1_1_1 |
+
+### `evaluation/approval_policy_replay/semantic_route_v1_1_2/responses`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/approval_policy_replay/semantic_route_v1_1_2/responses/granite4_32b-a9b-h.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+| `evaluation/approval_policy_replay/semantic_route_v1_1_2/responses/qwen2.5-coder_14b.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+| `evaluation/approval_policy_replay/semantic_route_v1_1_2/responses/qwen2.5-coder_7b.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+| `evaluation/approval_policy_replay/semantic_route_v1_1_2/responses/qwen3-coder-next_Q4_K_M.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
 
 ### `evaluation/paper_b_conversational`
 
