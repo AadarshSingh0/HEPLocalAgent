@@ -832,6 +832,16 @@ def compile_semantic_process_workflow(
                 if facts.nevents is not None
                 else "validated_default"
             ),
+            **(
+                {"run.random_seed": "user"}
+                if random_seed is not None
+                else {}
+            ),
+            **(
+                {"run.output_name": "user"}
+                if output_name is not None
+                else {}
+            ),
             "pipeline.pythia8": pythia8_source,
             "pipeline.delphes": delphes_source,
             "pipeline.madanalysis": (

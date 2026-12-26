@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-26T04:27:07.582170+00:00`
-- Git branch: `vague-replay`
-- Base/source commit at generation time: `f9e3a2ba92b7fdb841d2c130e7d9c1e4cabb1d99`
-- Documented files: `526`
+- Generated: `2026-12-26T06:15:22.310287+00:00`
+- Git branch: `v1.1.3-think-and-sources`
+- Base/source commit at generation time: `d3b77fde6618b8fad697230f36643649a67c3379`
+- Documented files: `529`
 
 ## Runtime architecture
 
@@ -40,7 +40,7 @@ workflow construction, validation, execution, and provenance.
 | `.` | 12 | Repository root containing project metadata, documentation, configuration, source code, tests, and evaluation utilities. |
 | `.streamlit` | 1 | Repository directory containing the files listed below. |
 | `configs` | 2 | Runtime configuration, including agent profiles and local HEP-tool paths. |
-| `docs` | 6 | Human-readable and machine-readable repository documentation. |
+| `docs` | 7 | Human-readable and machine-readable repository documentation. |
 | `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
 | `evaluation/approval_policy_replay` | 6 | Repository directory containing the files listed below. |
 | `evaluation/approval_policy_replay/semantic_route_v1_1_2/responses` | 4 | Repository directory containing the files listed below. |
@@ -155,7 +155,7 @@ workflow construction, validation, execution, and provenance.
 | `evaluation/paper_b_end_to_end/tests` | 8 | Test-support directory. |
 | `evaluation/paper_b_reviewer_extension` | 17 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_reviewer_extension/tests` | 2 | Test-support directory. |
-| `evaluation/paper_b_revision` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision` | 2 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/challenge_set_classification` | 2 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/challenge_set_classification/run_records` | 57 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/condition_d` | 1 | Repository directory containing the files listed below. |
@@ -204,7 +204,7 @@ workflow construction, validation, execution, and provenance.
 | `src/hep_agent/schemas` | 6 | Pydantic models defining the internal validated workflow language. |
 | `src/hep_agent/ui` | 6 | Command-line and Streamlit web interfaces. |
 | `src/hep_agent/validation` | 9 | Request grounding, capability checks, workflow validation, artifact validation, and safety checks. |
-| `tests` | 79 | Unit and regression tests for production behavior. |
+| `tests` | 80 | Unit and regression tests for production behavior. |
 | `tests/acceptance` | 2 | Repository directory containing the files listed below. |
 
 ## File inventory
@@ -255,6 +255,7 @@ Human-readable and machine-readable repository documentation.
 | `docs/CHANGES_v1.1.0.md` | documentation | Markdown documentation: Changes in v1.1.0. |
 | `docs/CHANGES_v1.1.1.md` | documentation | Markdown documentation: Changes in v1.1.1. |
 | `docs/CHANGES_v1.1.2.md` | documentation | Markdown documentation: Changes in v1.1.2. |
+| `docs/CHANGES_v1.1.3.md` | documentation | Markdown documentation: Changes in v1.1.3. |
 | `docs/INSTALL_FOR_EVERYONE.md` | documentation | Markdown documentation: Independent HEPLocalAgent installation. |
 | `docs/MACOS_VALIDATION_HANDOFF.md` | documentation | Markdown documentation: Apple Silicon fresh-stack validation handoff. |
 
@@ -1241,6 +1242,7 @@ Repository directory containing the files listed below.
 | File | Category | Purpose |
 |---|---|---|
 | `evaluation/paper_b_revision/README.md` | evaluation | Markdown documentation: Analyses added for the revised HEPLocalAgent paper. |
+| `evaluation/paper_b_revision/statistics.py` | evaluation | Wilson intervals and family-resampled intervals for the revised paper. |
 
 ### `evaluation/paper_b_revision/challenge_set_classification`
 
@@ -1873,6 +1875,7 @@ Unit and regression tests for production behavior.
 | `tests/test_model_domain_validation.py` | test | Tests for model-relative particle-domain validation. |
 | `tests/test_models.py` | test | Tests for Ollama communication and model profiles. |
 | `tests/test_noninteractive_madgraph.py` | test | Tests for noninteractive MadGraph execution settings. |
+| `tests/test_ollama_think.py` | test | Tests for the optional Ollama thinking switch. |
 | `tests/test_planner.py` | test | Tests for the structured collider planner. |
 | `tests/test_planner_analysis.py` | test | Tests for structured-analysis planner integration. |
 | `tests/test_planner_builtin_models.py` | test | Regression tests for recognised built-in model normalisation. |
