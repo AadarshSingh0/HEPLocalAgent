@@ -1,0 +1,46 @@
+{
+  "hep_agent_version": "1.1.2",
+  "totals": {
+    "granite4:32b-a9b-h": {
+      "usable": 20,
+      "B_raw": 7,
+      "B_norm": 16,
+      "C_raw": 7,
+      "C_norm": 16,
+      "planned": 20
+    },
+    "all": {
+      "usable": 80,
+      "B_raw": 33,
+      "B_norm": 71,
+      "C_raw": 33,
+      "C_norm": 71,
+      "planned": 80,
+      "needs_model_call": 0
+    },
+    "qwen2.5-coder:14b": {
+      "usable": 20,
+      "B_raw": 9,
+      "B_norm": 19,
+      "C_raw": 9,
+      "C_norm": 19,
+      "planned": 20
+    },
+    "qwen2.5-coder:7b": {
+      "usable": 20,
+      "B_raw": 7,
+      "B_norm": 16,
+      "C_raw": 7,
+      "C_norm": 16,
+      "planned": 20
+    },
+    "qwen3-coder-next:Q4_K_M": {
+      "usable": 20,
+      "B_raw": 10,
+      "B_norm": 20,
+      "C_raw": 10,
+      "C_norm": 20,
+      "planned": 20
+    }
+  }
+}

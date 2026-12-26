@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-25T06:17:12.888306+00:00",
+  "generated_at_utc": "2026-12-26T03:44:18.661278+00:00",
   "repository_root": ".",
-  "git_branch": "semantic-route-defaults",
-  "source_git_commit": "146be5eaa927128f9ce89c43a940a08795db3e4e",
-  "file_count": 433,
+  "git_branch": "conversational-results",
+  "source_git_commit": "2f01575ae50a72f3facc3264f0986dfb5ee2c4bc",
+  "file_count": 521,
   "files": [
     {
       "path": ".gitignore",
@@ -144,6 +144,587 @@
       "category": "evaluation",
       "description": "JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests.",
       "size_bytes": 24249
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 453
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 449
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 442
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 443
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 443
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 446
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 446
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 446
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 446
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 434
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 446
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 446
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 434
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 434
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 434
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 434
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 435
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 435
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 435
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 436
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 437
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 453
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 453
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 453
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 441
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 432
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 451
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 450
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 432
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 450
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 450
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 450
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 450
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 450
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 444
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 439
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 439
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 439
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 439
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 439
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 426
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 426
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 426
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 426
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 426
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 429
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 425
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 424
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 425
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 442
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 424
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 424
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 426
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 424
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 426
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 430
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 435
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 430
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 430
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 430
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 451
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 447
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 447
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 447
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 447
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_01/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_01",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_02/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_02",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 435
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_03/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_03",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 435
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_04/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_04",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 435
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_05/initial_raw_response.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_05",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route.",
+      "size_bytes": 445
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/infrastructure_attempts.jsonl",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z",
+      "category": "evaluation",
+      "description": "{\"attempt\": 1, \"error\": \"OllamaClientError: The Ollama request timed out.\", \"model\": \"qwen3-coder-next:Q4_K_M\", \"outcome\": \"timeout\", \"raw_path\": \"evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_",
+      "size_bytes": 357
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/manifest.json",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: evaluation_version, fallback_model, generation_settings, heplocalagent_git_dirty, heplocalagent_git_sha, heptoolbench_git_dirty, \u2026.",
+      "size_bytes": 6621
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/rows.csv",
+      "directory": "evaluation/paper_b_conversational/results/agent/20261225T061119Z",
+      "category": "evaluation",
+      "description": "evaluation_version,timestamp,heplocalagent_git_sha,heptoolbench_git_sha,model,ollama_host,model_metadata_path,request_id,workflow_family,paraphrase_index,request_text,benchmark_task_id,scorer_path,planner_route,initial_model_raw_path,initia",
+      "size_bytes": 116432
     },
     {
       "path": "evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_01/proposal.json",
@@ -291,6 +872,41 @@
       "category": "evaluation",
       "description": "request_id,workflow_family,route,proposal_formed,full_status,full_ready,corrections_count,llm_call_count,raw_pass,norm_pass,raw_score,norm_score,physics_ok",
       "size_bytes": 1673
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/native/20261225T063346Z/manifest.json",
+      "directory": "evaluation/paper_b_conversational/results/native/20261225T063346Z",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: design_sha256, evaluation_version, heplocalagent_git_sha, models, ollama_host, primary_requests_sha256, \u2026.",
+      "size_bytes": 632
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/native/20261225T063346Z/rows.csv",
+      "directory": "evaluation/paper_b_conversational/results/native/20261225T063346Z",
+      "category": "evaluation",
+      "description": "evaluation_version,timestamp,model,ollama_host,request_id,workflow_family,benchmark_task_id,request_text,row_kind,infrastructure_attempts,first_call_error,raw_output_path,task_pass,task_pass_raw,normalized_score,raw_score,normalized_artifac",
+      "size_bytes": 78380
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/README.md",
+      "directory": "evaluation/paper_b_conversational/results",
+      "category": "evaluation",
+      "description": "Markdown documentation: Conversational-set results.",
+      "size_bytes": 820
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/replay_v1_1_2/rows.csv",
+      "directory": "evaluation/paper_b_conversational/results/replay_v1_1_2",
+      "category": "evaluation",
+      "description": "model,request_id,usable,status,B_raw,B_norm,C_raw,C_norm",
+      "size_bytes": 6757
+    },
+    {
+      "path": "evaluation/paper_b_conversational/results/replay_v1_1_2/summary.json",
+      "directory": "evaluation/paper_b_conversational/results/replay_v1_1_2",
+      "category": "evaluation",
+      "description": "JSON object with top-level keys: hep_agent_version, totals.",
+      "size_bytes": 828
     },
     {
       "path": "evaluation/paper_b_conversational/run_native_baseline_conversational.py",

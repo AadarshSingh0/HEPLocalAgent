@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "granite4:32b-a9b-h",
+  "request_id": "conv_drell_yan_03",
+  "response": {
+    "content": "{\"process\": \"generate p p > l+ l- [QCD]\", \"pythia8\": \"unspecified\", \"delphes\": \"unspecified\"}",
+    "eval_count": 36,
+    "load_duration_ns": 96798039,
+    "model": "granite4:32b-a9b-h",
+    "prompt_eval_count": 519,
+    "total_duration_ns": 13847589625
+  },
+  "route": "semantic"
+}

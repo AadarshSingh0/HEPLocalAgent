@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-25T06:17:12.888306+00:00`
-- Git branch: `semantic-route-defaults`
-- Base/source commit at generation time: `146be5eaa927128f9ce89c43a940a08795db3e4e`
-- Documented files: `433`
+- Generated: `2026-12-26T03:44:18.661278+00:00`
+- Git branch: `conversational-results`
+- Base/source commit at generation time: `2f01575ae50a72f3facc3264f0986dfb5ee2c4bc`
+- Documented files: `521`
 
 ## Runtime architecture
 
@@ -44,6 +44,88 @@ workflow construction, validation, execution, and provenance.
 | `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
 | `evaluation/approval_policy_replay` | 5 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational` | 4 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z` | 3 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_01` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_02` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/condition_d` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_01` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/condition_d/cases/conv_drell_yan_02` | 1 | Repository directory containing the files listed below. |
@@ -65,6 +147,8 @@ workflow construction, validation, execution, and provenance.
 | `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/native/20261225T063346Z` | 2 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_conversational/results/replay_v1_1_2` | 2 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end` | 19 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/fixtures` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/tests` | 8 | Test-support directory. |
@@ -210,6 +294,664 @@ Repository directory containing the files listed below.
 | `evaluation/paper_b_conversational/replay_first_responses.py` | evaluation | Re-derive conditions B and C from recorded first responses. |
 | `evaluation/paper_b_conversational/requests.json` | evaluation | JSON object with top-level keys: evaluation_version, frozen_on, scope_note, requests. |
 | `evaluation/paper_b_conversational/run_native_baseline_conversational.py` | evaluation | Run the frozen direct-native baseline (condition A) on the conversational set. |
+
+### `evaluation/paper_b_conversational/results`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/README.md` | evaluation | Markdown documentation: Conversational-set results. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/infrastructure_attempts.jsonl` | evaluation | {"attempt": 1, "error": "OllamaClientError: The Ollama request timed out.", "model": "qwen3-coder-next:Q4_K_M", "outcome": "timeout", "raw_path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_ |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/manifest.json` | evaluation | JSON object with top-level keys: evaluation_version, fallback_model, generation_settings, heplocalagent_git_dirty, heplocalagent_git_sha, heptoolbench_git_dirty, …. |
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/rows.csv` | evaluation | evaluation_version,timestamp,heplocalagent_git_sha,heptoolbench_git_sha,model,ollama_host,model_metadata_path,request_id,workflow_family,paraphrase_index,request_text,benchmark_task_id,scorer_path,planner_route,initial_model_raw_path,initia |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_drell_yan_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_higgs_jet_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_top_pair_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/granite4_32b-a9b-h/conv_ttbar_workflow_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_drell_yan_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_higgs_jet_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_top_pair_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_14b/conv_ttbar_workflow_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_drell_yan_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_higgs_jet_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_top_pair_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen2.5-coder_7b/conv_ttbar_workflow_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_higgs_jet_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_top_pair_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_01`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_01/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_02`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_02/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_03`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_03/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_04`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_04/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
+
+### `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_05`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_ttbar_workflow_05/initial_raw_response.json` | evaluation | JSON object with top-level keys: attempt, first_call_error, model, request_id, response, route. |
 
 ### `evaluation/paper_b_conversational/results/condition_d`
 
@@ -378,6 +1120,24 @@ Repository directory containing the files listed below.
 | File | Category | Purpose |
 |---|---|---|
 | `evaluation/paper_b_conversational/results/condition_d/cases/conv_ttbar_workflow_05/proposal.json` | evaluation | JSON scalar value. |
+
+### `evaluation/paper_b_conversational/results/native/20261225T063346Z`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/native/20261225T063346Z/manifest.json` | evaluation | JSON object with top-level keys: design_sha256, evaluation_version, heplocalagent_git_sha, models, ollama_host, primary_requests_sha256, …. |
+| `evaluation/paper_b_conversational/results/native/20261225T063346Z/rows.csv` | evaluation | evaluation_version,timestamp,model,ollama_host,request_id,workflow_family,benchmark_task_id,request_text,row_kind,infrastructure_attempts,first_call_error,raw_output_path,task_pass,task_pass_raw,normalized_score,raw_score,normalized_artifac |
+
+### `evaluation/paper_b_conversational/results/replay_v1_1_2`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_conversational/results/replay_v1_1_2/rows.csv` | evaluation | model,request_id,usable,status,B_raw,B_norm,C_raw,C_norm |
+| `evaluation/paper_b_conversational/results/replay_v1_1_2/summary.json` | evaluation | JSON object with top-level keys: hep_agent_version, totals. |
 
 ### `evaluation/paper_b_end_to_end`
 
