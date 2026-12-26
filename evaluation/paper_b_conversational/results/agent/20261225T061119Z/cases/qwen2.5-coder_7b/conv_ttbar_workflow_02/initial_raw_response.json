@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "qwen2.5-coder:7b",
+  "request_id": "conv_ttbar_workflow_02",
+  "response": {
+    "content": "{\n  \"process\": \"generate p p > t t~, QCD\",\n  \"pythia8\": \"on\",\n  \"delphes\": \"on\"\n}",
+    "eval_count": 37,
+    "load_duration_ns": 149526556,
+    "model": "qwen2.5-coder:7b",
+    "prompt_eval_count": 582,
+    "total_duration_ns": 4963426811
+  },
+  "route": "semantic"
+}

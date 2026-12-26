@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "granite4:32b-a9b-h",
+  "request_id": "conv_higgs_jet_03",
+  "response": {
+    "content": "{\n  \"process\": \"generate p p > h j\",\n  \"pythia8\": \"unspecified\",\n  \"delphes\": \"unspecified\"\n}",
+    "eval_count": 36,
+    "load_duration_ns": 91451990,
+    "model": "granite4:32b-a9b-h",
+    "prompt_eval_count": 512,
+    "total_duration_ns": 14329737567
+  },
+  "route": "semantic"
+}

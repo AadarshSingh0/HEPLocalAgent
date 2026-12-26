@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "qwen2.5-coder:14b",
+  "request_id": "conv_higgs_jet_03",
+  "response": {
+    "content": "{\n    \"process\": \"generate p p > h j\",\n    \"pythia8\": \"unspecified\",\n    \"delphes\": \"unspecified\"\n}",
+    "eval_count": 36,
+    "load_duration_ns": 145858675,
+    "model": "qwen2.5-coder:14b",
+    "prompt_eval_count": 513,
+    "total_duration_ns": 9670303276
+  },
+  "route": "semantic"
+}

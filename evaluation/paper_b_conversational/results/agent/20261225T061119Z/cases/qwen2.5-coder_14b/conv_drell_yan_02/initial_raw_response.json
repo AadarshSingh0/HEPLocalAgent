@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "qwen2.5-coder:14b",
+  "request_id": "conv_drell_yan_02",
+  "response": {
+    "content": "{\n    \"process\": \"generate p p > e+ e-\",\n    \"pythia8\": \"unspecified\",\n    \"delphes\": \"unspecified\"\n}",
+    "eval_count": 38,
+    "load_duration_ns": 143602452,
+    "model": "qwen2.5-coder:14b",
+    "prompt_eval_count": 516,
+    "total_duration_ns": 10131440883
+  },
+  "route": "semantic"
+}

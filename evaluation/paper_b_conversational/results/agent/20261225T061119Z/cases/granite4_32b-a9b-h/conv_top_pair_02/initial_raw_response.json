@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "granite4:32b-a9b-h",
+  "request_id": "conv_top_pair_02",
+  "response": {
+    "content": "{\n  \"process\": \"generate p p > t t~\",\n  \"pythia8\": \"unspecified\",\n  \"delphes\": \"unspecified\"\n}",
+    "eval_count": 37,
+    "load_duration_ns": 97319360,
+    "model": "granite4:32b-a9b-h",
+    "prompt_eval_count": 515,
+    "total_duration_ns": 14108757057
+  },
+  "route": "semantic"
+}

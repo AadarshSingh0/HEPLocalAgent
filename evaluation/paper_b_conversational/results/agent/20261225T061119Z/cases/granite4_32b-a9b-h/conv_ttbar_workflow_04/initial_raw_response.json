@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "granite4:32b-a9b-h",
+  "request_id": "conv_ttbar_workflow_04",
+  "response": {
+    "content": "{\n  \"process\": \"generate p p > t t~\",\n  \"pythia8\": \"on\",\n  \"delphes\": \"on\"\n}",
+    "eval_count": 35,
+    "load_duration_ns": 107828027,
+    "model": "granite4:32b-a9b-h",
+    "prompt_eval_count": 577,
+    "total_duration_ns": 14214209843
+  },
+  "route": "semantic"
+}

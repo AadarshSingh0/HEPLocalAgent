@@ -1,0 +1,1 @@
+{"attempt": 1, "error": "OllamaClientError: The Ollama request timed out.", "model": "qwen3-coder-next:Q4_K_M", "outcome": "timeout", "raw_path": "evaluation/paper_b_conversational/results/agent/20261225T061119Z/cases/qwen3-coder-next_Q4_K_M/conv_drell_yan_01/initial_attempt_1.json", "request_id": "conv_drell_yan_01", "timestamp_utc": "20261225T061550Z"}

@@ -11,8 +11,8 @@ authors:
     given-names: Sudhir K.
     affiliation: "Centre for High Energy Physics, Indian Institute of Science, Bengaluru"
 version: 1.1.2
-doi: 10.5281/zenodo.25620026
-date-released: 2026-12-25
+doi: 10.5281/zenodo.25633413
+date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/AadarshSingh0/HEPLocalAgent"
 identifiers:
@@ -20,8 +20,8 @@ identifiers:
     value: 10.5281/zenodo.21904178
     description: All versions (concept DOI)
   - type: doi
-    value: 10.5281/zenodo.25620026
-    description: Release v1.1.0
+    value: 10.5281/zenodo.25633413
+    description: Release v1.1.2
   - type: doi
     value: 10.5281/zenodo.25620020
     description: Release v1.0.2, the version evaluated in the paper, with evaluation harnesses

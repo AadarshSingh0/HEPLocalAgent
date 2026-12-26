@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "first_call_error": null,
+  "model": "qwen2.5-coder:7b",
+  "request_id": "conv_top_pair_03",
+  "response": {
+    "content": "{\n  \"process\": \"generate p p > t t~\",\n  \"pythia8\": \"off\",\n  \"delphes\": \"off\"\n}",
+    "eval_count": 35,
+    "load_duration_ns": 136612227,
+    "model": "qwen2.5-coder:7b",
+    "prompt_eval_count": 516,
+    "total_duration_ns": 4376219918
+  },
+  "route": "semantic"
+}
