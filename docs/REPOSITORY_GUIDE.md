@@ -7,9 +7,9 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-26T06:15:56.564007+00:00`
-- Git branch: `newer-model-profile`
-- Base/source commit at generation time: `935f9b80f448d85fe362f4ce8098c5e2238c74d4`
+- Generated: `2026-12-26T09:54:42.921878+00:00`
+- Git branch: `declare-six`
+- Base/source commit at generation time: `3f8fdf5a2125264a903e9d088e74c5bb1ba0c4d4`
 - Documented files: `531`
 
 ## Runtime architecture

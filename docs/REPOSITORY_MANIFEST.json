@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-26T06:15:56.564007+00:00",
+  "generated_at_utc": "2026-12-26T09:54:42.921878+00:00",
   "repository_root": ".",
-  "git_branch": "newer-model-profile",
-  "source_git_commit": "935f9b80f448d85fe362f4ce8098c5e2238c74d4",
+  "git_branch": "declare-six",
+  "source_git_commit": "3f8fdf5a2125264a903e9d088e74c5bb1ba0c4d4",
   "file_count": 531,
   "files": [
     {
@@ -2474,7 +2474,7 @@
       "directory": ".",
       "category": "package metadata",
       "description": "TOML project or tool configuration.",
-      "size_bytes": 624
+      "size_bytes": 780
     },
     {
       "path": "README.md",
@@ -2495,7 +2495,7 @@
       "directory": ".",
       "category": "package metadata",
       "description": "pydantic>=2.7,<3",
-      "size_bytes": 17
+      "size_bytes": 30
     },
     {
       "path": "run_agent.sh",
