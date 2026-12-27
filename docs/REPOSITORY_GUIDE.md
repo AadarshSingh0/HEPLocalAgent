@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-27T04:22:31.295623+00:00`
-- Git branch: `evaluation-newer-model-physics-validation`
-- Base/source commit at generation time: `e6aacbb6561b10c1931497b39d2d64edca2ac7b3`
-- Documented files: `569`
+- Generated: `2026-12-27T04:23:07.285354+00:00`
+- Git branch: `release-1.1.4`
+- Base/source commit at generation time: `9eb8623e543d0285726a407543d9299633c73457`
+- Documented files: `570`
 
 ## Runtime architecture
 
@@ -40,7 +40,7 @@ workflow construction, validation, execution, and provenance.
 | `.` | 12 | Repository root containing project metadata, documentation, configuration, source code, tests, and evaluation utilities. |
 | `.streamlit` | 1 | Repository directory containing the files listed below. |
 | `configs` | 2 | Runtime configuration, including agent profiles and local HEP-tool paths. |
-| `docs` | 7 | Human-readable and machine-readable repository documentation. |
+| `docs` | 8 | Human-readable and machine-readable repository documentation. |
 | `evaluation` | 8 | Offline evaluation scenarios and runners. These files measure agent behavior but are not required by the production runtime. |
 | `evaluation/approval_policy_replay` | 6 | Repository directory containing the files listed below. |
 | `evaluation/approval_policy_replay/semantic_route_v1_1_2/responses` | 4 | Repository directory containing the files listed below. |
@@ -269,6 +269,7 @@ Human-readable and machine-readable repository documentation.
 | `docs/CHANGES_v1.1.1.md` | documentation | Markdown documentation: Changes in v1.1.1. |
 | `docs/CHANGES_v1.1.2.md` | documentation | Markdown documentation: Changes in v1.1.2. |
 | `docs/CHANGES_v1.1.3.md` | documentation | Markdown documentation: Changes in v1.1.3. |
+| `docs/CHANGES_v1.1.4.md` | documentation | Markdown documentation: Changes in v1.1.4. |
 | `docs/INSTALL_FOR_EVERYONE.md` | documentation | Markdown documentation: Independent HEPLocalAgent installation. |
 | `docs/MACOS_VALIDATION_HANDOFF.md` | documentation | Markdown documentation: Apple Silicon fresh-stack validation handoff. |
 
