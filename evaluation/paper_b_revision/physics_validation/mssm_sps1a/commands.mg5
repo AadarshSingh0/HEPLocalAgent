@@ -1,0 +1,13 @@
+import model <HEPLOCALAGENT_ROOT>/.hep-stack/madgraph/models/MSSM_SLHA2
+generate p p > x1+ x1-
+output pp_x1pm_x1pm
+set automatic_html_opening False --no_save
+launch pp_x1pm_x1pm
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 100
+set iseed 1
+set ebeam1 6500
+set ebeam2 6500
+done

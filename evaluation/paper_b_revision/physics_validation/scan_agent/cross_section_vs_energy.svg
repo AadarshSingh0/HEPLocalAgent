@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="32" text-anchor="middle" font-family="sans-serif" font-size="22">Cross section versus collider energy</text>
+<line x1="95" y1="60" x2="95" y2="475" stroke="black"/>
+<line x1="95" y1="475" x2="860" y2="475" stroke="black"/>
+<polyline points="95.00,380.80 204.29,353.14 313.57,320.56 422.86,283.73 532.14,240.97 641.43,195.04 750.71,144.55 860.00,88.62" fill="none" stroke="black" stroke-width="2"/>
+<line x1="95.00" y1="380.64" x2="95.00" y2="380.97" stroke="black"/>
+<line x1="90.00" y1="380.64" x2="100.00" y2="380.64" stroke="black"/>
+<line x1="90.00" y1="380.97" x2="100.00" y2="380.97" stroke="black"/>
+<circle cx="95.00" cy="380.80" r="4.5" fill="black"/>
+<line x1="204.29" y1="352.92" x2="204.29" y2="353.35" stroke="black"/>
+<line x1="199.29" y1="352.92" x2="209.29" y2="352.92" stroke="black"/>
+<line x1="199.29" y1="353.35" x2="209.29" y2="353.35" stroke="black"/>
+<circle cx="204.29" cy="353.14" r="4.5" fill="black"/>
+<line x1="313.57" y1="320.25" x2="313.57" y2="320.87" stroke="black"/>
+<line x1="308.57" y1="320.25" x2="318.57" y2="320.25" stroke="black"/>
+<line x1="308.57" y1="320.87" x2="318.57" y2="320.87" stroke="black"/>
+<circle cx="313.57" cy="320.56" r="4.5" fill="black"/>
+<line x1="422.86" y1="283.03" x2="422.86" y2="284.43" stroke="black"/>
+<line x1="417.86" y1="283.03" x2="427.86" y2="283.03" stroke="black"/>
+<line x1="417.86" y1="284.43" x2="427.86" y2="284.43" stroke="black"/>
+<circle cx="422.86" cy="283.73" r="4.5" fill="black"/>
+<line x1="532.14" y1="240.48" x2="532.14" y2="241.47" stroke="black"/>
+<line x1="527.14" y1="240.48" x2="537.14" y2="240.48" stroke="black"/>
+<line x1="527.14" y1="241.47" x2="537.14" y2="241.47" stroke="black"/>
+<circle cx="532.14" cy="240.97" r="4.5" fill="black"/>
+<line x1="641.43" y1="194.44" x2="641.43" y2="195.63" stroke="black"/>
+<line x1="636.43" y1="194.44" x2="646.43" y2="194.44" stroke="black"/>
+<line x1="636.43" y1="195.63" x2="646.43" y2="195.63" stroke="black"/>
+<circle cx="641.43" cy="195.04" r="4.5" fill="black"/>
+<line x1="750.71" y1="143.92" x2="750.71" y2="145.19" stroke="black"/>
+<line x1="745.71" y1="143.92" x2="755.71" y2="143.92" stroke="black"/>
+<line x1="745.71" y1="145.19" x2="755.71" y2="145.19" stroke="black"/>
+<circle cx="750.71" cy="144.55" r="4.5" fill="black"/>
+<line x1="860.00" y1="87.71" x2="860.00" y2="89.53" stroke="black"/>
+<line x1="855.00" y1="87.71" x2="865.00" y2="87.71" stroke="black"/>
+<line x1="855.00" y1="89.53" x2="865.00" y2="89.53" stroke="black"/>
+<circle cx="860.00" cy="88.62" r="4.5" fill="black"/>
+<line x1="95.00" y1="475" x2="95.00" y2="481" stroke="black"/>
+<text x="95.00" y="500" text-anchor="middle" font-family="sans-serif" font-size="13">7</text>
+<line x1="248.00" y1="475" x2="248.00" y2="481" stroke="black"/>
+<text x="248.00" y="500" text-anchor="middle" font-family="sans-serif" font-size="13">8.4</text>
+<line x1="401.00" y1="475" x2="401.00" y2="481" stroke="black"/>
+<text x="401.00" y="500" text-anchor="middle" font-family="sans-serif" font-size="13">9.8</text>
+<line x1="554.00" y1="475" x2="554.00" y2="481" stroke="black"/>
+<text x="554.00" y="500" text-anchor="middle" font-family="sans-serif" font-size="13">11.2</text>
+<line x1="707.00" y1="475" x2="707.00" y2="481" stroke="black"/>
+<text x="707.00" y="500" text-anchor="middle" font-family="sans-serif" font-size="13">12.6</text>
+<line x1="860.00" y1="475" x2="860.00" y2="481" stroke="black"/>
+<text x="860.00" y="500" text-anchor="middle" font-family="sans-serif" font-size="13">14</text>
+<line x1="89" y1="475.00" x2="95" y2="475.00" stroke="black"/>
+<text x="83" y="479.00" text-anchor="end" font-family="sans-serif" font-size="13">-47.79</text>
+<line x1="89" y1="392.00" x2="95" y2="392.00" stroke="black"/>
+<text x="83" y="396.00" text-anchor="end" font-family="sans-serif" font-size="13">90.8</text>
+<line x1="89" y1="309.00" x2="95" y2="309.00" stroke="black"/>
+<text x="83" y="313.00" text-anchor="end" font-family="sans-serif" font-size="13">229.4</text>
+<line x1="89" y1="226.00" x2="95" y2="226.00" stroke="black"/>
+<text x="83" y="230.00" text-anchor="end" font-family="sans-serif" font-size="13">368</text>
+<line x1="89" y1="143.00" x2="95" y2="143.00" stroke="black"/>
+<text x="83" y="147.00" text-anchor="end" font-family="sans-serif" font-size="13">506.6</text>
+<line x1="89" y1="60.00" x2="95" y2="60.00" stroke="black"/>
+<text x="83" y="64.00" text-anchor="end" font-family="sans-serif" font-size="13">645.2</text>
+<text x="477.5" y="535" text-anchor="middle" font-family="sans-serif" font-size="16">Centre-of-mass energy [TeV]</text>
+<text x="24" y="267.5" text-anchor="middle" font-family="sans-serif" font-size="16" transform="rotate(-90 24 267.5)">Cross section [pb]</text>
+</svg>

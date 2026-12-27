@@ -1,0 +1,13 @@
+import model sm
+generate p p > t t~
+output hep_energy_scan_scan_005_11000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_005_11000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 305
+set ebeam1 5500
+set ebeam2 5500
+done

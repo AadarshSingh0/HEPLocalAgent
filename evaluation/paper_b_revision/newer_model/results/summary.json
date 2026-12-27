@@ -1,0 +1,84 @@
+{
+  "primary": {
+    "planned": 20,
+    "A": {
+      "usable": 18,
+      "pass": 6,
+      "pass_raw": 6,
+      "wilson95_percent": [
+        16.3,
+        56.3
+      ]
+    },
+    "B": {
+      "usable": 19,
+      "pass": 19,
+      "pass_raw": 10,
+      "wilson95_percent": [
+        83.2,
+        100.0
+      ]
+    },
+    "C": {
+      "usable": 19,
+      "pass": 19,
+      "pass_raw": 10,
+      "wilson95_percent": [
+        83.2,
+        100.0
+      ]
+    },
+    "paired_A_C": {
+      "units": 17,
+      "A_pass": 6,
+      "C_pass": 17
+    },
+    "B_equals_C_every_case": true,
+    "corrections_total": 0,
+    "repair_attempts_total": 0,
+    "invalid_passed": 0,
+    "C_failures": {}
+  },
+  "conversational": {
+    "planned": 20,
+    "A": {
+      "usable": 18,
+      "pass": 5,
+      "pass_raw": 5,
+      "wilson95_percent": [
+        12.5,
+        50.9
+      ]
+    },
+    "B": {
+      "usable": 20,
+      "pass": 19,
+      "pass_raw": 9,
+      "wilson95_percent": [
+        76.4,
+        99.1
+      ]
+    },
+    "C": {
+      "usable": 20,
+      "pass": 19,
+      "pass_raw": 9,
+      "wilson95_percent": [
+        76.4,
+        99.1
+      ]
+    },
+    "paired_A_C": {
+      "units": 18,
+      "A_pass": 5,
+      "C_pass": 17
+    },
+    "B_equals_C_every_case": true,
+    "corrections_total": 0,
+    "repair_attempts_total": 0,
+    "invalid_passed": 0,
+    "C_failures": {
+      "conv_drell_yan_03": "unknown_model_particle,unsafe_particle_name"
+    }
+  }
+}

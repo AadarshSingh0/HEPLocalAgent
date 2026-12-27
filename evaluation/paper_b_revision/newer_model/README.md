@@ -32,3 +32,23 @@ repository root at v1.1.3, writing results to the vol drive.
         --models qwen3.5:27b --results-dir $OUT/native_paper_b_end_to_end
     PYTHONPATH=src:. python evaluation/paper_b_conversational/run_native_baseline_conversational.py \
         --models qwen3.5:27b --results-dir $OUT/native_paper_b_conversational
+
+## Results
+
+The runs finished on 27 December 2026 at commit 3f8fdf5 (v1.1.3).
+`results/` holds the rows, manifests and server-failure logs of the four
+runs, with the Ollama host and local paths replaced by placeholders.
+Per-case raw responses and artifacts stay on the evaluation server.
+`python evaluation/paper_b_revision/newer_model/summarize.py` recomputes
+`results/summary.json`.
+
+| Set | A (direct native) | B (builder) | C (full agent) |
+|---|---|---|---|
+| Primary, 20 requests | 6/18 | 19/19 | 19/19 |
+| Conversational, 20 requests | 5/18 | 19/20 | 19/20 |
+
+Counts are after normalization; denominators exclude cases with no
+response within three attempts (5 of 80). B and C agree on every case,
+no correction or repair call was made, and no invalid artifact reached
+approval. The one C failure is a proposed decay chain that the semantic
+route rejects before approval.
