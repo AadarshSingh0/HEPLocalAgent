@@ -1,0 +1,516 @@
+[Markdown] <style>
+/* Container holding the tab buttons. */
+div[data-baseweb="tab-list"] {
+    gap: 0.55rem;
+    padding: 0.45rem;
+    margin-top: 0.35rem;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(124, 58, 237, 0.30);
+    border-radius: 14px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(124, 58, 237, 0.10),
+            rgba(37, 99, 235, 0.08)
+        );
+    box-shadow:
+        0 4px 16px rgba(15, 23, 42, 0.10);
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+/* Every tab button. */
+button[data-baseweb="tab"] {
+    flex: 0 0 auto;
+    min-height: 46px;
+    padding: 0.55rem 1.15rem !important;
+    border: 1px solid rgba(100, 116, 139, 0.30);
+    border-radius: 10px;
+    background: rgba(30, 41, 59, 0.76);
+    font-weight: 700;
+    transition:
+        transform 0.16s ease,
+        box-shadow 0.16s ease,
+        border-color 0.16s ease,
+        background 0.16s ease;
+}
+
+/* Improve tab text visibility. */
+button[data-baseweb="tab"] p {
+    color: rgba(241, 245, 249, 0.94);
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 700;
+}
+
+/* Hover state. */
+button[data-baseweb="tab"]:hover {
+    transform: translateY(-1px);
+    border-color: rgba(124, 58, 237, 0.75);
+    background: rgba(51, 65, 85, 0.94);
+    box-shadow:
+        0 5px 14px rgba(79, 70, 229, 0.20);
+}
+
+/* Active tab. */
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: white !important;
+    border-color: rgba(99, 102, 241, 1);
+    background:
+        linear-gradient(
+            135deg,
+            #7c3aed,
+            #2563eb
+        );
+    box-shadow:
+        0 5px 16px rgba(79, 70, 229, 0.38),
+        0 0 0 2px rgba(124, 58, 237, 0.12);
+}
+
+button[data-baseweb="tab"][aria-selected="true"] p {
+    color: white !important;
+}
+
+/* Hide BaseWeb's thin underline because the selected
+   tab already has a strong highlighted background. */
+div[data-baseweb="tab-highlight"] {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    button[data-baseweb="tab"] {
+        min-height: 42px;
+        padding: 0.45rem 0.8rem !important;
+    }
+}
+</style>
+[Markdown] <style>
+/* ================================================
+   Chat / Build-workflow mode selector
+   ================================================ */
+
+div[data-testid="stSegmentedControl"] {
+    padding: 0.55rem;
+    margin: 0.35rem 0 1.05rem 0;
+    border: 1px solid rgba(99, 102, 241, 0.42);
+    border-radius: 16px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(30, 41, 59, 0.88),
+            rgba(30, 58, 88, 0.70)
+        );
+    box-shadow:
+        0 8px 24px rgba(2, 6, 23, 0.26);
+}
+
+div[data-testid="stSegmentedControl"] button {
+    min-height: 58px !important;
+    padding: 0.75rem 1.65rem !important;
+    border-radius: 12px !important;
+    font-size: 1.05rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.01em;
+    transition:
+        transform 0.16s ease,
+        box-shadow 0.16s ease,
+        background 0.16s ease;
+}
+
+div[data-testid="stSegmentedControl"] button:hover {
+    transform: translateY(-1px);
+    box-shadow:
+        0 7px 18px rgba(56, 189, 248, 0.20);
+}
+
+/* Also covers horizontal radio controls if the mode
+   selector is implemented using st.radio. */
+div[role="radiogroup"] {
+    gap: 0.65rem;
+}
+
+div[role="radiogroup"] > label {
+    min-height: 54px;
+    padding: 0.65rem 1.15rem;
+    border: 1px solid rgba(99, 102, 241, 0.34);
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.66);
+    font-size: 1rem;
+    font-weight: 750;
+}
+
+div[role="radiogroup"] > label:hover {
+    border-color: rgba(56, 189, 248, 0.82);
+    box-shadow:
+        0 5px 16px rgba(56, 189, 248, 0.16);
+}
+
+/* ================================================
+   Request composer
+   ================================================ */
+
+div[data-testid="stForm"] {
+    margin-top: 0.8rem;
+    padding: 1rem 1rem 0.85rem 1rem;
+    border: 1px solid rgba(56, 189, 248, 0.26);
+    border-radius: 16px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 23, 42, 0.84),
+            rgba(15, 38, 61, 0.64)
+        );
+    box-shadow:
+        0 10px 30px rgba(2, 6, 23, 0.20);
+}
+
+div[data-testid="stTextArea"] textarea {
+    min-height: 108px;
+    border: 1px solid rgba(148, 163, 184, 0.34);
+    border-radius: 12px;
+    background: rgba(2, 6, 23, 0.56);
+    font-size: 0.98rem;
+    line-height: 1.48;
+}
+
+div[data-testid="stTextArea"] textarea:focus {
+    border-color: rgba(56, 189, 248, 0.92);
+    box-shadow:
+        0 0 0 2px rgba(56, 189, 248, 0.14);
+}
+
+/* ================================================
+   Chat messages
+   ================================================ */
+
+div[data-testid="stChatMessage"] {
+    margin-bottom: 0.55rem;
+    padding: 0.25rem 0.45rem;
+    border-radius: 14px;
+}
+
+div[data-testid="stChatMessage"]:has(
+    div[data-testid="chatAvatarIcon-user"]
+) {
+    border-left:
+        3px solid rgba(56, 189, 248, 0.78);
+}
+
+div[data-testid="stChatMessage"]:has(
+    div[data-testid="chatAvatarIcon-assistant"]
+) {
+    border-left:
+        3px solid rgba(168, 85, 247, 0.72);
+}
+
+/* ================================================
+   Buttons and sidebar profile
+   ================================================ */
+
+button[kind="primary"] {
+    border-radius: 11px !important;
+    font-weight: 750 !important;
+    box-shadow:
+        0 6px 16px rgba(79, 70, 229, 0.24);
+}
+
+button[kind="primary"]:hover {
+    box-shadow:
+        0 8px 22px rgba(56, 189, 248, 0.26);
+}
+
+div[data-testid="stDownloadButton"] button {
+    border-color: rgba(56, 189, 248, 0.28);
+    border-radius: 11px;
+}
+
+div[data-testid="stSidebar"] div[data-baseweb="select"] {
+    border-radius: 10px;
+}
+
+/* Keep expander controls small even though the mode
+   selector and primary tabs are prominent. */
+details summary {
+    font-weight: 650;
+}
+</style>
+[Markdown] <style>
+    :root {
+        --hep-canvas: #07111f;
+        --hep-surface: rgba(15, 30, 46, 0.82);
+        --hep-border: rgba(125, 211, 252, 0.18);
+        --hep-muted: #9db0c5;
+        --hep-radius: 0.9rem;
+    }
+
+    .stApp {
+        background:
+            radial-gradient(
+                circle at 12% 5%,
+                rgba(14, 165, 233, 0.13),
+                transparent 26rem
+            ),
+            radial-gradient(
+                circle at 90% 10%,
+                rgba(139, 92, 246, 0.09),
+                transparent 28rem
+            ),
+            var(--hep-canvas);
+    }
+
+    [data-testid="stMainBlockContainer"] {
+        max-width: 92rem;
+        padding-top: 2rem;
+        padding-bottom: 4rem;
+    }
+
+    .hep-hero {
+        position: relative;
+        overflow: hidden;
+        padding: 1.9rem 2rem 1.35rem;
+        margin-bottom: 1.3rem;
+        border: 1px solid var(--hep-border);
+        border-radius: 1.1rem;
+        background:
+            linear-gradient(
+                135deg,
+                rgba(15, 23, 42, 0.98),
+                rgba(15, 38, 61, 0.88)
+            );
+        box-shadow:
+            0 22px 65px rgba(0, 0, 0, 0.24);
+    }
+
+    .hep-hero::after {
+        position: absolute;
+        width: 18rem;
+        height: 18rem;
+        right: -7rem;
+        top: -10rem;
+        border: 1px solid rgba(56, 189, 248, 0.15);
+        border-radius: 50%;
+        content: "";
+        box-shadow:
+            0 0 0 2.5rem rgba(56, 189, 248, 0.025),
+            0 0 0 5rem rgba(167, 139, 250, 0.018);
+        pointer-events: none;
+    }
+
+    .hep-eyebrow {
+        color: #7dd3fc;
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        margin-bottom: 0.55rem;
+    }
+
+    .hep-hero h1 {
+        color: #f8fafc;
+        font-size: 2.25rem;
+        line-height: 1.05;
+        margin: 0;
+    }
+
+    .hep-hero p {
+        color: #b9c9dc;
+        max-width: 52rem;
+        margin: 0.8rem 0 0;
+    }
+
+    .hep-flow {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.65rem;
+        margin-top: 1.35rem;
+        padding-top: 1rem;
+        border-top: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .hep-flow-step {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        min-width: 0;
+        padding: 0.55rem 0.65rem;
+        border: 1px solid rgba(148, 163, 184, 0.13);
+        border-radius: 0.7rem;
+        background: rgba(2, 6, 23, 0.25);
+    }
+
+    .hep-flow-number {
+        display: inline-grid;
+        flex: 0 0 1.7rem;
+        width: 1.7rem;
+        height: 1.7rem;
+        place-items: center;
+        border: 1px solid rgba(56, 189, 248, 0.48);
+        border-radius: 50%;
+        color: #bae6fd;
+        background: rgba(14, 165, 233, 0.13);
+        font-size: 0.75rem;
+        font-weight: 800;
+    }
+
+    .hep-flow-step strong {
+        display: block;
+        color: #f8fafc;
+        font-size: 0.85rem;
+        line-height: 1.15;
+    }
+
+    .hep-flow-step small {
+        display: block;
+        overflow: hidden;
+        color: var(--hep-muted);
+        font-size: 0.72rem;
+        line-height: 1.2;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    [data-testid="stMetric"] {
+        min-height: 6.15rem;
+        background: var(--hep-surface);
+        border: 1px solid rgba(148, 163, 184, 0.16);
+        padding: 0.8rem;
+        border-radius: var(--hep-radius);
+        box-shadow: 0 8px 22px rgba(2, 6, 23, 0.12);
+    }
+
+    [data-testid="stSidebar"] {
+        border-right: 1px solid rgba(125, 211, 252, 0.12);
+    }
+
+    div[data-testid="stCodeBlock"] {
+        border: 1px solid var(--hep-border);
+        border-radius: 0.75rem;
+    }
+
+    div[data-testid="stAlert"] {
+        border-radius: var(--hep-radius);
+    }
+
+    div[data-testid="stExpander"] details {
+        overflow: hidden;
+        border-color: rgba(148, 163, 184, 0.18);
+        border-radius: var(--hep-radius);
+        background: rgba(15, 30, 46, 0.42);
+    }
+
+    button:focus-visible,
+    textarea:focus-visible,
+    input:focus-visible,
+    [role="tab"]:focus-visible {
+        outline: 3px solid rgba(56, 189, 248, 0.42) !important;
+        outline-offset: 2px;
+    }
+
+    @media (max-width: 800px) {
+        [data-testid="stMainBlockContainer"] {
+            padding-left: 1rem;
+            padding-right: 1rem;
+            padding-top: 1rem;
+        }
+
+        .hep-hero {
+            padding: 1.35rem 1.15rem 1rem;
+        }
+
+        .hep-hero h1 {
+            font-size: 1.8rem;
+        }
+
+        .hep-flow {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 480px) {
+        .hep-flow {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            scroll-behavior: auto !important;
+            transition-duration: 0.01ms !important;
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+        }
+    }
+</style>
+[Markdown] <div class="hep-hero">
+    <div class="hep-eyebrow">
+        Local · Validated · Auditable
+    </div>
+    <h1>HEP Workflow Agent</h1>
+    <p>
+        Translate a natural-language collider request into a
+        structured workflow, inspect deterministic corrections,
+        approve the exact MadGraph commands, and revisit every
+        generated artifact from one provenance record.
+    </p>
+    <div class="hep-flow" aria-label="Workflow stages">
+        <div class="hep-flow-step">
+            <span class="hep-flow-number">1</span>
+            <div><strong>Describe</strong><small>Physics intent</small></div>
+        </div>
+        <div class="hep-flow-step">
+            <span class="hep-flow-number">2</span>
+            <div><strong>Validate</strong><small>Deterministic checks</small></div>
+        </div>
+        <div class="hep-flow-step">
+            <span class="hep-flow-number">3</span>
+            <div><strong>Approve</strong><small>Exact commands</small></div>
+        </div>
+        <div class="hep-flow-step">
+            <span class="hep-flow-number">4</span>
+            <div><strong>Inspect</strong><small>Results and provenance</small></div>
+        </div>
+    </div>
+</div>
+[Button] False
+[Caption] This clears only the current browser-session conversation. Persistent run records and scientific outputs are not removed.
+[Markdown] Describe the collider workflow you want. I will plan and validate it first, then show the exact commands before any HEP software runs.
+[ButtonGroup] Build workflow
+[Caption] ⚙️ Build-workflow mode sends one complete request through planning and validation.
+[Markdown] #### Start with an example
+[Caption] Choose a tested pattern to prefill the editor. Nothing is submitted or executed automatically.
+[Markdown] **Drell-Yan**
+[Caption] A fast parton-level validation run.
+[Button] False
+[Markdown] **Top pair + detector**
+[Caption] Exercise showering and detector simulation.
+[Button] False
+[Markdown] **Energy scan**
+[Caption] Prepare a deterministic multi-point scan.
+[Button] False
+[Markdown] #### Compose your request
+[Caption] Ask a particle-physics question in Chat mode, or describe a simulation in Build-workflow mode. Press Ctrl+Enter or click Send request to submit; Enter starts a new line.
+[TextArea] Scan the collider energy for top quark pair production in the Standard Model from 7 TeV to 14 TeV in steps of 1 TeV, 2000 events per point, random seed 301.
+[Button] True
+[Button] False
+[Markdown] Scan the collider energy for top quark pair production in the Standard Model from 7 TeV to 14 TeV in steps of 1 TeV, 2000 events per point, random seed 301.
+[Warning] I did not start the simulation pipeline because the workflow request is incomplete.
+
+- Specify the incoming particles or collider beams, for example `p p`.
+
+Select **Build workflow** again after adding the missing information.
+[Subheader] Test your installation
+[Markdown] Recommended after installation: run one deterministic trial to confirm that the complete local HEP toolchain works before building your own workflow.
+[Caption] No model is involved. The test runs a fixed p p > e+ e- process through MadGraph, Pythia8, Delphes, and MadAnalysis. It generates events and can take a few minutes.
+[Button] False
+[NumberInput] 1000
+[Caption] The default is a small validation run; no physics result from this trial is used by the agent.
+[Divider] ---
+[Subheader] Additional diagnostics
+[Markdown] Inspect the model service, selected profile, Python environment, repository configuration, writable output directories, and individual HEP tools.
+[Caption] Standard checks are lightweight. Deep checks additionally send one tiny model request and ask MadGraph to construct a temporary e+ e- > mu+ mu- process. No events are generated.
+[Button] False
+[Button] False
+[Button] False
+[Info] No doctor report has been run in this session.

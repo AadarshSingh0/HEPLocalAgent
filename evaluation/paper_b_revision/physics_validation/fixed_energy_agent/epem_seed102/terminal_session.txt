@@ -1,0 +1,84 @@
+=== LOCAL HEP AGENT ===
+Request: Generate 10000 events of p p > e+ e- at 13 TeV in the Standard Model with random seed 102. MadGraph only, no shower.
+Profile: qwen_primary
+Primary model: qwen3-coder-next:Q4_K_M
+Ollama host: <OLLAMA_HOST>
+MadGraph: <HEPLOCALAGENT_ROOT>/.hep-stack/launchers/madgraph
+MadAnalysis5: <HEPLOCALAGENT_ROOT>/.hep-stack/launchers/madanalysis5
+
+=== INTERPRETED WORKFLOW ===
+Pre-execution status: ready_for_approval
+LLM calls: 1
+Repair attempts: 0
+Fallback used: False
+Model: sm
+Collider: p p at 13000 GeV (total_center_of_mass)
+Events: 10000
+Pipeline: MG5=True, Pythia8=False, Delphes=False, MadAnalysis=False
+Deterministic corrections: none
+
+=== VALIDATED MG5 WORKFLOW ===
+import model sm
+generate p p > e+ e-
+output pp_to_eplus_eminus_13TeV
+set automatic_html_opening False --no_save
+launch pp_to_eplus_eminus_13TeV
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 10000
+set iseed 102
+set ebeam1 6500
+set ebeam2 6500
+done
+
+
+=== EXECUTION APPROVAL ===
+Reason: The workflow passed validation. Explicit confirmation is required before execution.
+This workflow requires explicit confirmation.
+Type YES to execute or NO to cancel: YES
+Execution approved.
+
+=== FINAL AGENT RESULT ===
+Status: completed
+Success: True
+Run ID: 20261227T011929_4476f881
+LLM calls: 1
+Repair attempts: 0
+Fallback used: False
+Corrections applied: 0
+
+=== EXECUTION ===
+Started: True
+Success: True
+Return code: 0
+MG5 wall time: 8.13 seconds
+End-to-end wall time: 55.56 seconds
+
+=== PHYSICS RESULT ===
+Physics summary found: True
+Cross section: 843.3 +- 2.056 pb
+Generated events: 10000
+Parton-level LHE: <VALIDATION_ROOT>/agent/epem_seed102/attempt2_no_shower_wording/executions/20261227T011929_4476f881/pp_to_eplus_eminus_13TeV/Events/run_01/unweighted_events.lhe.gz
+Showered HepMC: None
+Detector-level ROOT: None
+Missing requested outputs: None
+Warnings:
+None
+
+=== MADANALYSIS ===
+Requested: False
+Started: False
+Success: None
+Level: None
+Input file: None
+HTML report: None
+PDF report: None
+Plot count: 0
+
+=== SAVED OUTPUTS ===
+Execution directory: <VALIDATION_ROOT>/agent/epem_seed102/attempt2_no_shower_wording/executions/20261227T011929_4476f881
+Command file: <VALIDATION_ROOT>/agent/epem_seed102/attempt2_no_shower_wording/executions/20261227T011929_4476f881/commands.mg5
+Stdout: <VALIDATION_ROOT>/agent/epem_seed102/attempt2_no_shower_wording/executions/20261227T011929_4476f881/stdout.log
+Stderr: <VALIDATION_ROOT>/agent/epem_seed102/attempt2_no_shower_wording/executions/20261227T011929_4476f881/stderr.log
+JSON record: <VALIDATION_ROOT>/agent/epem_seed102/attempt2_no_shower_wording/records/20261227T011929_4476f881.json

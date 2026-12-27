@@ -1,0 +1,11 @@
+import model sm
+generate p p > t t~
+output hand_tt_seed202
+launch
+# Parton level only: an installed analysis package would otherwise be on by default
+analysis=OFF
+set nevents 10000
+set iseed 202
+set ebeam1 6500
+set ebeam2 6500
+done

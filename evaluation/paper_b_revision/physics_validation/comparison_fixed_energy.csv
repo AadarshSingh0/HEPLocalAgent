@@ -1,0 +1,5 @@
+process,sqrt_s_TeV,agent_seed,agent_pb,agent_err_pb,hand_seed,hand_pb,hand_err_pb,ratio,difference_over_combined_error,same_cuts,same_pdf,same_version
+p p > e+ e-,13.0,101,843.6,2.212,201,842.8,1.868,1.00095,0.28,True,True,True
+p p > e+ e-,13.0,102,843.3,2.056,202,840.9,1.806,1.00285,0.88,True,True,True
+p p > t t~,13.0,101,504.8,0.6869,201,503.9,0.6733,1.00179,0.94,True,True,True
+p p > t t~,13.0,102,504.9,0.6737,202,504.6,0.5765,1.00059,0.34,True,True,True

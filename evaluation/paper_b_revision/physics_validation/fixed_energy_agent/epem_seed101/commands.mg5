@@ -1,0 +1,13 @@
+import model sm
+generate p p > e+ e-
+output pp_to_eplus_eminus_13TeV
+set automatic_html_opening False --no_save
+launch pp_to_eplus_eminus_13TeV
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 10000
+set iseed 101
+set ebeam1 6500
+set ebeam2 6500
+done

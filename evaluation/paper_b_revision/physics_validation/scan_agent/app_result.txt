@@ -1,0 +1,848 @@
+[Markdown] <style>
+/* Container holding the tab buttons. */
+div[data-baseweb="tab-list"] {
+    gap: 0.55rem;
+    padding: 0.45rem;
+    margin-top: 0.35rem;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(124, 58, 237, 0.30);
+    border-radius: 14px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(124, 58, 237, 0.10),
+            rgba(37, 99, 235, 0.08)
+        );
+    box-shadow:
+        0 4px 16px rgba(15, 23, 42, 0.10);
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+/* Every tab button. */
+button[data-baseweb="tab"] {
+    flex: 0 0 auto;
+    min-height: 46px;
+    padding: 0.55rem 1.15rem !important;
+    border: 1px solid rgba(100, 116, 139, 0.30);
+    border-radius: 10px;
+    background: rgba(30, 41, 59, 0.76);
+    font-weight: 700;
+    transition:
+        transform 0.16s ease,
+        box-shadow 0.16s ease,
+        border-color 0.16s ease,
+        background 0.16s ease;
+}
+
+/* Improve tab text visibility. */
+button[data-baseweb="tab"] p {
+    color: rgba(241, 245, 249, 0.94);
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 700;
+}
+
+/* Hover state. */
+button[data-baseweb="tab"]:hover {
+    transform: translateY(-1px);
+    border-color: rgba(124, 58, 237, 0.75);
+    background: rgba(51, 65, 85, 0.94);
+    box-shadow:
+        0 5px 14px rgba(79, 70, 229, 0.20);
+}
+
+/* Active tab. */
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: white !important;
+    border-color: rgba(99, 102, 241, 1);
+    background:
+        linear-gradient(
+            135deg,
+            #7c3aed,
+            #2563eb
+        );
+    box-shadow:
+        0 5px 16px rgba(79, 70, 229, 0.38),
+        0 0 0 2px rgba(124, 58, 237, 0.12);
+}
+
+button[data-baseweb="tab"][aria-selected="true"] p {
+    color: white !important;
+}
+
+/* Hide BaseWeb's thin underline because the selected
+   tab already has a strong highlighted background. */
+div[data-baseweb="tab-highlight"] {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    button[data-baseweb="tab"] {
+        min-height: 42px;
+        padding: 0.45rem 0.8rem !important;
+    }
+}
+</style>
+[Markdown] <style>
+/* ================================================
+   Chat / Build-workflow mode selector
+   ================================================ */
+
+div[data-testid="stSegmentedControl"] {
+    padding: 0.55rem;
+    margin: 0.35rem 0 1.05rem 0;
+    border: 1px solid rgba(99, 102, 241, 0.42);
+    border-radius: 16px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(30, 41, 59, 0.88),
+            rgba(30, 58, 88, 0.70)
+        );
+    box-shadow:
+        0 8px 24px rgba(2, 6, 23, 0.26);
+}
+
+div[data-testid="stSegmentedControl"] button {
+    min-height: 58px !important;
+    padding: 0.75rem 1.65rem !important;
+    border-radius: 12px !important;
+    font-size: 1.05rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.01em;
+    transition:
+        transform 0.16s ease,
+        box-shadow 0.16s ease,
+        background 0.16s ease;
+}
+
+div[data-testid="stSegmentedControl"] button:hover {
+    transform: translateY(-1px);
+    box-shadow:
+        0 7px 18px rgba(56, 189, 248, 0.20);
+}
+
+/* Also covers horizontal radio controls if the mode
+   selector is implemented using st.radio. */
+div[role="radiogroup"] {
+    gap: 0.65rem;
+}
+
+div[role="radiogroup"] > label {
+    min-height: 54px;
+    padding: 0.65rem 1.15rem;
+    border: 1px solid rgba(99, 102, 241, 0.34);
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.66);
+    font-size: 1rem;
+    font-weight: 750;
+}
+
+div[role="radiogroup"] > label:hover {
+    border-color: rgba(56, 189, 248, 0.82);
+    box-shadow:
+        0 5px 16px rgba(56, 189, 248, 0.16);
+}
+
+/* ================================================
+   Request composer
+   ================================================ */
+
+div[data-testid="stForm"] {
+    margin-top: 0.8rem;
+    padding: 1rem 1rem 0.85rem 1rem;
+    border: 1px solid rgba(56, 189, 248, 0.26);
+    border-radius: 16px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 23, 42, 0.84),
+            rgba(15, 38, 61, 0.64)
+        );
+    box-shadow:
+        0 10px 30px rgba(2, 6, 23, 0.20);
+}
+
+div[data-testid="stTextArea"] textarea {
+    min-height: 108px;
+    border: 1px solid rgba(148, 163, 184, 0.34);
+    border-radius: 12px;
+    background: rgba(2, 6, 23, 0.56);
+    font-size: 0.98rem;
+    line-height: 1.48;
+}
+
+div[data-testid="stTextArea"] textarea:focus {
+    border-color: rgba(56, 189, 248, 0.92);
+    box-shadow:
+        0 0 0 2px rgba(56, 189, 248, 0.14);
+}
+
+/* ================================================
+   Chat messages
+   ================================================ */
+
+div[data-testid="stChatMessage"] {
+    margin-bottom: 0.55rem;
+    padding: 0.25rem 0.45rem;
+    border-radius: 14px;
+}
+
+div[data-testid="stChatMessage"]:has(
+    div[data-testid="chatAvatarIcon-user"]
+) {
+    border-left:
+        3px solid rgba(56, 189, 248, 0.78);
+}
+
+div[data-testid="stChatMessage"]:has(
+    div[data-testid="chatAvatarIcon-assistant"]
+) {
+    border-left:
+        3px solid rgba(168, 85, 247, 0.72);
+}
+
+/* ================================================
+   Buttons and sidebar profile
+   ================================================ */
+
+button[kind="primary"] {
+    border-radius: 11px !important;
+    font-weight: 750 !important;
+    box-shadow:
+        0 6px 16px rgba(79, 70, 229, 0.24);
+}
+
+button[kind="primary"]:hover {
+    box-shadow:
+        0 8px 22px rgba(56, 189, 248, 0.26);
+}
+
+div[data-testid="stDownloadButton"] button {
+    border-color: rgba(56, 189, 248, 0.28);
+    border-radius: 11px;
+}
+
+div[data-testid="stSidebar"] div[data-baseweb="select"] {
+    border-radius: 10px;
+}
+
+/* Keep expander controls small even though the mode
+   selector and primary tabs are prominent. */
+details summary {
+    font-weight: 650;
+}
+</style>
+[Markdown] <style>
+    :root {
+        --hep-canvas: #07111f;
+        --hep-surface: rgba(15, 30, 46, 0.82);
+        --hep-border: rgba(125, 211, 252, 0.18);
+        --hep-muted: #9db0c5;
+        --hep-radius: 0.9rem;
+    }
+
+    .stApp {
+        background:
+            radial-gradient(
+                circle at 12% 5%,
+                rgba(14, 165, 233, 0.13),
+                transparent 26rem
+            ),
+            radial-gradient(
+                circle at 90% 10%,
+                rgba(139, 92, 246, 0.09),
+                transparent 28rem
+            ),
+            var(--hep-canvas);
+    }
+
+    [data-testid="stMainBlockContainer"] {
+        max-width: 92rem;
+        padding-top: 2rem;
+        padding-bottom: 4rem;
+    }
+
+    .hep-hero {
+        position: relative;
+        overflow: hidden;
+        padding: 1.9rem 2rem 1.35rem;
+        margin-bottom: 1.3rem;
+        border: 1px solid var(--hep-border);
+        border-radius: 1.1rem;
+        background:
+            linear-gradient(
+                135deg,
+                rgba(15, 23, 42, 0.98),
+                rgba(15, 38, 61, 0.88)
+            );
+        box-shadow:
+            0 22px 65px rgba(0, 0, 0, 0.24);
+    }
+
+    .hep-hero::after {
+        position: absolute;
+        width: 18rem;
+        height: 18rem;
+        right: -7rem;
+        top: -10rem;
+        border: 1px solid rgba(56, 189, 248, 0.15);
+        border-radius: 50%;
+        content: "";
+        box-shadow:
+            0 0 0 2.5rem rgba(56, 189, 248, 0.025),
+            0 0 0 5rem rgba(167, 139, 250, 0.018);
+        pointer-events: none;
+    }
+
+    .hep-eyebrow {
+        color: #7dd3fc;
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        margin-bottom: 0.55rem;
+    }
+
+    .hep-hero h1 {
+        color: #f8fafc;
+        font-size: 2.25rem;
+        line-height: 1.05;
+        margin: 0;
+    }
+
+    .hep-hero p {
+        color: #b9c9dc;
+        max-width: 52rem;
+        margin: 0.8rem 0 0;
+    }
+
+    .hep-flow {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.65rem;
+        margin-top: 1.35rem;
+        padding-top: 1rem;
+        border-top: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .hep-flow-step {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        min-width: 0;
+        padding: 0.55rem 0.65rem;
+        border: 1px solid rgba(148, 163, 184, 0.13);
+        border-radius: 0.7rem;
+        background: rgba(2, 6, 23, 0.25);
+    }
+
+    .hep-flow-number {
+        display: inline-grid;
+        flex: 0 0 1.7rem;
+        width: 1.7rem;
+        height: 1.7rem;
+        place-items: center;
+        border: 1px solid rgba(56, 189, 248, 0.48);
+        border-radius: 50%;
+        color: #bae6fd;
+        background: rgba(14, 165, 233, 0.13);
+        font-size: 0.75rem;
+        font-weight: 800;
+    }
+
+    .hep-flow-step strong {
+        display: block;
+        color: #f8fafc;
+        font-size: 0.85rem;
+        line-height: 1.15;
+    }
+
+    .hep-flow-step small {
+        display: block;
+        overflow: hidden;
+        color: var(--hep-muted);
+        font-size: 0.72rem;
+        line-height: 1.2;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    [data-testid="stMetric"] {
+        min-height: 6.15rem;
+        background: var(--hep-surface);
+        border: 1px solid rgba(148, 163, 184, 0.16);
+        padding: 0.8rem;
+        border-radius: var(--hep-radius);
+        box-shadow: 0 8px 22px rgba(2, 6, 23, 0.12);
+    }
+
+    [data-testid="stSidebar"] {
+        border-right: 1px solid rgba(125, 211, 252, 0.12);
+    }
+
+    div[data-testid="stCodeBlock"] {
+        border: 1px solid var(--hep-border);
+        border-radius: 0.75rem;
+    }
+
+    div[data-testid="stAlert"] {
+        border-radius: var(--hep-radius);
+    }
+
+    div[data-testid="stExpander"] details {
+        overflow: hidden;
+        border-color: rgba(148, 163, 184, 0.18);
+        border-radius: var(--hep-radius);
+        background: rgba(15, 30, 46, 0.42);
+    }
+
+    button:focus-visible,
+    textarea:focus-visible,
+    input:focus-visible,
+    [role="tab"]:focus-visible {
+        outline: 3px solid rgba(56, 189, 248, 0.42) !important;
+        outline-offset: 2px;
+    }
+
+    @media (max-width: 800px) {
+        [data-testid="stMainBlockContainer"] {
+            padding-left: 1rem;
+            padding-right: 1rem;
+            padding-top: 1rem;
+        }
+
+        .hep-hero {
+            padding: 1.35rem 1.15rem 1rem;
+        }
+
+        .hep-hero h1 {
+            font-size: 1.8rem;
+        }
+
+        .hep-flow {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 480px) {
+        .hep-flow {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            scroll-behavior: auto !important;
+            transition-duration: 0.01ms !important;
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+        }
+    }
+</style>
+[Markdown] <div class="hep-hero">
+    <div class="hep-eyebrow">
+        Local · Validated · Auditable
+    </div>
+    <h1>HEP Workflow Agent</h1>
+    <p>
+        Translate a natural-language collider request into a
+        structured workflow, inspect deterministic corrections,
+        approve the exact MadGraph commands, and revisit every
+        generated artifact from one provenance record.
+    </p>
+    <div class="hep-flow" aria-label="Workflow stages">
+        <div class="hep-flow-step">
+            <span class="hep-flow-number">1</span>
+            <div><strong>Describe</strong><small>Physics intent</small></div>
+        </div>
+        <div class="hep-flow-step">
+            <span class="hep-flow-number">2</span>
+            <div><strong>Validate</strong><small>Deterministic checks</small></div>
+        </div>
+        <div class="hep-flow-step">
+            <span class="hep-flow-number">3</span>
+            <div><strong>Approve</strong><small>Exact commands</small></div>
+        </div>
+        <div class="hep-flow-step">
+            <span class="hep-flow-number">4</span>
+            <div><strong>Inspect</strong><small>Results and provenance</small></div>
+        </div>
+    </div>
+</div>
+[Button] False
+[Caption] This clears only the current browser-session conversation. Persistent run records and scientific outputs are not removed.
+[Markdown] Describe the collider workflow you want. I will plan and validate it first, then show the exact commands before any HEP software runs.
+[Markdown] Scan the collider energy for top quark pair production in p p collisions in the Standard Model from 7 TeV to 14 TeV in steps of 1 TeV, 2000 events per point, random seed 301.
+[Caption] Use the copy icon in the top-right corner of the text box.
+[Code] Scan the collider energy for top quark pair production in p p collisions in the Standard Model from 7 TeV to 14 TeV in steps of 1 TeV, 2000 events per point, random seed 301.
+[Button] False
+[Markdown] The energy scan was planned once and expanded into a deterministic point grid. Review the complete scan below.
+[Markdown] Energy scan finished with status `completed`. 8 point(s) completed successfully.
+[Subheader] Prepared energy scan
+[Metric] qwen_primary
+[Metric] 1
+[Metric] 8
+[Metric] 2000
+[Metric] 16000
+[Markdown] **Collider:** p p
+[Markdown] **Processes**
+[Code] p p > t t~
+[Caption] Pipeline · MG5=True · Pythia8=False · Delphes=False · MadAnalysis=False
+[Markdown] ### Deterministic scan grid
+[Dataframe]    Point  Energy [TeV]  Events  Seed                             Output
+0      1           7.0    2000   301   hep_energy_scan_scan_001_7000gev
+1      2           8.0    2000   302   hep_energy_scan_scan_002_8000gev
+2      3           9.0    2000   303   hep_energy_scan_scan_003_9000gev
+3      4          10.0    2000   304  hep_energy_scan_scan_004_10000gev
+4      5          11.0    2000   305  hep_energy_scan_scan_005_11000gev
+5      6          12.0    2000   306  hep_energy_scan_scan_006_12000gev
+6      7          13.0    2000   307  hep_energy_scan_scan_007_13000gev
+7      8          14.0    2000   308  hep_energy_scan_scan_008_14000gev
+[Markdown] #### Point 1: 7 TeV
+[Code] import model sm
+generate p p > t t~
+output hep_energy_scan_scan_001_7000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_001_7000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 301
+set ebeam1 3500
+set ebeam2 3500
+done
+[Markdown] #### Point 2: 8 TeV
+[Code] import model sm
+generate p p > t t~
+output hep_energy_scan_scan_002_8000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_002_8000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 302
+set ebeam1 4000
+set ebeam2 4000
+done
+[Markdown] #### Point 3: 9 TeV
+[Code] import model sm
+generate p p > t t~
+output hep_energy_scan_scan_003_9000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_003_9000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 303
+set ebeam1 4500
+set ebeam2 4500
+done
+[Markdown] #### Point 4: 10 TeV
+[Code] import model sm
+generate p p > t t~
+output hep_energy_scan_scan_004_10000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_004_10000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 304
+set ebeam1 5000
+set ebeam2 5000
+done
+[Markdown] #### Point 5: 11 TeV
+[Code] import model sm
+generate p p > t t~
+output hep_energy_scan_scan_005_11000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_005_11000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 305
+set ebeam1 5500
+set ebeam2 5500
+done
+[Markdown] #### Point 6: 12 TeV
+[Code] import model sm
+generate p p > t t~
+output hep_energy_scan_scan_006_12000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_006_12000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 306
+set ebeam1 6000
+set ebeam2 6000
+done
+[Markdown] #### Point 7: 13 TeV
+[Code] import model sm
+generate p p > t t~
+output hep_energy_scan_scan_007_13000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_007_13000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 307
+set ebeam1 6500
+set ebeam2 6500
+done
+[Markdown] #### Point 8: 14 TeV
+[Code] import model sm
+generate p p > t t~
+output hep_energy_scan_scan_008_14000gev
+set automatic_html_opening False --no_save
+launch hep_energy_scan_scan_008_14000gev
+shower=OFF
+detector=OFF
+analysis=OFF
+set nevents 2000
+set iseed 308
+set ebeam1 7000
+set ebeam2 7000
+done
+[Caption] One policy-controlled approval covers the complete displayed grid. Execution is sequential, and no point triggers another planner call.
+[Divider] ---
+[Subheader] Energy-scan result
+[Success] All requested scan points completed.
+[Metric] web_scan_20261226T220258_ff7da06c
+[Metric] 8/8
+[Metric] 0
+[Metric] 16000
+[Metric] 42.6 s
+[Dataframe]    Point  Energy [TeV]     Status  Cross section [pb]  Uncertainty [pb]  Events
+0      1           7.0  completed               109.5            0.2795    2000
+1      2           8.0  completed               155.7            0.3572    2000
+2      3           9.0  completed               210.1            0.5139    2000
+3      4          10.0  completed               271.6            1.1720    2000
+4      5          11.0  completed               343.0            0.8268    2000
+5      6          12.0  completed               419.7            0.9933    2000
+6      7          13.0  completed               504.0            1.0640    2000
+7      8          14.0  completed               597.4            1.5230    2000
+[Markdown] ### Largest sampled cross section
+[Metric] 14 TeV
+[Metric] 597.4 pb
+[Metric] Yes
+[Caption] Integration uncertainty: 1.523 pb
+[Warning] The largest sampled cross section occurs at a scan boundary. The true maximum may lie outside the requested energy range.
+[Subheader] Cross section versus energy
+[Image] ['data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iNTYwIiB2aWV3Qm94PSIwIDAgOTAwIDU2MCI+CjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IndoaXRlIi8+Cjx0ZXh0IHg9IjQ1MC4wIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiPkNyb3NzIHNlY3Rpb24gdmVyc3VzIGNvbGxpZGVyIGVuZXJneTwvdGV4dD4KPGxpbmUgeDE9Ijk1IiB5MT0iNjAiIHgyPSI5NSIgeTI9IjQ3NSIgc3Ryb2tlPSJibGFjayIvPgo8bGluZSB4MT0iOTUiIHkxPSI0NzUiIHgyPSI4NjAiIHkyPSI0NzUiIHN0cm9rZT0iYmxhY2siLz4KPHBvbHlsaW5lIHBvaW50cz0iOTUuMDAsMzgwLjgwIDIwNC4yOSwzNTMuMTQgMzEzLjU3LDMyMC41NiA0MjIuODYsMjgzLjczIDUzMi4xNCwyNDAuOTcgNjQxLjQzLDE5NS4wNCA3NTAuNzEsMTQ0LjU1IDg2MC4wMCw4OC42MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxsaW5lIHgxPSI5NS4wMCIgeTE9IjM4MC42NCIgeDI9Ijk1LjAwIiB5Mj0iMzgwLjk3IiBzdHJva2U9ImJsYWNrIi8+CjxsaW5lIHgxPSI5MC4wMCIgeTE9IjM4MC42NCIgeDI9IjEwMC4wMCIgeTI9IjM4MC42NCIgc3Ryb2tlPSJibGFjayIvPgo8bGluZSB4MT0iOTAuMDAiIHkxPSIzODAuOTciIHgyPSIxMDAuMDAiIHkyPSIzODAuOTciIHN0cm9rZT0iYmxhY2siLz4KPGNpcmNsZSBjeD0iOTUuMDAiIGN5PSIzODAuODAiIHI9IjQuNSIgZmlsbD0iYmxhY2siLz4KPGxpbmUgeDE9IjIwNC4yOSIgeTE9IjM1Mi45MiIgeDI9IjIwNC4yOSIgeTI9IjM1My4zNSIgc3Ryb2tlPSJibGFjayIvPgo8bGluZSB4MT0iMTk5LjI5IiB5MT0iMzUyLjkyIiB4Mj0iMjA5LjI5IiB5Mj0iMzUyLjkyIiBzdHJva2U9ImJsYWNrIi8+CjxsaW5lIHgxPSIxOTkuMjkiIHkxPSIzNTMuMzUiIHgyPSIyMDkuMjkiIHkyPSIzNTMuMzUiIHN0cm9rZT0iYmxhY2siLz4KPGNpcmNsZSBjeD0iMjA0LjI5IiBjeT0iMzUzLjE0IiByPSI0LjUiIGZpbGw9ImJsYWNrIi8+CjxsaW5lIHgxPSIzMTMuNTciIHkxPSIzMjAuMjUiIHgyPSIzMTMuNTciIHkyPSIzMjAuODciIHN0cm9rZT0iYmxhY2siLz4KPGxpbmUgeDE9IjMwOC41NyIgeTE9IjMyMC4yNSIgeDI9IjMxOC41NyIgeTI9IjMyMC4yNSIgc3Ryb2tlPSJibGFjayIvPgo8bGluZSB4MT0iMzA4LjU3IiB5MT0iMzIwLjg3IiB4Mj0iMzE4LjU3IiB5Mj0iMzIwLjg3IiBzdHJva2U9ImJsYWNrIi8+CjxjaXJjbGUgY3g9IjMxMy41NyIgY3k9IjMyMC41NiIgcj0iNC41IiBmaWxsPSJibGFjayIvPgo8bGluZSB4MT0iNDIyLjg2IiB5MT0iMjgzLjAzIiB4Mj0iNDIyLjg2IiB5Mj0iMjg0LjQzIiBzdHJva2U9ImJsYWNrIi8+CjxsaW5lIHgxPSI0MTcuODYiIHkxPSIyODMuMDMiIHgyPSI0MjcuODYiIHkyPSIyODMuMDMiIHN0cm9rZT0iYmxhY2siLz4KPGxpbmUgeDE9IjQxNy44NiIgeTE9IjI4NC40MyIgeDI9IjQyNy44NiIgeTI9IjI4NC40MyIgc3Ryb2tlPSJibGFjayIvPgo8Y2lyY2xlIGN4PSI0MjIuODYiIGN5PSIyODMuNzMiIHI9IjQuNSIgZmlsbD0iYmxhY2siLz4KPGxpbmUgeDE9IjUzMi4xNCIgeTE9IjI0MC40OCIgeDI9IjUzMi4xNCIgeTI9IjI0MS40NyIgc3Ryb2tlPSJibGFjayIvPgo8bGluZSB4MT0iNTI3LjE0IiB5MT0iMjQwLjQ4IiB4Mj0iNTM3LjE0IiB5Mj0iMjQwLjQ4IiBzdHJva2U9ImJsYWNrIi8+CjxsaW5lIHgxPSI1MjcuMTQiIHkxPSIyNDEuNDciIHgyPSI1MzcuMTQiIHkyPSIyNDEuNDciIHN0cm9rZT0iYmxhY2siLz4KPGNpcmNsZSBjeD0iNTMyLjE0IiBjeT0iMjQwLjk3IiByPSI0LjUiIGZpbGw9ImJsYWNrIi8+CjxsaW5lIHgxPSI2NDEuNDMiIHkxPSIxOTQuNDQiIHgyPSI2NDEuNDMiIHkyPSIxOTUuNjMiIHN0cm9rZT0iYmxhY2siLz4KPGxpbmUgeDE9IjYzNi40MyIgeTE9IjE5NC40NCIgeDI9IjY0Ni40MyIgeTI9IjE5NC40NCIgc3Ryb2tlPSJibGFjayIvPgo8bGluZSB4MT0iNjM2LjQzIiB5MT0iMTk1LjYzIiB4Mj0iNjQ2LjQzIiB5Mj0iMTk1LjYzIiBzdHJva2U9ImJsYWNrIi8+CjxjaXJjbGUgY3g9IjY0MS40MyIgY3k9IjE5NS4wNCIgcj0iNC41IiBmaWxsPSJibGFjayIvPgo8bGluZSB4MT0iNzUwLjcxIiB5MT0iMTQzLjkyIiB4Mj0iNzUwLjcxIiB5Mj0iMTQ1LjE5IiBzdHJva2U9ImJsYWNrIi8+CjxsaW5lIHgxPSI3NDUuNzEiIHkxPSIxNDMuOTIiIHgyPSI3NTUuNzEiIHkyPSIxNDMuOTIiIHN0cm9rZT0iYmxhY2siLz4KPGxpbmUgeDE9Ijc0NS43MSIgeTE9IjE0NS4xOSIgeDI9Ijc1NS43MSIgeTI9IjE0NS4xOSIgc3Ryb2tlPSJibGFjayIvPgo8Y2lyY2xlIGN4PSI3NTAuNzEiIGN5PSIxNDQuNTUiIHI9IjQuNSIgZmlsbD0iYmxhY2siLz4KPGxpbmUgeDE9Ijg2MC4wMCIgeTE9Ijg3LjcxIiB4Mj0iODYwLjAwIiB5Mj0iODkuNTMiIHN0cm9rZT0iYmxhY2siLz4KPGxpbmUgeDE9Ijg1NS4wMCIgeTE9Ijg3LjcxIiB4Mj0iODY1LjAwIiB5Mj0iODcuNzEiIHN0cm9rZT0iYmxhY2siLz4KPGxpbmUgeDE9Ijg1NS4wMCIgeTE9Ijg5LjUzIiB4Mj0iODY1LjAwIiB5Mj0iODkuNTMiIHN0cm9rZT0iYmxhY2siLz4KPGNpcmNsZSBjeD0iODYwLjAwIiBjeT0iODguNjIiIHI9IjQuNSIgZmlsbD0iYmxhY2siLz4KPGxpbmUgeDE9Ijk1LjAwIiB5MT0iNDc1IiB4Mj0iOTUuMDAiIHkyPSI0ODEiIHN0cm9rZT0iYmxhY2siLz4KPHRleHQgeD0iOTUuMDAiIHk9IjUwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPjc8L3RleHQ+CjxsaW5lIHgxPSIyNDguMDAiIHkxPSI0NzUiIHgyPSIyNDguMDAiIHkyPSI0ODEiIHN0cm9rZT0iYmxhY2siLz4KPHRleHQgeD0iMjQ4LjAwIiB5PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIj44LjQ8L3RleHQ+CjxsaW5lIHgxPSI0MDEuMDAiIHkxPSI0NzUiIHgyPSI0MDEuMDAiIHkyPSI0ODEiIHN0cm9rZT0iYmxhY2siLz4KPHRleHQgeD0iNDAxLjAwIiB5PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIj45Ljg8L3RleHQ+CjxsaW5lIHgxPSI1NTQuMDAiIHkxPSI0NzUiIHgyPSI1NTQuMDAiIHkyPSI0ODEiIHN0cm9rZT0iYmxhY2siLz4KPHRleHQgeD0iNTU0LjAwIiB5PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIj4xMS4yPC90ZXh0Pgo8bGluZSB4MT0iNzA3LjAwIiB5MT0iNDc1IiB4Mj0iNzA3LjAwIiB5Mj0iNDgxIiBzdHJva2U9ImJsYWNrIi8+Cjx0ZXh0IHg9IjcwNy4wMCIgeT0iNTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyI+MTIuNjwvdGV4dD4KPGxpbmUgeDE9Ijg2MC4wMCIgeTE9IjQ3NSIgeDI9Ijg2MC4wMCIgeTI9IjQ4MSIgc3Ryb2tlPSJibGFjayIvPgo8dGV4dCB4PSI4NjAuMDAiIHk9IjUwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPjE0PC90ZXh0Pgo8bGluZSB4MT0iODkiIHkxPSI0NzUuMDAiIHgyPSI5NSIgeTI9IjQ3NS4wMCIgc3Ryb2tlPSJibGFjayIvPgo8dGV4dCB4PSI4MyIgeT0iNDc5LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyI+LTQ3Ljc5PC90ZXh0Pgo8bGluZSB4MT0iODkiIHkxPSIzOTIuMDAiIHgyPSI5NSIgeTI9IjM5Mi4wMCIgc3Ryb2tlPSJibGFjayIvPgo8dGV4dCB4PSI4MyIgeT0iMzk2LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyI+OTAuODwvdGV4dD4KPGxpbmUgeDE9Ijg5IiB5MT0iMzA5LjAwIiB4Mj0iOTUiIHkyPSIzMDkuMDAiIHN0cm9rZT0iYmxhY2siLz4KPHRleHQgeD0iODMiIHk9IjMxMy4wMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPjIyOS40PC90ZXh0Pgo8bGluZSB4MT0iODkiIHkxPSIyMjYuMDAiIHgyPSI5NSIgeTI9IjIyNi4wMCIgc3Ryb2tlPSJibGFjayIvPgo8dGV4dCB4PSI4MyIgeT0iMjMwLjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyI+MzY4PC90ZXh0Pgo8bGluZSB4MT0iODkiIHkxPSIxNDMuMDAiIHgyPSI5NSIgeTI9IjE0My4wMCIgc3Ryb2tlPSJibGFjayIvPgo8dGV4dCB4PSI4MyIgeT0iMTQ3LjAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyI+NTA2LjY8L3RleHQ+CjxsaW5lIHgxPSI4OSIgeTE9IjYwLjAwIiB4Mj0iOTUiIHkyPSI2MC4wMCIgc3Ryb2tlPSJibGFjayIvPgo8dGV4dCB4PSI4MyIgeT0iNjQuMDAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIj42NDUuMjwvdGV4dD4KPHRleHQgeD0iNDc3LjUiIHk9IjUzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiPkNlbnRyZS1vZi1tYXNzIGVuZXJneSBbVGVWXTwvdGV4dD4KPHRleHQgeD0iMjQiIHk9IjI2Ny41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDI0IDI2Ny41KSI+Q3Jvc3Mgc2VjdGlvbiBbcGJdPC90ZXh0Pgo8L3N2Zz4K']
+[DownloadButton] False
+[DownloadButton] False
+[DownloadButton] False
+[Markdown] **Point 1: 7 TeV**
+[Code] <HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_001.json
+[DownloadButton] False
+[Markdown] **Point 2: 8 TeV**
+[Code] <HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_002.json
+[DownloadButton] False
+[Markdown] **Point 3: 9 TeV**
+[Code] <HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_003.json
+[DownloadButton] False
+[Markdown] **Point 4: 10 TeV**
+[Code] <HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_004.json
+[DownloadButton] False
+[Markdown] **Point 5: 11 TeV**
+[Code] <HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_005.json
+[DownloadButton] False
+[Markdown] **Point 6: 12 TeV**
+[Code] <HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_006.json
+[DownloadButton] False
+[Markdown] **Point 7: 13 TeV**
+[Code] <HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_007.json
+[DownloadButton] False
+[Markdown] **Point 8: 14 TeV**
+[Code] <HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_008.json
+[DownloadButton] False
+[Json] {"record_version": "1.0", "scan_id": "web_scan_20261226T220258_ff7da06c", "created_at_utc": "2026-12-26T22:03:41.785413Z", "status": "completed", "continue_on_failure": true, "requested_point_count": 8, "completed_point_count": 8, "failed_point_count": 0, "skipped_point_count": 0, "events_per_point": 2000, "total_requested_events": 16000, "total_generated_events": 16000, "energy_points_gev": [7000.0, 8000.0, 9000.0, 10000.0, 11000.0, 12000.0, 13000.0, 14000.0], "point_results": [{"index": 0, "energy_gev": 7000.0, "energy_tev": 7.0, "random_seed": 301, "output_name": "hep_energy_scan_scan_001_7000gev", "status": "completed", "cross_section_pb": 109.5, "cross_section_uncertainty_pb": 0.2795, "generated_event_count": 2000, "failure_message": null, "point_record_path": "<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_001.json"}, {"index": 1, "energy_gev": 8000.0, "energy_tev": 8.0, "random_seed": 302, "output_name": "hep_energy_scan_scan_002_8000gev", "status": "completed", "cross_section_pb": 155.7, "cross_section_uncertainty_pb": 0.3572, "generated_event_count": 2000, "failure_message": null, "point_record_path": "<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_002.json"}, {"index": 2, "energy_gev": 9000.0, "energy_tev": 9.0, "random_seed": 303, "output_name": "hep_energy_scan_scan_003_9000gev", "status": "completed", "cross_section_pb": 210.1, "cross_section_uncertainty_pb": 0.5139, "generated_event_count": 2000, "failure_message": null, "point_record_path": "<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_003.json"}, {"index": 3, "energy_gev": 10000.0, "energy_tev": 10.0, "random_seed": 304, "output_name": "hep_energy_scan_scan_004_10000gev", "status": "completed", "cross_section_pb": 271.6, "cross_section_uncertainty_pb": 1.172, "generated_event_count": 2000, "failure_message": null, "point_record_path": "<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_004.json"}, {"index": 4, "energy_gev": 11000.0, "energy_tev": 11.0, "random_seed": 305, "output_name": "hep_energy_scan_scan_005_11000gev", "status": "completed", "cross_section_pb": 343.0, "cross_section_uncertainty_pb": 0.8268, "generated_event_count": 2000, "failure_message": null, "point_record_path": "<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_005.json"}, {"index": 5, "energy_gev": 12000.0, "energy_tev": 12.0, "random_seed": 306, "output_name": "hep_energy_scan_scan_006_12000gev", "status": "completed", "cross_section_pb": 419.7, "cross_section_uncertainty_pb": 0.9933, "generated_event_count": 2000, "failure_message": null, "point_record_path": "<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_006.json"}, {"index": 6, "energy_gev": 13000.0, "energy_tev": 13.0, "random_seed": 307, "output_name": "hep_energy_scan_scan_007_13000gev", "status": "completed", "cross_section_pb": 504.0, "cross_section_uncertainty_pb": 1.064, "generated_event_count": 2000, "failure_message": null, "point_record_path": "<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_007.json"}, {"index": 7, "energy_gev": 14000.0, "energy_tev": 14.0, "random_seed": 308, "output_name": "hep_energy_scan_scan_008_14000gev", "status": "completed", "cross_section_pb": 597.4, "cross_section_uncertainty_pb": 1.523, "generated_event_count": 2000, "failure_message": null, "point_record_path": "<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_008.json"}], "maximum": {"point_index": 7, "energy_gev": 14000.0, "energy_tev": 14.0, "cross_section_pb": 597.4, "cross_section_uncertainty_pb": 1.523, "at_scan_boundary": true, "runner_up_energy_gev": 13000.0, "runner_up_cross_section_pb": 504.0, "runner_up_uncertainty_pb": 1.064, "separation_sigma": 50.27303138287965, "ambiguous_within_one_sigma": false, "warnings": ["The largest sampled cross section occurs at a scan boundary. The true maximum may lie outside the requested energy range."]}, "wall_time_seconds": 42.60117595479824, "output_directory": "<HEPLOCALAGENT_ROOT>/results/scans/web_scan_20261226T220258_ff7da06c", "csv_path": "<HEPLOCALAGENT_ROOT>/results/scans/web_scan_20261226T220258_ff7da06c/scan_results.csv", "json_path": "<HEPLOCALAGENT_ROOT>/results/scans/web_scan_20261226T220258_ff7da06c/scan_summary.json", "plot_path": "<HEPLOCALAGENT_ROOT>/results/scans/web_scan_20261226T220258_ff7da06c/cross_section_vs_energy.svg"}
+[Button] False
+[ButtonGroup] Chat
+[Caption] 💬 Chat mode answers questions and never starts the simulation pipeline.
+[Markdown] #### Compose your request
+[Caption] Ask a particle-physics question in Chat mode, or describe a simulation in Build-workflow mode. Press Ctrl+Enter or click Send request to submit; Enter starts a new line.
+[Button] False
+[Button] False
+[Subheader] Test your installation
+[Markdown] Recommended after installation: run one deterministic trial to confirm that the complete local HEP toolchain works before building your own workflow.
+[Caption] No model is involved. The test runs a fixed p p > e+ e- process through MadGraph, Pythia8, Delphes, and MadAnalysis. It generates events and can take a few minutes.
+[Button] False
+[NumberInput] 1000
+[Caption] The default is a small validation run; no physics result from this trial is used by the agent.
+[Divider] ---
+[Subheader] Additional diagnostics
+[Markdown] Inspect the model service, selected profile, Python environment, repository configuration, writable output directories, and individual HEP tools.
+[Caption] Standard checks are lightweight. Deep checks additionally send one tiny model request and ask MadGraph to construct a temporary e+ e- > mu+ mu- process. No events are generated.
+[Button] False
+[Button] False
+[Button] False
+[Info] No doctor report has been run in this session.
+[Subheader] Run history
+[Warning] Clearing the displayed history archives the JSON provenance records. Generated events, execution directories, analyses, plots, and scan outputs are not deleted.
+[Checkbox] False
+[Button] False
+[Selectbox] web_scan_20261226T220258_ff7da06c_point_008 · execution_succeeded · Scan the collider energy for top quark pair product...
+[Success] Run status: execution_succeeded
+[Metric] web_scan_20261226T220258_ff7da06c_point_008
+[Metric] 597.4 pb
+[Metric] 2000
+[Metric] 5.16 s
+[Markdown] Scan the collider energy for top quark pair production in p p collisions in the Standard Model from 7 TeV to 14 TeV in steps of 1 TeV, 2000 events per point, random seed 301.
+
+[Deterministic scan expansion]
+Point: 8 of 8
+Centre-of-mass energy: 14000 GeV
+Random seed: 308
+Output name: hep_energy_scan_scan_008_14000gev
+[Json] {"analysis": null, "collider": {"beams": [{"label": null, "particle": "p"}, {"label": null, "particle": "p"}], "collider_type": "hadron", "energy": {"meaning": "total_center_of_mass", "value_gev": 14000.0}}, "field_sources": {"collider.beams": "user", "collider.energy.value_gev": "user", "model.name": "validated_default", "pipeline.delphes": "validated_default", "pipeline.madanalysis": "validated_default", "pipeline.pythia8": "validated_default", "processes": "model_inference", "run.nevents": "user", "run.random_seed": "user"}, "model": {"model_path": null, "name": "sm", "source": "builtin"}, "notes": ["Process semantics were translated by the thin semantic planner and compiled deterministically."], "pipeline": {"delphes": false, "madanalysis": false, "madgraph": true, "pythia8": false}, "processes": [{"coupling_orders": {}, "excluded_particles": [], "final_particles": [{"branch_id": null, "decay_products": [], "label": null, "particle": "t"}, {"branch_id": null, "decay_products": [], "label": null, "particle": "t~"}], "incoming_particles": ["p", "p"], "process_id": "semantic_process_001", "required_intermediates": []}], "run": {"nevents": 2000, "output_name": "hep_energy_scan_scan_008_14000gev", "random_seed": 308, "timeout_seconds": 1800}, "schema_version": "1.0", "task_type": "run_simulation"}
+[Subheader] Generated artifacts
+[Markdown] **Parton-level LHE**
+[Code] <HEPLOCALAGENT_ROOT>/results/executions/web_scan_20261226T220258_ff7da06c_point_008/hep_energy_scan_scan_008_14000gev/Events/run_01/unweighted_events.lhe.gz
+[Markdown] **Showered HepMC**
+[Caption] Not produced
+[Markdown] **Detector ROOT**
+[Caption] Not produced
+[DownloadButton] False
+[DownloadButton] False
+[Caption] LLM calls: 0 · Repairs: 0 · Fallback used: False
+[Code] [1;32mrun_card missed argument mmbbmax. Takes default: -1.0[0m
+[1;32mrun_card missed argument mmaamax. Takes default: -1.0[0m
+[1;32mrun_card missed argument mmllmax. Takes default: -1.0[0m
+[1;32mrun_card missed argument mmnl. Takes default: 0.0[0m
+[1;32mrun_card missed argument mmnlmax. Takes default: -1.0[0m
+[1;32mrun_card missed argument ptllmin. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptllmax. Takes default: -1.0[0m
+[1;32mrun_card missed argument xptj. Takes default: 0.0[0m
+[1;32mrun_card missed argument xptb. Takes default: 0.0[0m
+[1;32mrun_card missed argument xpta. Takes default: 0.0[0m
+[1;32mrun_card missed argument xptl. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptj1min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptj1max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ptj2min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptj2max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ptj3min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptj3max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ptj4min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptj4max. Takes default: -1.0[0m
+[1;32mrun_card missed argument cutuse. Takes default: 0[0m
+[1;32mrun_card missed argument ptl1min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptl1max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ptl2min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptl2max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ptl3min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptl3max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ptl4min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ptl4max. Takes default: -1.0[0m
+[1;32mrun_card missed argument htjmin. Takes default: 0.0[0m
+[1;32mrun_card missed argument htjmax. Takes default: -1.0[0m
+[1;32mrun_card missed argument ihtmin. Takes default: 0.0[0m
+[1;32mrun_card missed argument ihtmax. Takes default: -1.0[0m
+[1;32mrun_card missed argument ht2min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ht3min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ht4min. Takes default: 0.0[0m
+[1;32mrun_card missed argument ht2max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ht3max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ht4max. Takes default: -1.0[0m
+[1;32mrun_card missed argument ptgmin. Takes default: 0.0[0m
+[1;32mrun_card missed argument r0gamma. Takes default: 0.4[0m
+[1;32mrun_card missed argument xn. Takes default: 1.0[0m
+[1;32mrun_card missed argument epsgamma. Takes default: 1.0[0m
+[1;32mrun_card missed argument isoem. Takes default: True[0m
+[1;32mrun_card missed argument xetamin. Takes default: 0.0[0m
+[1;32mrun_card missed argument deltaeta. Takes default: 0.0[0m
+[1;32mrun_card missed argument ktdurham. Takes default: -1.0[0m
+[1;32mrun_card missed argument dparameter. Takes default: 0.4[0m
+[1;32mrun_card missed argument ptlund. Takes default: -1.0[0m
+[1;32mrun_card missed argument pdgs_for_merging_cut. Takes default: [21, 1, 2, 3, 4, 5, 6][0m
+[1;32mrun_card missed argument xqcut. Takes default: 0.0[0m
+[1;32mrun_card missed argument gridrun. Takes default: False[0m
+[1;32mrun_card missed argument fixed_couplings. Takes default: True[0m
+[1;32mrun_card missed argument mc_grouped_subproc. Takes default: True[0m
+[1;32mrun_card missed argument xmtcentral. Takes default: 0.0[0m
+[1;32mrun_card missed argument d. Takes default: 1.0[0m
+[1;32mrun_card missed argument issgridfile. Takes default: [0m
+[1;32mrun_card missed argument tmin_for_channel. Takes default: -1.0[0m
+[1;32mrun_card missed argument small_width_treatment. Takes default: 1e-06[0m
+[1;32mrun_card missed argument bias_parameters. Takes default: {}[0m
+compile Source Directory
+[1;32mCompiling the bias module 'dummy'[0m
+Using random number seed offset = 308
+INFO: Running Survey 
+Creating Jobs
+Working on SubProcesses
+INFO: Compiling for process 1/2. 
+INFO:     P1_gg_ttx  
+[1;32mDEBUG: (matrix1_orig.f) nb_hel: 12 zero amp: 0 bad_amps_hel: 0/36 [0m
+INFO: Compiling for process 2/2. 
+INFO:     P1_qq_ttx  
+[1;32mDEBUG: (matrix1_orig.f) nb_hel: 8 zero amp: 0 bad_amps_hel: 0/8 [0m
+INFO:     P1_gg_ttx  
+INFO:     P1_qq_ttx  
+INFO:  Idle: 1,  Running: 1,  Completed: 0 [ current time: 03h33 ] 
+INFO:  Idle: 0,  Running: 1,  Completed: 1 [  0.15s  ] 
+INFO:  Idle: 0,  Running: 0,  Completed: 2 [  0.19s  ] 
+INFO: End survey 
+refine 2000
+Creating Jobs
+INFO: Refine results to 2000 
+INFO: Generating 2000.0 unweighted events. 
+sum of cpu time of last step: 1 seconds
+INFO: Effective Luminosity 4.0280892087490106 pb^-1 
+[1;32mDEBUG: channel G2 need to improve by 5.56 (xsec=505.87 pb, iter=3) [0m
+INFO: need to improve 1 channels 
+[1;32mDEBUG: G2 : need 2037.6894880298619 event. Need 3 split job of 1853 points [0m
+- Current estimate of cross-section: 595.8159999999999 +- 3.3244326896630043
+    P1_gg_ttx 
+    P1_qq_ttx 
+INFO:  Idle: 0,  Running: 3,  Completed: 0 [ current time: 03h33 ] 
+INFO:  Idle: 0,  Running: 0,  Completed: 3 [  0.24s  ] 
+INFO: Combining runs 
+[1;32mfind 3 multijob in <HEPLOCALAGENT_ROOT>/results/executions/web_scan_20261226T220258_ff7da06c_point_008/hep_energy_scan_scan_008_14000gev/SubProcesses/P1_gg_ttx/G2[0m
+[1;32mCombined 3 file generating 2242 events for <HEPLOCALAGENT_ROOT>/results/executions/web_scan_20261226T220258_ff7da06c_point_008/hep_energy_scan_scan_008_14000gev/SubProcesses/P1_gg_ttx/G2 (99.9%): (0.014019s) [0m
+sum of cpu time of last step: 2 seconds
+INFO: finish refine 
+refine 2000 --treshold=0.9
+No need for second refine due to stability of cross-section
+INFO: Combining Events 
+[1;32m[Errno 2] No such file or directory: 'ulimit'[0m
+[1;32mDEBUG: write 2000 event (efficiency 88 %, truncation 0 %) after 1 iteration(s) [0m
+[1;32munweight done. start zipping after 0.2 s[0m
+combination of events done in 0.32764220237731934 s 
+  === Results Summary for run: run_01 tag: tag_1 ===
+
+     Cross-section :   597.4 +- 1.523 pb
+     Nb of events :  2000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+store_events
+INFO: Storing parton level results 
+INFO: End Parton 
+reweight -from_cards
+decay_events -from_cards
+INFO: storing files of previous run 
+INFO: Done 
+quit
+INFO:  
+more information in <HEPLOCALAGENT_ROOT>/results/executions/web_scan_20261226T220258_ff7da06c_point_008/hep_energy_scan_scan_008_14000gev/index.html
+quit
+[Code] WARNING:root:[91mpython3.12+ support: For reweighting feature, please use 3.6.X release.[0m
+[1;31mNote that this is a development version.
+This version is intended for development/beta testing and NOT for production.
+This version has not been fully tested (if at all) and might have limited user support (if at all)[0m
+stty: 'standard input': Inappropriate ioctl for device
+[Caption] No log content available.
+[Caption] No log content available.
+[Json] {"agent_profile": {"fallback_model": null, "fallback_timeout_seconds": null, "max_planner_attempts": 2, "max_repairs": 2, "primary_model": "qwen3-coder-next:Q4_K_M", "primary_timeout_seconds": 180}, "agent_profile_name": "qwen_primary", "analysis_directory": null, "analysis_failure_category": null, "analysis_failure_message": null, "analysis_html_report": null, "analysis_input_file": null, "analysis_internal_error_lines": [], "analysis_level": null, "analysis_pdf_report": null, "analysis_plot_files": [], "analysis_requested": false, "analysis_returncode": null, "analysis_script_path": null, "analysis_started": false, "analysis_stderr_path": null, "analysis_stdout_path": null, "analysis_success": null, "analysis_wall_time_seconds": null, "approval": {"auto_confirm_delay_seconds": null, "decision": "explicit_confirmation_required", "reasons": ["The planner inferred a physics-critical value that was not explicitly supplied by the user."]}, "approval_obtained": true, "artifact_commands": ["import model sm", "generate p p > t t~", "output hep_energy_scan_scan_008_14000gev", "set automatic_html_opening False --no_save", "launch hep_energy_scan_scan_008_14000gev", "shower=OFF", "detector=OFF", "analysis=OFF", "set nevents 2000", "set iseed 308", "set ebeam1 7000", "set ebeam2 7000", "done"], "artifact_valid": true, "command_script_path": "results/executions/web_scan_20261226T220258_ff7da06c_point_008/commands.mg5", "corrections": [], "corrections_applied": 0, "created_at_utc": "2026-12-26T22:03:36.625291Z", "cross_section_pb": 597.4, "cross_section_uncertainty_pb": 1.523, "detector_root_file": null, "end_to_end_wall_time_seconds": 5.156760189915076, "execution_directory": "results/executions/web_scan_20261226T220258_ff7da06c_point_008", "execution_failure_category": null, "execution_returncode": 0, "execution_started": true, "execution_success": true, "execution_wall_time_seconds": 5.109949023928493, "execution_warnings": [], "failure_category": null, "failure_message": null, "fallback_used": false, "final_preexecution_success": true, "final_status": "execution_succeeded", "first_attempt_grounding_success": null, "generated_event_count": 2000, "grounding_valid": null, "invalid_artifact_output": false, "llm_call_count": 0, "missing_requested_outputs": [], "model_calls": [], "model_generation_time_seconds": 0.0, "physics_summary_found": true, "planner_prompt_sha256": "8e09b926f4676b35408a1d0657fb021f528c6b595c68b4b6952532c9e0cc9638", "primary_lhe_file": "results/executions/web_scan_20261226T220258_ff7da06c_point_008/hep_energy_scan_scan_008_14000gev/Events/run_01/unweighted_events.lhe.gz", "profile_sha256": "37404dbab1a3d00969c2d56fc98b78d1081c2d458bceaae749a8442915ae0905", "record_version": "1.1", "repair_attempts": 0, "repair_prompt_sha256": "f85fa36764a30792dd7f9714f4049f6686bf033ccb09c3b426fc08038dcf817b", "repair_success": null, "run_id": "web_scan_20261226T220258_ff7da06c_point_008", "semantic_prompt_sha256": "d1e99668ae76fa5a77f5c6e7147c33fca91b9d7fc5c586b4dc9bd7d5a4bd7c67", "showered_hepmc_file": null, "status": "ready_for_approval", "stderr_path": "results/executions/web_scan_20261226T220258_ff7da06c_point_008/stderr.log", "stdout_path": "results/executions/web_scan_20261226T220258_ff7da06c_point_008/stdout.log", "total_wall_time_seconds": 7.99249392002821e-05, "user_request": "Scan the collider energy for top quark pair production in p p collisions in the Standard Model from 7 TeV to 14 TeV in steps of 1 TeV, 2000 events per point, random seed 301.\n\n[Deterministic scan expansion]\nPoint: 8 of 8\nCentre-of-mass energy: 14000 GeV\nRandom seed: 308\nOutput name: hep_energy_scan_scan_008_14000gev", "workflow": {"analysis": null, "collider": {"beams": [{"label": null, "particle": "p"}, {"label": null, "particle": "p"}], "collider_type": "hadron", "energy": {"meaning": "total_center_of_mass", "value_gev": 14000.0}}, "field_sources": {"collider.beams": "user", "collider.energy.value_gev": "user", "model.name": "validated_default", "pipeline.delphes": "validated_default", "pipeline.madanalysis": "validated_default", "pipeline.pythia8": "validated_default", "processes": "model_inference", "run.nevents": "user", "run.random_seed": "user"}, "model": {"model_path": null, "name": "sm", "source": "builtin"}, "notes": ["Process semantics were translated by the thin semantic planner and compiled deterministically."], "pipeline": {"delphes": false, "madanalysis": false, "madgraph": true, "pythia8": false}, "processes": [{"coupling_orders": {}, "excluded_particles": [], "final_particles": [{"branch_id": null, "decay_products": [], "label": null, "particle": "t"}, {"branch_id": null, "decay_products": [], "label": null, "particle": "t~"}], "incoming_particles": ["p", "p"], "process_id": "semantic_process_001", "required_intermediates": []}], "run": {"nevents": 2000, "output_name": "hep_energy_scan_scan_008_14000gev", "random_seed": 308, "timeout_seconds": 1800}, "schema_version": "1.0", "task_type": "run_simulation"}}
+[Caption] History records are persistent. They are displayed for review but are not automatically inserted into later model prompts.

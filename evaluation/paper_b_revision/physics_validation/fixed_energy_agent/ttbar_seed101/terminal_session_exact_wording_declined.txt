@@ -1,0 +1,85 @@
+=== LOCAL HEP AGENT ===
+Request: Generate 10000 events of p p > t t~ at 13 TeV in the Standard Model with random seed 101
+Profile: qwen_primary
+Primary model: qwen3-coder-next:Q4_K_M
+Ollama host: <OLLAMA_HOST>
+MadGraph: <HEPLOCALAGENT_ROOT>/.hep-stack/launchers/madgraph
+MadAnalysis5: <HEPLOCALAGENT_ROOT>/.hep-stack/launchers/madanalysis5
+
+=== INTERPRETED WORKFLOW ===
+Pre-execution status: ready_for_approval
+LLM calls: 1
+Repair attempts: 0
+Fallback used: False
+Model: sm
+Collider: p p at 13000 GeV (total_center_of_mass)
+Events: 10000
+Pipeline: MG5=True, Pythia8=True, Delphes=False, MadAnalysis=False
+
+Deterministic corrections:
+- processes[0].final_particles: ('t', 't~') → ('t', 't~')
+  Restored the exact final-state tokens from explicit MadGraph-style process syntax and removed decay trees that the user did not request.
+
+=== VALIDATED MG5 WORKFLOW ===
+import model sm
+generate p p > t t~
+output ttbar_13TeV
+set automatic_html_opening False --no_save
+launch ttbar_13TeV
+shower=Pythia8
+detector=OFF
+analysis=OFF
+set nevents 10000
+set iseed 101
+set ebeam1 6500
+set ebeam2 6500
+done
+
+
+=== EXECUTION APPROVAL ===
+Reason: The workflow passed validation. Explicit confirmation is required before execution.
+This workflow requires explicit confirmation.
+Type YES to execute or NO to cancel: NO
+Execution cancelled.
+
+=== FINAL AGENT RESULT ===
+Status: cancelled
+Success: False
+Run ID: 20261226T220148_109700d4
+LLM calls: 1
+Repair attempts: 0
+Fallback used: False
+Corrections applied: 1
+
+=== EXECUTION ===
+Started: False
+Success: None
+Return code: None
+End-to-end wall time: 56.46 seconds
+
+=== PHYSICS RESULT ===
+Physics summary found: None
+Generated events: None
+Parton-level LHE: None
+Showered HepMC: None
+Detector-level ROOT: None
+Missing requested outputs: None
+Warnings:
+None
+
+=== MADANALYSIS ===
+Requested: False
+Started: False
+Success: None
+Level: None
+Input file: None
+HTML report: None
+PDF report: None
+Plot count: 0
+
+=== SAVED OUTPUTS ===
+Execution directory: None
+Command file: None
+Stdout: None
+Stderr: None
+JSON record: <VALIDATION_ROOT>/agent/ttbar_seed101/attempt1/records/20261226T220148_109700d4.json

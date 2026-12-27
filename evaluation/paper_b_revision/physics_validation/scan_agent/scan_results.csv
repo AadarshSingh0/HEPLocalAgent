@@ -1,0 +1,9 @@
+index,energy_gev,energy_tev,random_seed,output_name,status,cross_section_pb,cross_section_uncertainty_pb,generated_event_count,failure_message,point_record_path
+0,7000.0,7.0,301,hep_energy_scan_scan_001_7000gev,completed,109.5,0.2795,2000,,<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_001.json
+1,8000.0,8.0,302,hep_energy_scan_scan_002_8000gev,completed,155.7,0.3572,2000,,<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_002.json
+2,9000.0,9.0,303,hep_energy_scan_scan_003_9000gev,completed,210.1,0.5139,2000,,<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_003.json
+3,10000.0,10.0,304,hep_energy_scan_scan_004_10000gev,completed,271.6,1.172,2000,,<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_004.json
+4,11000.0,11.0,305,hep_energy_scan_scan_005_11000gev,completed,343.0,0.8268,2000,,<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_005.json
+5,12000.0,12.0,306,hep_energy_scan_scan_006_12000gev,completed,419.7,0.9933,2000,,<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_006.json
+6,13000.0,13.0,307,hep_energy_scan_scan_007_13000gev,completed,504.0,1.064,2000,,<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_007.json
+7,14000.0,14.0,308,hep_energy_scan_scan_008_14000gev,completed,597.4,1.523,2000,,<HEPLOCALAGENT_ROOT>/results/runs/web_scan_20261226T220258_ff7da06c_point_008.json
