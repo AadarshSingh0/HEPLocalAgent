@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-26T09:54:42.921878+00:00`
-- Git branch: `declare-six`
-- Base/source commit at generation time: `3f8fdf5a2125264a903e9d088e74c5bb1ba0c4d4`
-- Documented files: `531`
+- Generated: `2026-12-27T04:22:31.295623+00:00`
+- Git branch: `evaluation-newer-model-physics-validation`
+- Base/source commit at generation time: `e6aacbb6561b10c1931497b39d2d64edca2ac7b3`
+- Documented files: `569`
 
 ## Runtime architecture
 
@@ -153,6 +153,7 @@ workflow construction, validation, execution, and provenance.
 | `evaluation/paper_b_end_to_end` | 19 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/fixtures` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/tests` | 8 | Test-support directory. |
+| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp` | 2 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_reviewer_extension` | 17 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_reviewer_extension/tests` | 2 | Test-support directory. |
 | `evaluation/paper_b_revision` | 2 | Repository directory containing the files listed below. |
@@ -180,7 +181,18 @@ workflow construction, validation, execution, and provenance.
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
-| `evaluation/paper_b_revision/newer_model` | 2 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/newer_model` | 3 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/newer_model/results` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/newer_model/results/agent_paper_b_conversational/20261226T233255Z` | 2 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/newer_model/results/agent_paper_b_end_to_end/20261226T220342Z` | 3 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/newer_model/results/native_paper_b_conversational/20261227T003006Z` | 3 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/newer_model/results/native_paper_b_end_to_end/20261226T234329Z` | 3 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/physics_validation` | 10 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/epem_seed101` | 2 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/epem_seed102` | 2 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/ttbar_seed101` | 2 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/ttbar_seed102` | 2 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/physics_validation/scan_agent` | 5 | Repository directory containing the files listed below. |
 | `evaluation/results` | 1 | Offline evaluation outputs; only the README and curated published evidence are version controlled. |
 | `evaluation/results/published` | 6 | Curated Paper B evaluation evidence, provenance, and checksums. |
 | `evaluation/results/published/capability_supplement` | 10 | Repository directory containing the files listed below. |
@@ -1203,6 +1215,15 @@ Test-support directory.
 | `evaluation/paper_b_end_to_end/tests/test_run_agent_eval.py` | evaluation | Model-free row-assembly tests for ``run_agent_eval.run_one_case``. |
 | `evaluation/paper_b_end_to_end/tests/test_scoring_adapter.py` | evaluation | Scoring-adapter tests (DESIGN.md section 10). |
 
+### `evaluation/paper_b_end_to_end/tests/_record_replay_tmp`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_139669994001168.jsonl` | evaluation | {"timestamp_utc": "2026-12-27T04:22:04.486850+00:00", "wall_seconds": 0.0, "key": "ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc", "model": "m", "messages": [{"role": "user", "content": "user request"}], "response_schema" |
+| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140587275064080.jsonl` | evaluation | {"timestamp_utc": "2026-12-27T04:22:12.432581+00:00", "wall_seconds": 0.0, "key": "ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc", "model": "m", "messages": [{"role": "user", "content": "user request"}], "response_schema" |
+
 ### `evaluation/paper_b_reviewer_extension`
 
 Repository directory containing the files listed below.
@@ -1502,6 +1523,119 @@ Repository directory containing the files listed below.
 |---|---|---|
 | `evaluation/paper_b_revision/newer_model/profiles.json` | evaluation | JSON object with top-level keys: qwen35_27b. |
 | `evaluation/paper_b_revision/newer_model/README.md` | evaluation | Markdown documentation: Newer-model check (Qwen3.5 27B, thinking disabled). |
+| `evaluation/paper_b_revision/newer_model/summarize.py` | evaluation | Summarize the Qwen3.5 27B runs under conditions A, B and C. |
+
+### `evaluation/paper_b_revision/newer_model/results`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/newer_model/results/summary.json` | evaluation | JSON object with top-level keys: primary, conversational. |
+
+### `evaluation/paper_b_revision/newer_model/results/agent_paper_b_conversational/20261226T233255Z`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/newer_model/results/agent_paper_b_conversational/20261226T233255Z/manifest.json` | evaluation | JSON object with top-level keys: evaluation_version, fallback_model, generation_settings, heplocalagent_git_dirty, heplocalagent_git_sha, heptoolbench_git_dirty, …. |
+| `evaluation/paper_b_revision/newer_model/results/agent_paper_b_conversational/20261226T233255Z/rows.csv` | evaluation | evaluation_version,timestamp,heplocalagent_git_sha,heptoolbench_git_sha,model,ollama_host,model_metadata_path,request_id,workflow_family,paraphrase_index,request_text,benchmark_task_id,scorer_path,planner_route,initial_model_raw_path,initia |
+
+### `evaluation/paper_b_revision/newer_model/results/agent_paper_b_end_to_end/20261226T220342Z`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/newer_model/results/agent_paper_b_end_to_end/20261226T220342Z/infrastructure_attempts.jsonl` | evaluation | {"attempt": 1, "error": "OllamaClientError: The Ollama request timed out.", "model": "qwen3.5:27b", "outcome": "timeout", "raw_path": "<RESULTS_ROOT>/agent_paper_b_end_to_end/20261226T220342Z/cases/qwen3.5_27b/drell_yan_01/initial_attempt_1 |
+| `evaluation/paper_b_revision/newer_model/results/agent_paper_b_end_to_end/20261226T220342Z/manifest.json` | evaluation | JSON object with top-level keys: evaluation_version, fallback_model, generation_settings, heplocalagent_git_dirty, heplocalagent_git_sha, heptoolbench_git_dirty, …. |
+| `evaluation/paper_b_revision/newer_model/results/agent_paper_b_end_to_end/20261226T220342Z/rows.csv` | evaluation | evaluation_version,timestamp,heplocalagent_git_sha,heptoolbench_git_sha,model,ollama_host,model_metadata_path,request_id,workflow_family,paraphrase_index,request_text,benchmark_task_id,scorer_path,planner_route,initial_model_raw_path,initia |
+
+### `evaluation/paper_b_revision/newer_model/results/native_paper_b_conversational/20261227T003006Z`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/newer_model/results/native_paper_b_conversational/20261227T003006Z/infrastructure_attempts.jsonl` | evaluation | {"attempt": 1, "error": "OllamaClientError: The Ollama request timed out.", "model": "qwen3.5:27b", "outcome": "timeout", "raw_path": "<RESULTS_ROOT>/native_paper_b_conversational/20261227T003006Z/cases/qwen3.5_27b/conv_top_pair_01/attempt_ |
+| `evaluation/paper_b_revision/newer_model/results/native_paper_b_conversational/20261227T003006Z/manifest.json` | evaluation | JSON object with top-level keys: design_sha256, evaluation_version, heplocalagent_git_sha, models, ollama_host, primary_requests_sha256, …. |
+| `evaluation/paper_b_revision/newer_model/results/native_paper_b_conversational/20261227T003006Z/rows.csv` | evaluation | evaluation_version,timestamp,model,ollama_host,request_id,workflow_family,benchmark_task_id,request_text,row_kind,infrastructure_attempts,first_call_error,raw_output_path,task_pass,task_pass_raw,normalized_score,raw_score,normalized_artifac |
+
+### `evaluation/paper_b_revision/newer_model/results/native_paper_b_end_to_end/20261226T234329Z`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/newer_model/results/native_paper_b_end_to_end/20261226T234329Z/infrastructure_attempts.jsonl` | evaluation | {"attempt": 1, "error": "OllamaClientError: The Ollama request timed out.", "model": "qwen3.5:27b", "outcome": "timeout", "raw_path": "<RESULTS_ROOT>/native_paper_b_end_to_end/20261226T234329Z/cases/qwen3.5_27b/drell_yan_03/attempt_1.json", |
+| `evaluation/paper_b_revision/newer_model/results/native_paper_b_end_to_end/20261226T234329Z/manifest.json` | evaluation | JSON object with top-level keys: design_sha256, evaluation_version, heplocalagent_git_sha, models, ollama_host, primary_requests_sha256, …. |
+| `evaluation/paper_b_revision/newer_model/results/native_paper_b_end_to_end/20261226T234329Z/rows.csv` | evaluation | evaluation_version,timestamp,model,ollama_host,request_id,workflow_family,benchmark_task_id,request_text,row_kind,infrastructure_attempts,first_call_error,raw_output_path,task_pass,task_pass_raw,normalized_score,raw_score,normalized_artifac |
+
+### `evaluation/paper_b_revision/physics_validation`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/physics_validation/comparison_fixed_energy.csv` | evaluation | process,sqrt_s_TeV,agent_seed,agent_pb,agent_err_pb,hand_seed,hand_pb,hand_err_pb,ratio,difference_over_combined_error,same_cuts,same_pdf,same_version |
+| `evaluation/paper_b_revision/physics_validation/comparison_scan.csv` | evaluation | process,sqrt_s_TeV,agent_seed,agent_pb,agent_err_pb,hand_seed,hand_pb,hand_err_pb,ratio,difference_over_combined_error,same_cuts,same_pdf,same_version |
+| `evaluation/paper_b_revision/physics_validation/HANDWRITTEN_SCRIPTS_README.md` | evaluation | Markdown documentation: Hand-written MadGraph5_aMC@NLO scripts. |
+| `evaluation/paper_b_revision/physics_validation/part_a_agent_requests_and_approvals.csv` | evaluation | run,wording,request,model_calls,pipeline_planned,shower_line,typed_at_approval,final_status,cross_section |
+| `evaluation/paper_b_revision/physics_validation/part_a_c_fixed_energy_agent.csv` | evaluation | run,process,ebeam1_GeV,ebeam2_GeV,sqrt_s_TeV,nevents_requested,nevents_generated,seed,seed_in_final_run_card,cross_section_pb,mc_uncertainty_pb,html_cross_section,banner_integrated_weight_pb,n_cross_section_lines,mg5_version,pdlabel,lhaid,d |
+| `evaluation/paper_b_revision/physics_validation/part_b_c_fixed_energy_handwritten.csv` | evaluation | run,process,ebeam1_GeV,ebeam2_GeV,sqrt_s_TeV,nevents_requested,nevents_generated,seed,seed_in_final_run_card,cross_section_pb,mc_uncertainty_pb,html_cross_section,banner_integrated_weight_pb,n_cross_section_lines,mg5_version,pdlabel,lhaid,d |
+| `evaluation/paper_b_revision/physics_validation/part_d_ttbar_scan_agent.csv` | evaluation | run,process,ebeam1_GeV,ebeam2_GeV,sqrt_s_TeV,nevents_requested,nevents_generated,seed,seed_in_final_run_card,cross_section_pb,mc_uncertainty_pb,html_cross_section,banner_integrated_weight_pb,n_cross_section_lines,mg5_version,pdlabel,lhaid,d |
+| `evaluation/paper_b_revision/physics_validation/part_d_ttbar_scan_handwritten.csv` | evaluation | run,process,ebeam1_GeV,ebeam2_GeV,sqrt_s_TeV,nevents_requested,nevents_generated,seed,seed_in_final_run_card,cross_section_pb,mc_uncertainty_pb,html_cross_section,banner_integrated_weight_pb,n_cross_section_lines,mg5_version,pdlabel,lhaid,d |
+| `evaluation/paper_b_revision/physics_validation/part_e_mssm_sps1a.csv` | evaluation | process,model,sqrt_s_TeV,nevents,seed,cross_section_pb,mc_uncertainty_pb,pdlabel,lhaid,parameter_point,m0_GeV,m12_GeV,A0_GeV,tan_beta_input,sign_mu,spectrum_source,m_chargino1_GeV,m_neutralino1_LSP_GeV,m_neutralino2_GeV,m_chargino2_GeV,m_to |
+| `evaluation/paper_b_revision/physics_validation/README.md` | evaluation | Markdown documentation: Cross-section validation against independent MadGraph scripts. |
+
+### `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/epem_seed101`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/epem_seed101/terminal_session.txt` | evaluation | === LOCAL HEP AGENT === |
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/epem_seed101/terminal_session_exact_wording_declined.txt` | evaluation | === LOCAL HEP AGENT === |
+
+### `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/epem_seed102`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/epem_seed102/terminal_session.txt` | evaluation | === LOCAL HEP AGENT === |
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/epem_seed102/terminal_session_exact_wording_declined.txt` | evaluation | === LOCAL HEP AGENT === |
+
+### `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/ttbar_seed101`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/ttbar_seed101/terminal_session.txt` | evaluation | === LOCAL HEP AGENT === |
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/ttbar_seed101/terminal_session_exact_wording_declined.txt` | evaluation | === LOCAL HEP AGENT === |
+
+### `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/ttbar_seed102`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/ttbar_seed102/terminal_session.txt` | evaluation | === LOCAL HEP AGENT === |
+| `evaluation/paper_b_revision/physics_validation/fixed_energy_agent/ttbar_seed102/terminal_session_exact_wording_declined.txt` | evaluation | === LOCAL HEP AGENT === |
+
+### `evaluation/paper_b_revision/physics_validation/scan_agent`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/physics_validation/scan_agent/app_approval.txt` | evaluation | [Markdown] <style> |
+| `evaluation/paper_b_revision/physics_validation/scan_agent/app_result.txt` | evaluation | [Markdown] <style> |
+| `evaluation/paper_b_revision/physics_validation/scan_agent/exact_request_refused.txt` | evaluation | [Markdown] <style> |
+| `evaluation/paper_b_revision/physics_validation/scan_agent/scan_results.csv` | evaluation | index,energy_gev,energy_tev,random_seed,output_name,status,cross_section_pb,cross_section_uncertainty_pb,generated_event_count,failure_message,point_record_path |
+| `evaluation/paper_b_revision/physics_validation/scan_agent/scan_summary.json` | evaluation | JSON object with top-level keys: completed_point_count, continue_on_failure, created_at_utc, csv_path, energy_points_gev, events_per_point, …. |
 
 ### `evaluation/results`
 
