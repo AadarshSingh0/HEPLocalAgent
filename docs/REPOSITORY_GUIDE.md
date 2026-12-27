@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-27T04:28:13.274960+00:00`
-- Git branch: `fix-inventory-tmp`
-- Base/source commit at generation time: `07504ab0ee799f852bdd57fe96480cb6d28b8e4f`
-- Documented files: `568`
+- Generated: `2026-12-27T13:28:56.846050+00:00`
+- Git branch: `containment-figure`
+- Base/source commit at generation time: `6533e1bc0bfd69b640d5ae3db71a702f99e82624`
+- Documented files: `569`
 
 ## Runtime architecture
 
@@ -180,6 +180,7 @@ workflow construction, validation, execution, and provenance.
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_03` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_04` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05` | 1 | Repository directory containing the files listed below. |
+| `evaluation/paper_b_revision/figures` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/newer_model` | 3 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/newer_model/results` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_revision/newer_model/results/agent_paper_b_conversational/20261226T233255Z` | 2 | Repository directory containing the files listed below. |
@@ -1505,6 +1506,14 @@ Repository directory containing the files listed below.
 | File | Category | Purpose |
 |---|---|---|
 | `evaluation/paper_b_revision/condition_d/results/cases/ttbar_workflow_05/proposal.json` | evaluation | JSON object with top-level keys: schema_version, task_type, model, collider, processes, run, …. |
+
+### `evaluation/paper_b_revision/figures`
+
+Repository directory containing the files listed below.
+
+| File | Category | Purpose |
+|---|---|---|
+| `evaluation/paper_b_revision/figures/make_containment_figure.py` | evaluation | Draw the containment figure of the HEPLocalAgent paper. |
 
 ### `evaluation/paper_b_revision/newer_model`
 
