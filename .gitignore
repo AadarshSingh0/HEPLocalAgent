@@ -45,3 +45,6 @@ tests/acceptance/scenarios.*.json
 !/evaluation/results/README.md
 !/evaluation/results/published/
 !/evaluation/results/published/**
+
+# Scratch folders created by test runs
+_*_tmp/
