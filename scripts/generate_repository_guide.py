@@ -188,8 +188,15 @@ def is_ignored(path: Path) -> bool:
     return any(
         part in IGNORED_DIRECTORY_NAMES
         or part.endswith(".egg-info")
+        or is_test_scratch_directory(part)
         for part in path.relative_to(ROOT).parts
     )
+
+
+def is_test_scratch_directory(name: str) -> bool:
+    """Scratch folders that test runs create, such as ``_record_replay_tmp``."""
+
+    return name.startswith("_") and name.endswith("_tmp")
 
 
 def iter_project_files() -> list[Path]:

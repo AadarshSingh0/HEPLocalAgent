@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-27T04:23:07.285354+00:00",
+  "generated_at_utc": "2026-12-27T04:28:13.274960+00:00",
   "repository_root": ".",
-  "git_branch": "release-1.1.4",
-  "source_git_commit": "9eb8623e543d0285726a407543d9299633c73457",
-  "file_count": 570,
+  "git_branch": "fix-inventory-tmp",
+  "source_git_commit": "07504ab0ee799f852bdd57fe96480cb6d28b8e4f",
+  "file_count": 568,
   "files": [
     {
       "path": ".gitignore",
       "directory": ".",
       "category": "project support",
       "description": "# Python caches",
-      "size_bytes": 847
+      "size_bytes": 895
     },
     {
       "path": ".streamlit/config.toml",
@@ -1110,20 +1110,6 @@
       "category": "evaluation",
       "description": "Python package or support module.",
       "size_bytes": 0
-    },
-    {
-      "path": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_139669994001168.jsonl",
-      "directory": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp",
-      "category": "evaluation",
-      "description": "{\"timestamp_utc\": \"2026-12-27T04:22:04.486850+00:00\", \"wall_seconds\": 0.0, \"key\": \"ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc\", \"model\": \"m\", \"messages\": [{\"role\": \"user\", \"content\": \"user request\"}], \"response_schema\"",
-      "size_bytes": 900
-    },
-    {
-      "path": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140587275064080.jsonl",
-      "directory": "evaluation/paper_b_end_to_end/tests/_record_replay_tmp",
-      "category": "evaluation",
-      "description": "{\"timestamp_utc\": \"2026-12-27T04:22:12.432581+00:00\", \"wall_seconds\": 0.0, \"key\": \"ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc\", \"model\": \"m\", \"messages\": [{\"role\": \"user\", \"content\": \"user request\"}], \"response_schema\"",
-      "size_bytes": 900
     },
     {
       "path": "evaluation/paper_b_end_to_end/tests/test_infrastructure_retry.py",
@@ -2817,7 +2803,7 @@
       "directory": "scripts",
       "category": "maintenance",
       "description": "Generate an accurate repository guide and machine-readable manifest.",
-      "size_bytes": 23403
+      "size_bytes": 23638
     },
     {
       "path": "scripts/install_managed_hep_stack.sh",

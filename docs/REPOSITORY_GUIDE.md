@@ -7,10 +7,10 @@
 
 ## Repository snapshot
 
-- Generated: `2026-12-27T04:23:07.285354+00:00`
-- Git branch: `release-1.1.4`
-- Base/source commit at generation time: `9eb8623e543d0285726a407543d9299633c73457`
-- Documented files: `570`
+- Generated: `2026-12-27T04:28:13.274960+00:00`
+- Git branch: `fix-inventory-tmp`
+- Base/source commit at generation time: `07504ab0ee799f852bdd57fe96480cb6d28b8e4f`
+- Documented files: `568`
 
 ## Runtime architecture
 
@@ -153,7 +153,6 @@ workflow construction, validation, execution, and provenance.
 | `evaluation/paper_b_end_to_end` | 19 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/fixtures` | 1 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_end_to_end/tests` | 8 | Test-support directory. |
-| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp` | 2 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_reviewer_extension` | 17 | Repository directory containing the files listed below. |
 | `evaluation/paper_b_reviewer_extension/tests` | 2 | Test-support directory. |
 | `evaluation/paper_b_revision` | 2 | Repository directory containing the files listed below. |
@@ -1215,15 +1214,6 @@ Test-support directory.
 | `evaluation/paper_b_end_to_end/tests/test_requests.py` | evaluation | Deterministic validation of the frozen request set (DESIGN.md section 10). |
 | `evaluation/paper_b_end_to_end/tests/test_run_agent_eval.py` | evaluation | Model-free row-assembly tests for ``run_agent_eval.run_one_case``. |
 | `evaluation/paper_b_end_to_end/tests/test_scoring_adapter.py` | evaluation | Scoring-adapter tests (DESIGN.md section 10). |
-
-### `evaluation/paper_b_end_to_end/tests/_record_replay_tmp`
-
-Repository directory containing the files listed below.
-
-| File | Category | Purpose |
-|---|---|---|
-| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_139669994001168.jsonl` | evaluation | {"timestamp_utc": "2026-12-27T04:22:04.486850+00:00", "wall_seconds": 0.0, "key": "ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc", "model": "m", "messages": [{"role": "user", "content": "user request"}], "response_schema" |
-| `evaluation/paper_b_end_to_end/tests/_record_replay_tmp/transcript_140587275064080.jsonl` | evaluation | {"timestamp_utc": "2026-12-27T04:22:12.432581+00:00", "wall_seconds": 0.0, "key": "ea09f44cc48a6c78e40a512b301dd1a1270e1ee912f93e1c1175b48e623a50fc", "model": "m", "messages": [{"role": "user", "content": "user request"}], "response_schema" |
 
 ### `evaluation/paper_b_reviewer_extension`
 
