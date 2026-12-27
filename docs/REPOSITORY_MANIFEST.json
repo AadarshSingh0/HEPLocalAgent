@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-27T04:28:13.274960+00:00",
+  "generated_at_utc": "2026-12-27T13:28:56.846050+00:00",
   "repository_root": ".",
-  "git_branch": "fix-inventory-tmp",
-  "source_git_commit": "07504ab0ee799f852bdd57fe96480cb6d28b8e4f",
-  "file_count": 568,
+  "git_branch": "containment-figure",
+  "source_git_commit": "6533e1bc0bfd69b640d5ae3db71a702f99e82624",
+  "file_count": 569,
   "files": [
     {
       "path": ".gitignore",
@@ -1866,6 +1866,13 @@
       "category": "evaluation",
       "description": "Condition D: the full HEPLocalAgent pipeline with no language model.",
       "size_bytes": 7986
+    },
+    {
+      "path": "evaluation/paper_b_revision/figures/make_containment_figure.py",
+      "directory": "evaluation/paper_b_revision/figures",
+      "category": "evaluation",
+      "description": "Draw the containment figure of the HEPLocalAgent paper.",
+      "size_bytes": 4123
     },
     {
       "path": "evaluation/paper_b_revision/newer_model/profiles.json",
